@@ -1,5 +1,5 @@
 // The parallel work. Every job gets { part, of, args } and returns plain data; args.game names the game,
-// args.patch is a patch file to apply first and args.brain a learned player to use (else games without autoplay are random).
+// args.patch is a patch file to apply first, args.boost raises one number of some pieces, and args.brain a learned player to use (else games without autoplay are random).
 const { load, play } = require('./game');
 const Patch = require('./patch');
 const Learn = require('./learn');
@@ -7,6 +7,7 @@ const Learn = require('./learn');
 function setup(args) {
   const game = load(args.game);
   if (args.patch) Patch.apply(game, Patch.read(args.patch));
+  if (args.boost) Patch.boost(game, args.boost);
   const player = args.brain && Learn.player(game, Learn.readBrain(args.brain));
   return { game, match: (cfg) => play(game, player ? { ...cfg, players: [player, player] } : cfg) };
 }
@@ -21,7 +22,7 @@ function measure({ part, of, args }) {
     const r = match({ loadouts, scene: n, seed });
     reasons[r.reason] = (reasons[r.reason] || 0) + 1;
     left[r.winner == null ? 2 : r.winner] += 1;
-    length += r.length;
+    length += r.length || 0;
     loadouts.forEach((loadout, t) => game.ids(loadout).forEach((id, i) => {
       const s = (pieces[id] = pieces[id] || { games: 0, wins: 0, draws: 0, sums: {} });
       s.games += 1;

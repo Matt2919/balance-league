@@ -1,2 +1,3 @@
 const { parentPort, workerData } = require('worker_threads');
-parentPort.postMessage(require('./jobs')[workerData.job](workerData));
+const { closeAll } = require('./program');
+try { parentPort.postMessage(require('./jobs')[workerData.job](workerData)); } finally { closeAll(); }

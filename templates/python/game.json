@@ -1,0 +1,14 @@
+{
+  "title": "My game",
+  "run": ["python3", "game.py"],
+  "learns": true,
+  "size": 1,
+  "data": {
+    "knight": { "hp": 60, "hit": 10, "smash": 24, "heal": 10 },
+    "rogue": { "hp": 45, "hit": 14, "smash": 27, "heal": 8 },
+    "giant": { "hp": 80, "hit": 8, "smash": 28, "heal": 6 },
+    "priest": { "hp": 50, "hit": 9, "smash": 20, "heal": 18 },
+    "archer": { "hp": 48, "hit": 13, "smash": 26, "heal": 9 },
+    "monk": { "hp": 58, "hit": 12, "smash": 20, "heal": 12 }
+  }
+}

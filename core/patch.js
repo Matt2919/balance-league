@@ -1,6 +1,6 @@
 // Balance patches: [{ id, path, from, to, reason }]. They change the adapter's `data` in memory only.
 const fs = require('fs');
-const LIMITS = { pieces: 16, perPiece: 4, change: 0.2, step: () => 0 };
+const LIMITS = { pieces: 16, perPiece: 4, change: 0.2 };
 
 const read = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const limits = (game) => ({ ...LIMITS, ...game.limits });
@@ -9,6 +9,22 @@ function find(game, id, path) {
   return [keys.reduce((o, k) => (o == null ? o : o[k]), game.data[id]), last];
 }
 function get(game, id, path) { const [obj, key] = find(game, id, path); return obj && obj[key]; }
+function set(game, id, path, to) { const [obj, key] = find(game, id, path); obj[key] = to; }
+
+// Small whole numbers, such as a cost, move by 1 instead of a percentage. Unless the game says which ones they are,
+// that is a value below 5 where every piece has a whole number: 20% could not move it.
+function stepOf(game, id, path) {
+  const L = limits(game);
+  if (L.step) return L.step(path);
+  const now = get(game, id, path);
+  return Math.abs(now) < 5 && whole(game, path) ? 1 : 0;
+}
+const whole = (game, path) => Object.keys(game.data).every((id) => { const v = get(game, id, path); return typeof v !== 'number' || Number.isInteger(v); });
+// Raises one number of some pieces by the largest change a patch may make, to see what it does.
+function boost(game, { path, ids }) {
+  const L = limits(game), round = whole(game, path);
+  for (const id of ids) { const [obj, key] = find(game, id, path), to = obj[key] + (stepOf(game, id, path) || Math.abs(obj[key]) * L.change); obj[key] = round ? Math.ceil(to - 1e-9) : to; }
+}
 
 function problems(game, patch) {
   const L = limits(game), out = [], per = {}, seen = new Set();
@@ -19,8 +35,7 @@ function problems(game, patch) {
     const now = get(game, e.id, e.path);
     if (typeof now !== 'number') { out.push(`${label}: not a number in the game data`); continue; }
     if (Math.abs(now - e.from) > 1e-9) out.push(`${label}: "from" is ${e.from} but the game has ${now}`);
-    // small whole numbers, such as a cost, move by a fixed step instead of a percentage
-    const step = L.step(e.path);
+    const step = stepOf(game, e.id, e.path);
     const ok = Number.isFinite(e.to) && (step ? Math.abs(e.to - now) <= step && Number.isInteger(e.to) : Math.abs(e.to - now) <= Math.abs(now) * L.change + 1e-9);
     if (!ok) out.push(`${label}: ${now} to ${e.to} is over the limit`);
     if (seen.has(label)) out.push(`${label}: listed twice`);
@@ -34,7 +49,7 @@ function problems(game, patch) {
 function apply(game, patch) {
   const bad = problems(game, patch);
   if (bad.length) throw new Error('Bad patch:\n' + bad.join('\n'));
-  for (const e of patch) { const [obj, key] = find(game, e.id, e.path); obj[key] = e.to; }
+  for (const e of patch) set(game, e.id, e.path, e.to);
 }
 const ids = (patch) => [...new Set(patch.map((e) => e.id))];
-module.exports = { limits, read, get, problems, apply, ids };
+module.exports = { limits, read, get, set, stepOf, boost, problems, apply, ids };

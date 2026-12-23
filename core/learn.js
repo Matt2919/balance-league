@@ -3,6 +3,7 @@
 // It plays the action it likes best, watches who won, and corrects its guesses. It costs no tokens.
 const fs = require('fs');
 const { play, mulberry, randomPlayer } = require('./game');
+const { study, reader } = require('./reader');
 
 const TRUST = 0.9; // how much of the final result reaches each earlier move
 
@@ -52,16 +53,16 @@ class Net {
     }
   }
   copy() { return fromJSON(this.toJSON()); }
-  toJSON() { return { inputs: this.inputs, hidden: this.hidden, w: Array.from(this.w, (x) => +x.toFixed(5)) }; }
+  toJSON() { return { plan: this.plan, inputs: this.inputs, hidden: this.hidden, w: Array.from(this.w, (x) => +x.toFixed(5)) }; }
 }
-function fromJSON(j) { const n = new Net(j.inputs, j.hidden, () => 0.5); n.w = Float64Array.from(j.w); return n; }
+function fromJSON(j) { const n = new Net(j.inputs, j.hidden, () => 0.5); n.w = Float64Array.from(j.w); n.plan = j.plan; return n; }
 const readBrain = (file) => fromJSON(JSON.parse(fs.readFileSync(file, 'utf8')).net);
 
 // heat 0 always plays the best action; higher heat tries others more often. Games of bluff set their own.
 function player(game, net, heat = game.heat || 0) {
+  const read = reader(game, net.plan);
   return (state, actions, who, rng) => {
-    const see = game.observe(state, who);
-    const s = actions.map((a) => net.score(see.concat(game.describe(state, a, who))));
+    const s = read(state, actions, who).map((x) => net.score(x));
     const top = Math.max(...s);
     if (!heat) return s.indexOf(top);
     // measured against how much the choices differ, since one move may hardly matter in a long match
@@ -86,10 +87,25 @@ function duel(game, me, rival = randomPlayer, { from = 0, step = 1, matches, see
   return out;
 }
 
+// What players saw and could do in some random matches.
+function examples(game, matches = 60, most = 6000) {
+  const out = [];
+  for (let n = 0; n < matches && out.length < most; n++) {
+    const rng = game.rng(97000000 + n);
+    play(game, { loadouts: [game.draft(rng), game.draft(rng)], scene: n, seed: 97000000 + n, watch: (state, actions, pick, who) => {
+      // a copy, since the state goes on changing
+      const see = JSON.stringify(game.observe(state, who));
+      for (const a of actions) out.push([JSON.parse(see), JSON.parse(JSON.stringify(game.describe(state, a, who)))]);
+    } });
+  }
+  return out;
+}
+
 function learn(game, { rounds = 40, matches = 400, hidden = 24, seed = 1, log = () => {} } = {}) {
   const rng = mulberry(seed), probe = game.start({ loadouts: [game.draft(rng), game.draft(rng)], rng, scene: 0 });
-  const inputs = game.observe(probe, 0).length + game.describe(probe, game.actions(probe)[0], game.turn(probe)).length;
-  const net = new Net(inputs, hidden, rng), past = [];
+  const plan = study(game, examples(game)), read = reader(game, plan);
+  const net = new Net(read(probe, game.actions(probe), game.turn(probe))[0].length, hidden, rng), past = [];
+  net.plan = plan;
   let memory = [], n = 0;
   for (let round = 1; round <= rounds; round++) {
     const heat = 1 - 0.8 * (round / rounds), me = player(game, net, heat);
@@ -102,7 +118,7 @@ function learn(game, { rounds = 40, matches = 400, hidden = 24, seed = 1, log = 
       const s = 100000000 + seed * 1000000 + n++, draw = game.rng(s);
       const r = play(game, {
         loadouts: [game.draft(draw), game.draft(draw)], scene: k, seed: s, players: side ? [rival, me] : [me, rival],
-        watch: (state, actions, pick, who) => { if (actions.length > 1 && (rival === me || who === side)) seen[who].push(game.observe(state, who).concat(game.describe(state, actions[pick], who))); },
+        watch: (state, actions, pick, who) => { if (actions.length > 1 && (rival === me || who === side)) seen[who].push(read(state, [actions[pick]], who)[0]); },
       });
       // Going back from the end, each guess is pulled toward the result and toward the guess that followed it.
       seen.forEach((list, who) => {
@@ -128,4 +144,4 @@ function learn(game, { rounds = 40, matches = 400, hidden = 24, seed = 1, log = 
   const best = points.indexOf(Math.max(...points));
   return { net: past[best], first: past[0], best, played: n };
 }
-module.exports = { Net, fromJSON, readBrain, player, duel, learn };
+module.exports = { Net, fromJSON, readBrain, player, duel, learn, examples };

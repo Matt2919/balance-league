@@ -1,6 +1,6 @@
 # Balance league
 
-Measures how balanced a competitive game is by playing thousands of matches in plain code, then tests balance patches on matches nobody has seen. It works for any game that has an adapter, a small file that explains the game to the league. Matches cost no tokens; AI agents are used only to make decisions, and are optional.
+Measures how balanced a competitive game is by playing thousands of matches in plain code, then tests balance patches on matches nobody has seen. It works for any game, in any language, that has an adapter: a small file that explains the game to the league. Matches cost no tokens; AI agents are used only to make decisions, and are optional.
 
 | Game | Type | Who plays |
 |---|---|---|
@@ -8,6 +8,16 @@ Measures how balanced a competitive game is by playing thousands of matches in p
 | `fighters` | One-on-one fighting game with simultaneous choices | A player that taught itself |
 
 Both are small examples in `games/`. The league was first built for Halcyon Tactics, a real-time squad battle with 275 characters that plays itself. Its adapter lives in that game's own private repository. What we found in all three is in [RESULTS.md](RESULTS.md).
+
+## Connect your game
+
+```
+node cli.js new ../my-game/league/my-game          makes a small game that works; add "python" for another language
+node cli.js check ../my-game/league/my-game        says what is wrong and how to mend it
+node cli.js auto ../my-game/league/my-game         learns, measures, patches and judges in one go
+```
+
+Give it your pieces (code, JSON or CSV) and either a function that plays a match or the rules one decision at a time. The league works out the rest: how to read the game, which numbers matter and how to play. The guide is [ADAPTERS.md](ADAPTERS.md).
 
 ## Commands
 
@@ -18,7 +28,8 @@ node cli.js                      help
 node cli.js check cards          is the adapter sound and fair to both sides?
 node cli.js learn cards          teach a player by self-play
 node cli.js measure cards        win rate of every piece
-node cli.js tune cards 5         let a simple rule write a patch in 5 rounds
+node cli.js levers cards         which numbers make a piece stronger?
+node cli.js tune cards 5         let a simple rule write a patch, keeping the best of 5 rounds
 node cli.js measure cards 20000 30000000 ref-before
 node cli.js measure cards 20000 30000000 ref-rule --patch rule
 node cli.js referee cards ref-before ref-rule
@@ -48,7 +59,7 @@ Everything about a game is in its adapter folder: `patches/`, `teams/`, `results
 
 ## Seeds
 
-Each job has its own range, so nobody can tune to the referee's matches: baseline 1,000,000; league 5,000,000; check 7,000,000; probe 8,000,000; exam 9,000,000; tune 12,000,000 and up; referee 30,000,000; learning 95,000,000 and up.
+Each job has its own range, so nobody can tune to the referee's matches: baseline 1,000,000; league 5,000,000; check 7,000,000; probe 8,000,000; exam 9,000,000; tune 11,000,000 and up; levers 20,000,000; referee 30,000,000; learning 95,000,000 and up (what the game looks like: 97,000,000).
 
 ## More
 
