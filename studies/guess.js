@@ -34,7 +34,8 @@ function score(list, changes) {
   a.forEach((x, i) => b.forEach((y, j) => { if (i + j >= right) atLeast += x * y; }));
   return { parts, right, guesses: parts.reduce((s, p) => s + p.guessed.length, 0), byChance: parts.reduce((s, p) => s + (p.guessed.length * p.really.length) / list.length, 0), atLeast };
 }
-module.exports = { table, score };
+const merge = (list) => `${list.reduce((s, x) => s + x.right, 0)} of ${list.reduce((s, x) => s + x.guesses, 0)} right, ${list.reduce((s, x) => s + x.byChance, 0).toFixed(1)} by chance`;
+module.exports = { table, score, merge };
 
 if (require.main === module) {
   const { rounds, rows: all } = table(process.argv[2]);
