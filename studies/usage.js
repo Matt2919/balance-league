@@ -22,6 +22,7 @@ if (require.main === module) {
   const dir = process.argv[2], read = (f) => rows(fs.readFileSync(path.join(dir, f), 'utf8')), all = read('usage.csv');
   const own = fs.existsSync(path.join(dir, 'own.csv')) ? read('own.csv') : [], real = process.argv[3] === 'score' && read('changes.csv'), total = {};
   for (const patch of [...new Set(all.map((r) => r.patch))]) {
+    if (real && !real.some((c) => c.patch === patch)) { console.log(`\n${patch}: not in changes.csv, not scored`); continue; }
     const list = all.filter((r) => r.patch === patch), sets = rules(list), mine = own.filter((r) => r.patch === patch);
     if (mine.length) sets['own judgement'] = list.map((r) => ({ id: r.id, guess: (mine.find((m) => m.id === r.id) || { guess: '' }).guess }));
     console.log(`\n${patch}, ${list.length} characters, data of ${list[0].month}`);
