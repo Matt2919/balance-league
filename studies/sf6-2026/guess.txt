@@ -1,0 +1,47 @@
+
+2025-06, 25 characters, data of 2025-05
+  usage and win rate (the rule)
+    nerf mai, jp, zangief, vega, gouki, cammy
+    buff luke, manon, aki, marisa, lily, terry
+  win rate alone
+    nerf mai, zangief, jp, ed, dhalsim, guile
+    buff deejay, terry, aki, jamie, luke, marisa
+  usage alone
+    nerf gouki, ken, vega, jp, cammy, juri
+    buff manon, dhalsim, chunli, lily, terry, guile
+
+2026-03-17, 28 characters, data of 2026-02
+  usage and win rate (the rule)
+    nerf jp, mai, deejay, sagat, vega, cammy, rashid
+    buff marisa, ryu, manon, jamie, aki, lily, guile
+  win rate alone
+    nerf rashid, mai, dhalsim, cviper, elena, cammy, honda
+    buff lily, manon, marisa, ryu, aki, guile, jamie
+  usage alone
+    nerf jp, sagat, deejay, vega, gouki, ryu, cammy
+    buff dhalsim, rashid, aki, cviper, manon, guile, lily
+
+2026-08-03, 30 characters, data of 2026-07
+  usage and win rate (the rule)
+    nerf mai, jp, sagat, cammy, vega, kimberly, luke, deejay
+    buff rashid, zangief, alex, ingrid, aki, guile, lily, manon
+  win rate alone
+    nerf mai, dhalsim, sagat, chunli, jp, kimberly, honda, elena
+    buff zangief, alex, juri, ryu, ingrid, gouki, aki, manon
+  usage alone
+    nerf jp, cammy, vega, luke, ryu, ken, sagat, gouki
+    buff cviper, rashid, manon, chunli, dhalsim, honda, guile, lily
+
+2026-12-17, 32 characters, data of 2026-11
+  usage and win rate (the rule)
+    nerf luke, cviper, mai, cammy, deejay, jp, ken, elena
+    buff sagat, alex, juri, zangief, lily, aki, honda, manon
+  win rate alone
+    nerf cviper, ed, mai, elena, cammy, blanka, luke, guile
+    buff juri, gouki, alex, zangief, marisa, arjun, aki, manon
+  usage alone
+    nerf luke, arjun, jp, deejay, ken, jamie, cviper, cammy
+    buff aki, blanka, guile, manon, sagat, lily, ed, honda
+  own judgement
+    nerf arjun, cammy, cviper, deejay, jp, luke
+    buff aki, alex, lily, manon, ryu, zangief

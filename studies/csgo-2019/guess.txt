@@ -1,0 +1,36 @@
+43 rounds
+
+ak47        attack    74%  won 17 of 32  -2.0  
+m4a4        defend    74%  won 17 of 32  + 6.8  nerf
+sg553       attack    58%  won 17 of 25  + 8.7  nerf
+awp         both      51%  won 20 of 44  -3.7  
+mp9         defend    33%  won  3 of 14  -13.3  
+mac10       attack    21%  won  6 of  9  + 5.1  
+usp         defend    16%  won  2 of  7  -6.4  
+glock       attack    14%  won  2 of  6  -8.4  
+deagle      both      14%  won  3 of 12  -13.6  
+aug         defend    12%  won  4 of  5  +11.9  
+famas       defend     9%  won  2 of  4  + 1.7  
+ump45       both       9%  won  3 of  8  -5.6  
+p250        both       9%  won  1 of  8  -16.7  
+cz75        both       6%  won  0 of  5  -16.7  
+tec9        attack     5%  won  0 of  2  -9.3  buff
+ssg08       both       5%  won  2 of  4  + 0.0  buff
+galil       attack     2%  won  1 of  1  + 4.0  buff
+fiveseven   defend     2%  won  0 of  1  -4.0  buff
+g3sg1       attack     0%  won  0 of  0  + 0.0  buff
+sawedoff    attack     0%  won  0 of  0  + 0.0  buff
+m4a1s       defend     0%  won  0 of  0  + 0.0  buff
+scar20      defend     0%  won  0 of  0  + 0.0  buff
+mag7        defend     0%  won  0 of  0  + 0.0  buff
+p2000       defend     0%  won  0 of  0  + 0.0  buff
+mp7         both       0%  won  0 of  0  + 0.0  buff
+mp5         both       0%  won  0 of  0  + 0.0  buff
+p90         both       0%  won  0 of  0  + 0.0  buff
+bizon       both       0%  won  0 of  0  + 0.0  buff
+nova        both       0%  won  0 of  0  + 0.0  buff
+xm1014      both       0%  won  0 of  0  + 0.0  buff
+m249        both       0%  won  0 of  0  + 0.0  buff
+negev       both       0%  won  0 of  0  + 0.0  buff
+revolver    both       0%  won  0 of  0  + 0.0  buff
+dualies     both       0%  won  0 of  0  + 0.0  buff

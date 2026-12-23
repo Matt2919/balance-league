@@ -1,0 +1,5 @@
+{
+  "attackers": ["ak47", "sg553", "galil", "g3sg1", "mac10", "sawedoff", "glock", "tec9"],
+  "defenders": ["m4a4", "m4a1s", "aug", "famas", "scar20", "mp9", "mag7", "usp", "p2000", "fiveseven"],
+  "both": ["awp", "ssg08", "ump45", "mp7", "mp5", "p90", "bizon", "nova", "xm1014", "m249", "negev", "p250", "cz75", "deagle", "revolver", "dualies"]
+}
