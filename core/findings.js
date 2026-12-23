@@ -1,13 +1,17 @@
 // The results in plain sentences, most important first. Each says only what the numbers hold up.
 const { pct, spread } = require('./stats');
 
-function findings({ baseline, skill, detail, rules, real, name }) {
+function findings({ baseline, skill, detail, rules, real, targets, name }) {
   const out = [], say = (about, text) => out.push({ about, text }), rows = [...baseline.pieces].sort((a, b) => b.winRate - a.winRate), sp = spread(rows);
   const list = (items, n = 5) => items.slice(0, n).join(items.some((i) => i.includes(',')) ? '; ' : ', ') + (items.length > n ? ` and ${items.length - n} more` : '');
   const high = rows.filter((r) => r.ci95[0] > 0.55), low = rows.filter((r) => r.ci95[1] < 0.45).reverse();
   say('Balance', `Win rates lie ${pct(sp.corrected)} from 50% on average (noise removed), over ${baseline.summary.matches.toLocaleString('en')} matches.`);
   if (high.length) say('Too strong', `Certainly above 55%: ${list(high.map((r) => `${r.name} ${pct(r.winRate)}`))}.`);
   if (low.length) say('Too weak', `Certainly below 45%: ${list(low.map((r) => `${r.name} ${pct(r.winRate)}`))}.`);
+  if (targets) {
+    const s = targets.summary, miss = targets.rows.filter((r) => r.status === 'fail').sort((a, b) => !!a.id - !!b.id || Math.abs(b.value - 0.5) - Math.abs(a.value - 0.5)), show = (r, x) => (r.target === 'length' ? x.toFixed(1) : pct(x));
+    say('Your targets', `${s.pass} met, ${s.fail} missed, ${s.unsure} unsure${s.patch ? `, with the patch ${s.patch}` : ''}.${miss.length ? ` Missed: ${list(miss.map((r) => `${r.name}${r.skill ? ` at skill ${r.skill}` : ''} (${show(r, r.value)} instead of ${show(r, r.range[0])} to ${show(r, r.range[1])})`))}.` : ''}`);
+  }
   if (skill) {
     const last = skill.summary.levels.length - 1, line = (p) => `${p.name} (${pct(p.winRates[0])} to ${pct(p.winRates[last])})`, up = skill.pieces.filter((p) => p.change > 0 && p.kind !== 'the same at every level'), down = skill.pieces.filter((p) => p.change < 0 && p.kind !== 'the same at every level').reverse();
     if (up.length) say('Better when played well', `${list(up.map(line))}. A win rate over all players hides this.`);

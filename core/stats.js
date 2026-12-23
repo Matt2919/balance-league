@@ -3,9 +3,9 @@ const Z = 1.96;
 const round = (x, n = 4) => +x.toFixed(n);
 const pct = (x) => (100 * x).toFixed(1) + '%';
 const se = (r) => Math.sqrt((r.winRate * (1 - r.winRate)) / r.games);
-function wilson(p, n) {
-  const mid = (p + (Z * Z) / (2 * n)) / (1 + (Z * Z) / n);
-  const half = (Z * Math.sqrt((p * (1 - p)) / n + (Z * Z) / (4 * n * n))) / (1 + (Z * Z) / n);
+function wilson(p, n, z = Z) {
+  const mid = (p + (z * z) / (2 * n)) / (1 + (z * z) / n);
+  const half = (z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n))) / (1 + (z * z) / n);
   return [round(mid - half), round(mid + half)];
 }
 // How far win rates lie from 50%: as measured, and with the sampling noise taken out.

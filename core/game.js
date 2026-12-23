@@ -61,10 +61,11 @@ function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, random
   const state = game.start({ loadouts, rng: mulberry(seed ^ 0x2545f491), scene });
   // the draft, the game and the players each get their own luck, or who starts would depend on who was drafted
   const rng = mulberry(seed ^ 0x5bd1e995);
-  let result, length = 0;
+  let result, first, length = 0;
   while (!(result = game.result(state))) {
     if (++length > (game.maxDecisions || 2000)) return { winner: null, reason: 'too long', length };
     const who = game.turn(state), actions = game.actions(state);
+    first ??= who;
     let pick = actions.length > 1 ? players[who](state, actions, who, rng) : 0;
     if (skill && skill[who] < 1 && actions.length > 1) {
       const hard = game.hard(state, actions[pick], who);
@@ -73,6 +74,6 @@ function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, random
     if (watch) watch(state, actions, pick, who);
     game.act(state, actions[pick]);
   }
-  return { reason: 'finished', ...result, length };
+  return { reason: 'finished', first, ...result, length };
 }
 module.exports = { load, names, play, mulberry, randomPlayer };

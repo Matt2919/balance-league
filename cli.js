@@ -31,6 +31,10 @@ One step at a time
   league   <game> [name]               round robin of the drafted teams in teams/*.json
   referee  <game> <before> <after>...  compare measured results and judge each patch -> results/referee.md
 
+Your targets
+  targets  <game> [matches]            does the game meet targets.json, and did an update break any? Exits with 1 if so
+  accept   <game>                      compare later updates with the last "targets" run -> accepted.json
+
 Look closer
   skill    <game> [matches]            every piece with beginners, average and strong players -> results/skill.json
   detail   <game> [matches]            maps, sides, match length, partners, opponents, actions -> results/detail.json
@@ -45,12 +49,13 @@ Real matches
 
 --skill 0.25   measure, tune, probe or league with weaker players (0 to 1)
 --meta         draw the teams seen in real matches instead of random ones
---real         tune toward what real matches show`;
+--real         tune toward what real matches show
+--strict       targets also exits with 1 when a target is unsure, or was missed before too`;
 
 const argv = process.argv.slice(2);
 const flag = (name) => { const at = argv.indexOf('--' + name); return at < 0 ? undefined : argv.splice(at, 2)[1]; };
 const has = (name) => { const at = argv.indexOf('--' + name); return at >= 0 && !!argv.splice(at, 1); };
-const options = { patch: flag('patch'), brain: flag('brain'), skill: flag('skill'), meta: has('meta'), real: has('real') };
+const options = { patch: flag('patch'), brain: flag('brain'), skill: flag('skill'), meta: has('meta'), real: has('real'), strict: has('strict') };
 const [command, gameName, ...rest] = argv;
 const add = (into, from) => { for (const k in from) into[k] = typeof from[k] === 'object' ? add(into[k] || {}, from[k]) : (into[k] || 0) + from[k]; return into; };
 const total = (parts) => parts.reduce(add, {});
@@ -269,7 +274,7 @@ const commands = {
     await commands.check();
     if (process.exitCode) return;
     // a player is taught again when a file next to it has changed since
-    const changed = Math.max(...fs.readdirSync(game.dir, { withFileTypes: true }).filter((f) => f.isFile() && f.name !== 'brain.json').map((f) => fs.statSync(file(f.name)).mtimeMs));
+    const changed = Math.max(...fs.readdirSync(game.dir, { withFileTypes: true }).filter((f) => f.isFile() && !['brain.json', 'targets.json', 'accepted.json'].includes(f.name)).map((f) => fs.statSync(file(f.name)).mtimeMs));
     const teach = (brain, seed) => new Promise((resolve) => {
       if (fs.existsSync(brain) && fs.statSync(brain).mtimeMs > changed) { console.log(`Already taught: ${brain}`); return resolve(); }
       spawn(process.execPath, [__filename, 'learn', gameName, 25, 400, seed, '--brain', brain], { stdio: 'inherit' }).on('close', (code) => (code ? stop('Teaching failed.') : resolve()));
@@ -291,6 +296,7 @@ const commands = {
       step('Maps, sides, partners, opponents and actions');
       await commands.detail(matches);
       if (game.rules) { step('The numbers of the game itself'); await commands.rules(matches / 5); }
+      if (fs.existsSync(file('targets.json'))) { step('Your targets'); await commands.targets(matches); process.exitCode = 0; }
       step('Export');
       commands.export();
     };

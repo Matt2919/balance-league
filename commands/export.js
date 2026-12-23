@@ -14,7 +14,7 @@ function csv(rows) {
 module.exports = ({ open, options, json, stop }) => ({
   export(folder) {
     const { game, file } = open(), out = path.resolve(folder || file('export')), has = (n) => fs.existsSync(file('results', n + '.json')), read = (n) => (has(n) ? json(file('results', n + '.json')) : undefined);
-    const baseline = read('baseline'), skill = read('skill'), detail = read('detail'), rules = read('rules'), real = read('real');
+    const baseline = read('baseline'), skill = read('skill'), detail = read('detail'), rules = read('rules'), real = read('real'), targets = read('targets');
     if (!baseline) stop(`There is nothing to export for ${game.name} yet. Run "measure" or "auto" first.`);
     const by = (list) => Object.fromEntries((list || []).map((r) => [r.id, r])), s = by(skill && skill.pieces), r = by(real && real.pieces), name = (id) => (Object.hasOwn(game.data, id) ? game.info(id).name : id);
     const patches = fs.existsSync(file('patches')) ? fs.readdirSync(file('patches')).filter((f) => f.endsWith('.json')).flatMap((f) => json(file('patches', f)).map((e) => ({ patch: f.replace('.json', ''), id: e.id, name: name(e.id), number: e.path, from: e.from, to: e.to, reason: e.reason }))) : [];
@@ -26,7 +26,7 @@ module.exports = ({ open, options, json, stop }) => ({
       ...(detail && { conditions: detail.conditions, 'pieces-by-condition': named(detail.pieces), partners: named(detail.pairs), matchups: named(detail.matchups), actions: detail.moves.map((m) => ({ ...(m.id && { name: name(m.id) }), ...m })) }),
       ...(rules && { rules: rules.map(({ mostChanged: m, ...x }) => ({ ...x, mostChanged: m && name(m.id), byHowMuch: m && m.change })) }),
       ...(real && { real: real.pieces.map(({ ci95, noise, ...x }) => ({ ...x, low95: ci95[0], high95: ci95[1] })) }) };
-    const coverage = covered(game, file), found = findings({ baseline, skill, detail, rules, real, name });
+    const coverage = covered(game, file), found = findings({ baseline, skill, detail, rules, real, targets, name });
     const flat = Object.fromEntries(Object.entries(sheets).filter(([, rows]) => rows.length)), wanted = Object.keys(flat).map((n) => n + '.csv').concat('findings.json', 'report.html');
     // Only replaces its own files. A folder with anything else in it is left alone.
     if (folder && fs.existsSync(out)) { const others = fs.readdirSync(out).filter((f) => !f.startsWith('.') && !wanted.includes(f)); if (others.length && !fs.existsSync(path.join(out, 'findings.json'))) stop(`${out} already holds other files (${others.slice(0, 3).join(', ')}). Name a new or empty folder.`); }
