@@ -35,11 +35,12 @@ Five agents judged the same 16 patches as version 2 from the same kind of number
 By chance: 25%. Where agents were equally sure about several heroes, the average counts.
 
 - **The rule is a little better.** On nerfs they are nearly even; on buffs the agents fall behind.
-- **The agents know when they are sure.** They were right in 87% of the names they gave 80% or more, 69% at 70 to 79%, 60% at 60 to 69%, and 45% below that. At 70% sure or more: 71 of 93 (76%), a limit chosen after the test.
+- **The agents know when they are sure.** They were right in 87% of the names they gave 80% or more, 69% at 70 to 79%, 60% at 60 to 69%, and 45% below that.
+- **From now on only names at 70% sure or more count.** On these patches that is 71 of 93 (76%); the rule gets 72 of 93 with as many names. The limit was chosen after the test, so it still has to prove itself on a new patch. It leaves about 6 names per patch and no buffs at all: no buff reached 70%.
 - Names that both gave were right 109 of 146 times (75%), no better than the rule alone.
 - The run took 550,000 tokens for 8 agents; most of that is the cost of starting an agent. The rule takes seconds.
 
-`next-agents.csv` holds what at least two of three agents say about the patch after 7.42a, with real hero names. That one is blind, and the first fair test of what agents know about the heroes.
+`next-agents.csv` holds the 10 nerfs that at least two of three agents name for the patch after 7.42a, at least 70% sure on average, with real hero names. All their names are in `agents/next-*.csv`. That one is blind, and the first fair test of what agents know about the heroes.
 
 ## What the rule learned
 
@@ -61,6 +62,7 @@ node studies/dota2/run.js <folder> next              # the coming patch
 
 ```
 node studies/dota2/agents.js brief <folder> <out> 7.42      # what an agent may see; score compares its answers
+node studies/dota2/agents.js vote <folder> studies/dota2/agents   # writes next-agents.csv
 node studies/dota2/compare.js <folder> 7.38 7.38b ...       # agents against the rule
 ```
 

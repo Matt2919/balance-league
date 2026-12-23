@@ -22,10 +22,11 @@ for (const patch of list) {
     for (const g of [kind, 'all']) {
       add(`${g}: rule, its own number of names`, top(rule, n), n); add(`${g}: agents, as few names as the rule`, top(agents, n), n);
       add(`${g}: agents, their own number of names`, top(agents, agents.length), agents.length); add(`${g}: rule, as many names as the agents`, top(rule, agents.length), agents.length);
+      const sure = agents.filter((r) => r.sure >= 0.7); add(`${g}: agents, at least 70% sure`, top(sure, sure.length), sure.length); add(`${g}: rule, as many names as agents at 70%`, top(rule, sure.length), sure.length);
       const both = agents.filter((r) => few.some((f) => f.id === r.id)); add(`${g}: named by both`, both.filter((r) => r.right).length, both.length);
       add(`${g}: real changes the agents found`, agents.filter((r) => r.right).length, rule.filter((r) => r.right).length);
     }
     for (const r of agents) { const b = Math.min(0.8, Math.floor(r.sure * 10 + 1e-9) / 10); add(`agents ${Math.round(b * 100)}%${b === 0.8 ? ' or more' : ' to ' + Math.round(b * 100 + 9) + '%'} sure`, r.right ? 1 : 0, 1); }
   }
 }
-for (const [key, [r, n]] of Object.entries(total).sort((a, b) => (a[0] < b[0] ? -1 : 1))) console.log(`${key}: ${r.toFixed(1)} of ${n} (${Math.round((100 * r) / n)}%)`);
+for (const [key, [r, n]] of Object.entries(total).sort((a, b) => (a[0] < b[0] ? -1 : 1))) if (n) console.log(`${key}: ${r.toFixed(1)} of ${n} (${Math.round((100 * r) / n)}%)`);
