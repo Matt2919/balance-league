@@ -1,6 +1,6 @@
 // The parallel work. Every job gets { part, of, args } and returns plain data; args.game names the game,
 // args.patch is a patch file to apply first, args.boost raises one number of some pieces, and args.brain a learned player to use (else games without autoplay are random).
-// args.skill, from 0 to 1, is how well both sides play. args.drafts replaces random loadouts by these.
+// args.undo puts numbers back to what they were. args.skill, from 0 to 1, is how well both sides play. args.drafts replaces random loadouts by these.
 const { load, play } = require('./game');
 const Patch = require('./patch');
 const Learn = require('./learn');
@@ -9,6 +9,7 @@ function setup(args) {
   const game = load(args.game);
   if (args.patch) Patch.apply(game, Patch.read(args.patch));
   if (args.boost) Patch.boost(game, args.boost);
+  for (const e of args.undo || []) Patch.set(game, e.id, e.path, e.to);
   if (args.drafts) game.draft = (rng) => structuredClone(args.drafts[Math.floor(rng() * args.drafts.length)]);
   const team = args.brain && Learn.readBrain(args.brain).map((net) => Learn.player(game, net, undefined, args.skill));
   const more = args.skill !== undefined && { skill: [args.skill, args.skill] };
@@ -41,14 +42,36 @@ function measure({ part, of, args }) {
   return { pieces, reasons, left, length, ...(args.track && more) };
 }
 const letter = (winner) => (winner == null ? '-' : String(winner)), worth = (was, side) => (was === '-' ? 0.5 : +was === side ? 1 : 0);
+// a fingerprint of who met whom
+const print = (teams) => { let sum = 0; for (const c of JSON.stringify(teams)) sum = (Math.imul(sum, 31) + c.charCodeAt(0)) >>> 0; return sum; };
 function track(more, r, teams, was) {
   more.squares += (r.length || 0) ** 2;
   if (r.first != null && r.winner != null) { more.first[0] += 1; more.first[1] += r.winner === r.first ? 1 : 0; }
   more.winners += letter(r.winner);
-  let sum = 0; // a fingerprint of who met whom
-  for (const c of JSON.stringify(teams)) sum = (Math.imul(sum, 31) + c.charCodeAt(0)) >>> 0;
-  more.teams += sum;
+  more.teams += print(teams);
   if (was) teams.forEach((ids, side) => { const d = points(r, side) - worth(was, side); for (const id of ids) { const s = (more.shifts[id] = more.shifts[id] || [0, 0, 0]); s[0] += 1; s[1] += d; s[2] += d * d; } });
+}
+
+// More random matches after the first args.from, but only those with one of args.ids in them, until each has args.each games.
+// So the pieces an update changed get a sure answer without playing thousands of matches they are not in.
+// args.after: what an earlier call saw in these matches, per worker. Then it also returns how far this one is behind it.
+function focus({ part, of, args }) {
+  const { game, match } = setup(args), want = Math.ceil(args.each / of), out = { games: {}, seen: {} }, open = new Set(args.ids);
+  let n = args.from + part;
+  for (let tries = 0; open.size && tries < args.tries / of; tries++, n += of) {
+    const seed = args.seed + n, rng = game.rng(seed), loadouts = [game.draft(rng), game.draft(rng)], teams = loadouts.map((l) => game.ids(l));
+    const here = teams.flatMap((ids, side) => ids.filter((id) => open.has(id)).map((id) => [id, side]));
+    if (!here.length) continue;
+    const r = match({ loadouts, scene: n, seed }), then = args.after && args.after[part][n], sum = print(teams);
+    if (then && then[1] !== sum) return { games: {}, seen: {} }; // other teams: nothing to compare
+    out.seen[n] = [letter(r.winner), sum];
+    for (const [id, side] of here) {
+      const s = (out.games[id] = out.games[id] || [0, 0, 0, 0]), p = points(r, side), d = then ? worth(then[0], side) - p : 0;
+      s[0] += 1; s[1] += p; s[2] += d; s[3] += d * d;
+    }
+    for (const [id] of here) if (out.games[id][0] >= want) open.delete(id);
+  }
+  return out;
 }
 
 // Mirror matches (same loadout twice) and swapped sides: neither side may have an advantage.
@@ -143,4 +166,4 @@ function ladder({ part, of, args }) {
   }
   return out;
 }
-module.exports = { teach, measure, fairness, league, probe, duel, records, ladder };
+module.exports = { teach, measure, focus, fairness, league, probe, duel, records, ladder };

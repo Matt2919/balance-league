@@ -43,6 +43,8 @@ Put it in the adapter folder. `new` makes one to start from. Every range is the 
 
 A piece that was already missed before the update is listed, but it does not raise the alarm again. After an update the league plays the very same matches again when it can, so it sees much smaller changes than two separate runs would.
 
+With many pieces each one plays only a few of the matches. So a piece whose numbers you changed gets up to 3,000 extra games when its verdict is not clear yet. If it then misses its target, the same matches are played with the old numbers too, to see whether the update did it. This can make a run two to three times as long. This works for changed numbers, not for changed code.
+
 If the league taught itself to play your game, the noise between the players counts too. Teach them again (`learn`) after a big update, because old players may not know what the new numbers are good for. After that the comparison is coarser, since other players play other matches.
 
 ## In a build
