@@ -1,0 +1,38 @@
+43 rounds
+
+hibana      attack    84%  won 15 of 36  -3.8  
+smoke       defend    79%  won 20 of 34  + 4.1  nerf
+ela         defend    77%  won 20 of 33  + 5.5  nerf
+mira        defend    74%  won 16 of 32  -2.7  
+bandit      defend    58%  won 11 of 25  -6.8  
+ash         attack    51%  won 11 of 22  + 2.4  nerf
+buck        attack    51%  won 11 of 22  + 2.4  nerf
+zofia       attack    49%  won  9 of 21  -2.5  
+thermite    attack    44%  won 11 of 19  + 7.5  nerf
+jager       defend    44%  won 11 of 19  + 2.9  nerf
+pulse       defend    33%  won  8 of 14  + 2.1  
+thatcher    attack    28%  won  7 of 12  + 6.4  
+twitch      attack    28%  won  6 of 12  + 1.9  
+glaz        attack    28%  won  5 of 12  -2.6  
+sledge      attack    26%  won  5 of 11  -0.6  
+echo        defend    26%  won  2 of 11  -18.5  
+lesion      defend    26%  won  8 of 11  +10.1  
+iq          attack    23%  won  4 of 10  -3.3  
+capitao     attack    23%  won  5 of 10  + 1.7  
+valkyrie    defend    23%  won  4 of 10  -6.7  
+castle      defend    21%  won  5 of  9  + 1.0  
+montagne    attack    16%  won  4 of  7  + 4.4  
+vigil       defend    16%  won  3 of  7  -4.4  
+blackbeard  attack    14%  won  2 of  6  -4.9  
+jackal      attack    14%  won  2 of  6  -4.9  
+rook        defend    14%  won  4 of  6  + 4.9  
+ying        attack    12%  won  2 of  5  -2.2  
+blitz       attack     7%  won  1 of  3  -3.0  
+mute        defend     7%  won  3 of  3  +10.7  
+dokkaebi    attack     2%  won  0 of  1  -4.2  buff
+doc         defend     2%  won  0 of  1  -4.9  buff
+fuze        attack     0%  won  0 of  0  + 0.0  buff
+kapkan      defend     0%  won  0 of  0  + 0.0  buff
+tachanka    defend     0%  won  0 of  0  + 0.0  buff
+frost       defend     0%  won  0 of  0  + 0.0  buff
+caveira     defend     0%  won  0 of  0  + 0.0  buff
