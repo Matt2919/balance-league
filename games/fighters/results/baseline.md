@@ -1,20 +1,20 @@
 # Fighting game (one on one, simultaneous choices): baseline
 
-10000 random matches from seed 1000000, 600.4 per second, learned player. Left side won 50.4%. Ends: {"time":7097,"knockout":2809,"double knockout":94}.
+10000 random matches from seed 1000000, 1271.8 per second, learned player. Left side won 50.2%. Ends: {"time":7819,"knockout":2119,"double knockout":62}.
 
-Spread of win rates around 50% (standard deviation, sampling noise removed): all 17.3%. 9 of 10 pieces are outside 45% to 55%.
+Spread of win rates around 50% (standard deviation, sampling noise removed): all 15.0%. 8 of 10 pieces are outside 45% to 55%. The players have their own styles, so a win rate may be off by about 3.2% on top of the interval.
 
 ## Win rates
 
 | Piece | Games | Win rate | 95% interval |  |
 |---|---|---|---|---|
-| Elke | 2060 | 94.8% | 93.8% to 95.7% |  |
-| Dirk | 1947 | 56.5% | 54.3% to 58.7% |  |
-| Ash | 2069 | 56.2% | 54.0% to 58.3% |  |
-| Iris | 1953 | 55.1% | 52.9% to 57.3% |  |
-| Jett | 1972 | 45.1% | 42.9% to 47.3% |  |
-| Gara | 2040 | 42.2% | 40.1% to 44.4% |  |
-| Cleo | 2044 | 42.1% | 40.0% to 44.3% |  |
-| Finn | 1946 | 41.8% | 39.6% to 44.0% |  |
-| Bruno | 1969 | 36.6% | 34.5% to 38.7% |  |
-| Hugo | 2000 | 28.1% | 26.2% to 30.1% |  |
+| Elke | 2060 | 92.8% | 91.6% to 93.8% |  |
+| Dirk | 1947 | 57.2% | 54.9% to 59.4% |  |
+| Iris | 1953 | 49.1% | 46.9% to 51.3% |  |
+| Ash | 2069 | 46.6% | 44.5% to 48.8% |  |
+| Bruno | 1969 | 43.5% | 41.3% to 45.7% |  |
+| Finn | 1946 | 43.2% | 41.0% to 45.4% |  |
+| Gara | 2040 | 43.1% | 41.0% to 45.3% |  |
+| Jett | 1972 | 42.0% | 39.9% to 44.2% |  |
+| Cleo | 2044 | 41.4% | 39.3% to 43.6% |  |
+| Hugo | 2000 | 40.1% | 37.9% to 42.2% |  |

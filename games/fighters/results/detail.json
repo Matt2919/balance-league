@@ -13,99 +13,154 @@
    "condition": "side",
    "value": "left",
    "sides": 10000,
-   "winRate": 0.4983,
-   "draws": 0.5468,
-   "averageLength": 105.8
+   "winRate": 0.4994,
+   "draws": 0.6658,
+   "averageLength": 109.3
   },
   {
    "condition": "side",
    "value": "right",
    "sides": 10000,
-   "winRate": 0.5017,
-   "draws": 0.5468,
-   "averageLength": 105.8
+   "winRate": 0.5006,
+   "draws": 0.6658,
+   "averageLength": 109.3
   },
   {
    "condition": "start",
    "value": "moves first",
    "sides": 10000,
-   "winRate": 0.4983,
-   "draws": 0.5468,
-   "averageLength": 105.8
+   "winRate": 0.4994,
+   "draws": 0.6658,
+   "averageLength": 109.3
   },
   {
    "condition": "start",
    "value": "moves second",
    "sides": 10000,
-   "winRate": 0.5017,
-   "draws": 0.5468,
-   "averageLength": 105.8
+   "winRate": 0.5006,
+   "draws": 0.6658,
+   "averageLength": 109.3
   }
  ],
  "pieces": [
   {
    "condition": "side",
    "value": "left",
-   "id": "hugo",
-   "games": 1035,
-   "winRate": 0.2643,
-   "expected": 0.2845,
-   "change": -0.0202,
-   "z": -1,
+   "id": "elke",
+   "games": 1025,
+   "winRate": 0.9244,
+   "expected": 0.9141,
+   "change": 0.0103,
+   "z": 0.83,
    "sure": false
   },
   {
    "condition": "start",
    "value": "moves first",
-   "id": "hugo",
-   "games": 1035,
-   "winRate": 0.2643,
-   "expected": 0.2845,
-   "change": -0.0202,
-   "z": -1,
+   "id": "elke",
+   "games": 1025,
+   "winRate": 0.9244,
+   "expected": 0.9141,
+   "change": 0.0103,
+   "z": 0.83,
    "sure": false
   },
   {
    "condition": "side",
    "value": "right",
-   "id": "hugo",
-   "games": 971,
-   "winRate": 0.2868,
-   "expected": 0.2674,
-   "change": 0.0195,
-   "z": 0.98,
+   "id": "elke",
+   "games": 1003,
+   "winRate": 0.9153,
+   "expected": 0.9239,
+   "change": -0.0086,
+   "z": -0.73,
    "sure": false
   },
   {
    "condition": "start",
    "value": "moves second",
-   "id": "hugo",
-   "games": 971,
-   "winRate": 0.2868,
-   "expected": 0.2674,
-   "change": 0.0195,
-   "z": 0.98,
+   "id": "elke",
+   "games": 1003,
+   "winRate": 0.9153,
+   "expected": 0.9239,
+   "change": -0.0086,
+   "z": -0.73,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "iris",
+   "games": 978,
+   "winRate": 0.479,
+   "expected": 0.4928,
+   "change": -0.0138,
+   "z": -0.61,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "iris",
+   "games": 978,
+   "winRate": 0.479,
+   "expected": 0.4928,
+   "change": -0.0138,
+   "z": -0.61,
    "sure": false
   },
   {
    "condition": "side",
    "value": "left",
-   "id": "elke",
-   "games": 1025,
-   "winRate": 0.9395,
-   "expected": 0.933,
-   "change": 0.0065,
-   "z": 0.59,
+   "id": "iris",
+   "games": 955,
+   "winRate": 0.4916,
+   "expected": 0.4779,
+   "change": 0.0137,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "gara",
+   "games": 1036,
+   "winRate": 0.4344,
+   "expected": 0.4476,
+   "change": -0.0133,
+   "z": -0.6,
    "sure": false
   },
   {
    "condition": "start",
    "value": "moves first",
-   "id": "elke",
-   "games": 1025,
-   "winRate": 0.9395,
-   "expected": 0.933,
-   "change": 0.0065,
+   "id": "iris",
+   "games": 955,
+   "winRate": 0.4916,
+   "expected": 0.4779,
+   "change": 0.0137,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "gara",
+   "games": 1036,
+   "winRate": 0.4344,
+   "expected": 0.4476,
+   "change": -0.0133,
+   "z": -0.6,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "gara",
+   "games": 965,
+   "winRate": 0.4487,
+   "expected": 0.4357,
+   "change": 0.013,
    "z": 0.59,
    "sure": false
   },
@@ -114,10 +169,21 @@
    "value": "right",
    "id": "bruno",
    "games": 1001,
-   "winRate": 0.3511,
-   "expected": 0.3637,
-   "change": -0.0125,
-   "z": -0.58,
+   "winRate": 0.4291,
+   "expected": 0.4423,
+   "change": -0.0132,
+   "z": -0.59,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "gara",
+   "games": 965,
+   "winRate": 0.4487,
+   "expected": 0.4357,
+   "change": 0.013,
+   "z": 0.59,
    "sure": false
   },
   {
@@ -125,10 +191,10 @@
    "value": "moves second",
    "id": "bruno",
    "games": 1001,
-   "winRate": 0.3511,
-   "expected": 0.3637,
-   "change": -0.0125,
-   "z": -0.58,
+   "winRate": 0.4291,
+   "expected": 0.4423,
+   "change": -0.0132,
+   "z": -0.59,
    "sure": false
   },
   {
@@ -136,10 +202,10 @@
    "value": "left",
    "id": "bruno",
    "games": 991,
-   "winRate": 0.3602,
-   "expected": 0.3484,
-   "change": 0.0119,
-   "z": 0.56,
+   "winRate": 0.441,
+   "expected": 0.428,
+   "change": 0.0129,
+   "z": 0.58,
    "sure": false
   },
   {
@@ -147,285 +213,65 @@
    "value": "moves first",
    "id": "bruno",
    "games": 991,
-   "winRate": 0.3602,
-   "expected": 0.3484,
-   "change": 0.0119,
+   "winRate": 0.441,
+   "expected": 0.428,
+   "change": 0.0129,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "hugo",
+   "games": 1035,
+   "winRate": 0.4097,
+   "expected": 0.4223,
+   "change": -0.0126,
+   "z": -0.57,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "hugo",
+   "games": 1035,
+   "winRate": 0.4097,
+   "expected": 0.4223,
+   "change": -0.0126,
+   "z": -0.57,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "hugo",
+   "games": 971,
+   "winRate": 0.4233,
+   "expected": 0.411,
+   "change": 0.0123,
+   "z": 0.56,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "hugo",
+   "games": 971,
+   "winRate": 0.4233,
+   "expected": 0.411,
+   "change": 0.0123,
    "z": 0.56,
    "sure": false
   },
   {
    "condition": "side",
-   "value": "right",
-   "id": "elke",
-   "games": 1003,
-   "winRate": 0.9347,
-   "expected": 0.9394,
-   "change": -0.0047,
-   "z": -0.45,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "elke",
-   "games": 1003,
-   "winRate": 0.9347,
-   "expected": 0.9394,
-   "change": -0.0047,
-   "z": -0.45,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "cleo",
-   "games": 1004,
-   "winRate": 0.4228,
-   "expected": 0.4313,
-   "change": -0.0085,
-   "z": -0.38,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "cleo",
-   "games": 1004,
-   "winRate": 0.4228,
-   "expected": 0.4313,
-   "change": -0.0085,
-   "z": -0.38,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "cleo",
-   "games": 949,
-   "winRate": 0.4278,
-   "expected": 0.4196,
-   "change": 0.0082,
-   "z": 0.37,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "cleo",
-   "games": 949,
-   "winRate": 0.4278,
-   "expected": 0.4196,
-   "change": 0.0082,
-   "z": 0.37,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "gara",
-   "games": 965,
-   "winRate": 0.4394,
-   "expected": 0.4451,
-   "change": -0.0057,
-   "z": -0.26,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "gara",
-   "games": 965,
-   "winRate": 0.4394,
-   "expected": 0.4451,
-   "change": -0.0057,
-   "z": -0.26,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "gara",
-   "games": 1036,
-   "winRate": 0.4416,
-   "expected": 0.4362,
-   "change": 0.0054,
-   "z": 0.25,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "gara",
-   "games": 1036,
-   "winRate": 0.4416,
-   "expected": 0.4362,
-   "change": 0.0054,
-   "z": 0.25,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "dirk",
-   "games": 1064,
-   "winRate": 0.5869,
-   "expected": 0.5827,
-   "change": 0.0042,
-   "z": 0.19,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "dirk",
-   "games": 1064,
-   "winRate": 0.5869,
-   "expected": 0.5827,
-   "change": 0.0042,
-   "z": 0.19,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "dirk",
-   "games": 968,
-   "winRate": 0.5795,
-   "expected": 0.5835,
-   "change": -0.0039,
-   "z": -0.18,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "dirk",
-   "games": 968,
-   "winRate": 0.5795,
-   "expected": 0.5835,
-   "change": -0.0039,
-   "z": -0.18,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "iris",
-   "games": 978,
-   "winRate": 0.5481,
-   "expected": 0.5441,
-   "change": 0.0039,
-   "z": 0.17,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "iris",
-   "games": 955,
-   "winRate": 0.5408,
-   "expected": 0.5446,
-   "change": -0.0038,
-   "z": -0.17,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "iris",
-   "games": 978,
-   "winRate": 0.5481,
-   "expected": 0.5441,
-   "change": 0.0039,
-   "z": 0.17,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "iris",
-   "games": 955,
-   "winRate": 0.5408,
-   "expected": 0.5446,
-   "change": -0.0038,
-   "z": -0.17,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "ash",
-   "games": 1036,
-   "winRate": 0.555,
-   "expected": 0.5544,
-   "change": 0.0007,
-   "z": 0.03,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "ash",
-   "games": 1036,
-   "winRate": 0.555,
-   "expected": 0.5544,
-   "change": 0.0007,
-   "z": 0.03,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "ash",
-   "games": 977,
-   "winRate": 0.5578,
-   "expected": 0.5583,
-   "change": -0.0004,
-   "z": -0.02,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "ash",
-   "games": 977,
-   "winRate": 0.5578,
-   "expected": 0.5583,
-   "change": -0.0004,
-   "z": -0.02,
-   "sure": false
-  },
-  {
-   "condition": "side",
    "value": "left",
    "id": "finn",
    "games": 1020,
-   "winRate": 0.4127,
-   "expected": 0.413,
-   "change": -0.0003,
-   "z": -0.01,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "right",
-   "id": "jett",
-   "games": 1029,
-   "winRate": 0.4626,
-   "expected": 0.4629,
-   "change": -0.0003,
-   "z": -0.01,
-   "sure": false
-  },
-  {
-   "condition": "side",
-   "value": "left",
-   "id": "jett",
-   "games": 985,
-   "winRate": 0.4594,
-   "expected": 0.4593,
-   "change": 0.0001,
-   "z": 0.01,
+   "winRate": 0.4284,
+   "expected": 0.434,
+   "change": -0.0055,
+   "z": -0.25,
    "sure": false
   },
   {
@@ -433,32 +279,10 @@
    "value": "moves first",
    "id": "finn",
    "games": 1020,
-   "winRate": 0.4127,
-   "expected": 0.413,
-   "change": -0.0003,
-   "z": -0.01,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves second",
-   "id": "jett",
-   "games": 1029,
-   "winRate": 0.4626,
-   "expected": 0.4629,
-   "change": -0.0003,
-   "z": -0.01,
-   "sure": false
-  },
-  {
-   "condition": "start",
-   "value": "moves first",
-   "id": "jett",
-   "games": 985,
-   "winRate": 0.4594,
-   "expected": 0.4593,
-   "change": 0.0001,
-   "z": 0.01,
+   "winRate": 0.4284,
+   "expected": 0.434,
+   "change": -0.0055,
+   "z": -0.25,
    "sure": false
   },
   {
@@ -466,10 +290,21 @@
    "value": "right",
    "id": "finn",
    "games": 1008,
-   "winRate": 0.4162,
-   "expected": 0.4162,
-   "change": 0,
-   "z": 0,
+   "winRate": 0.435,
+   "expected": 0.4297,
+   "change": 0.0053,
+   "z": 0.24,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "jett",
+   "games": 985,
+   "winRate": 0.4203,
+   "expected": 0.4256,
+   "change": -0.0053,
+   "z": -0.24,
    "sure": false
   },
   {
@@ -477,1026 +312,1191 @@
    "value": "moves second",
    "id": "finn",
    "games": 1008,
-   "winRate": 0.4162,
-   "expected": 0.4162,
-   "change": 0,
-   "z": 0,
+   "winRate": 0.435,
+   "expected": 0.4297,
+   "change": 0.0053,
+   "z": 0.24,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "jett",
+   "games": 985,
+   "winRate": 0.4203,
+   "expected": 0.4256,
+   "change": -0.0053,
+   "z": -0.24,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "jett",
+   "games": 1029,
+   "winRate": 0.4266,
+   "expected": 0.4216,
+   "change": 0.005,
+   "z": 0.23,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "jett",
+   "games": 1029,
+   "winRate": 0.4266,
+   "expected": 0.4216,
+   "change": 0.005,
+   "z": 0.23,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "ash",
+   "games": 977,
+   "winRate": 0.4504,
+   "expected": 0.4521,
+   "change": -0.0017,
+   "z": -0.08,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "ash",
+   "games": 977,
+   "winRate": 0.4504,
+   "expected": 0.4521,
+   "change": -0.0017,
+   "z": -0.08,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "ash",
+   "games": 1036,
+   "winRate": 0.4508,
+   "expected": 0.4493,
+   "change": 0.0015,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "cleo",
+   "games": 949,
+   "winRate": 0.4173,
+   "expected": 0.4188,
+   "change": -0.0015,
+   "z": -0.07,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "ash",
+   "games": 1036,
+   "winRate": 0.4508,
+   "expected": 0.4493,
+   "change": 0.0015,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "cleo",
+   "games": 949,
+   "winRate": 0.4173,
+   "expected": 0.4188,
+   "change": -0.0015,
+   "z": -0.07,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "cleo",
+   "games": 1004,
+   "winRate": 0.4198,
+   "expected": 0.4186,
+   "change": 0.0012,
+   "z": 0.05,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "dirk",
+   "games": 968,
+   "winRate": 0.5702,
+   "expected": 0.5692,
+   "change": 0.0011,
+   "z": 0.05,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "cleo",
+   "games": 1004,
+   "winRate": 0.4198,
+   "expected": 0.4186,
+   "change": 0.0012,
+   "z": 0.05,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "dirk",
+   "games": 968,
+   "winRate": 0.5702,
+   "expected": 0.5692,
+   "change": 0.0011,
+   "z": 0.05,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "dirk",
+   "games": 1064,
+   "winRate": 0.5705,
+   "expected": 0.5713,
+   "change": -0.0008,
+   "z": -0.04,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "dirk",
+   "games": 1064,
+   "winRate": 0.5705,
+   "expected": 0.5713,
+   "change": -0.0008,
+   "z": -0.04,
    "sure": false
   }
  ],
  "pairs": [],
  "matchups": [
   {
-   "a": "iris",
-   "b": "jett",
+   "a": "dirk",
+   "b": "elke",
+   "games": 191,
+   "winRate": 0.2565,
+   "expected": 0.1042,
+   "change": 0.1524,
+   "z": 6.89,
+   "sure": true
+  },
+  {
+   "a": "elke",
+   "b": "iris",
+   "games": 216,
+   "winRate": 1,
+   "expected": 0.9237,
+   "change": 0.0763,
+   "z": 4.22,
+   "sure": true
+  },
+  {
+   "a": "elke",
+   "b": "gara",
    "games": 211,
-   "winRate": 0.9739,
-   "expected": 0.5828,
-   "change": 0.3911,
-   "z": 11.52,
+   "winRate": 1,
+   "expected": 0.9353,
+   "change": 0.0647,
+   "z": 3.82,
    "sure": true
   },
   {
    "a": "gara",
    "b": "iris",
    "games": 172,
-   "winRate": 0.0378,
-   "expected": 0.3972,
-   "change": -0.3594,
-   "z": -9.63,
+   "winRate": 0.311,
+   "expected": 0.4559,
+   "change": -0.1449,
+   "z": -3.81,
    "sure": true
-  },
-  {
-   "a": "cleo",
-   "b": "hugo",
-   "games": 202,
-   "winRate": 0.901,
-   "expected": 0.6607,
-   "change": 0.2403,
-   "z": 7.21,
-   "sure": true
-  },
-  {
-   "a": "cleo",
-   "b": "gara",
-   "games": 195,
-   "winRate": 0.2615,
-   "expected": 0.4845,
-   "change": -0.2229,
-   "z": -6.23,
-   "sure": true
-  },
-  {
-   "a": "dirk",
-   "b": "hugo",
-   "games": 218,
-   "winRate": 0.9564,
-   "expected": 0.7865,
-   "change": 0.1699,
-   "z": 6.12,
-   "sure": true
-  },
-  {
-   "a": "bruno",
-   "b": "dirk",
-   "games": 230,
-   "winRate": 0.1022,
-   "expected": 0.2829,
-   "change": -0.1807,
-   "z": -6.09,
-   "sure": true
-  },
-  {
-   "a": "bruno",
-   "b": "iris",
-   "games": 190,
-   "winRate": 0.4974,
-   "expected": 0.3161,
-   "change": 0.1813,
-   "z": 5.37,
-   "sure": true
-  },
-  {
-   "a": "finn",
-   "b": "jett",
-   "games": 226,
-   "winRate": 0.2765,
-   "expected": 0.4528,
-   "change": -0.1763,
-   "z": -5.32,
-   "sure": true
-  },
-  {
-   "a": "gara",
-   "b": "hugo",
-   "games": 209,
-   "winRate": 0.5167,
-   "expected": 0.6745,
-   "change": -0.1578,
-   "z": -4.87,
-   "sure": true
-  },
-  {
-   "a": "ash",
-   "b": "bruno",
-   "games": 192,
-   "winRate": 0.849,
-   "expected": 0.6942,
-   "change": 0.1548,
-   "z": 4.65,
-   "sure": true
-  },
-  {
-   "a": "ash",
-   "b": "elke",
-   "games": 216,
-   "winRate": 0,
-   "expected": 0.0781,
-   "change": -0.0781,
-   "z": -4.28,
-   "sure": true
-  },
-  {
-   "a": "dirk",
-   "b": "finn",
-   "games": 204,
-   "winRate": 0.527,
-   "expected": 0.6641,
-   "change": -0.1372,
-   "z": -4.15,
-   "sure": true
-  },
-  {
-   "a": "cleo",
-   "b": "jett",
-   "games": 197,
-   "winRate": 0.3325,
-   "expected": 0.4638,
-   "change": -0.1314,
-   "z": -3.7,
-   "sure": true
-  },
-  {
-   "a": "finn",
-   "b": "iris",
-   "games": 182,
-   "winRate": 0.5,
-   "expected": 0.372,
-   "change": 0.128,
-   "z": 3.57,
-   "sure": true
-  },
-  {
-   "a": "cleo",
-   "b": "iris",
-   "games": 197,
-   "winRate": 0.5,
-   "expected": 0.3824,
-   "change": 0.1176,
-   "z": 3.4,
-   "sure": true
-  },
-  {
-   "a": "elke",
-   "b": "jett",
-   "games": 195,
-   "winRate": 1,
-   "expected": 0.9453,
-   "change": 0.0547,
-   "z": 3.36,
-   "sure": true
-  },
-  {
-   "a": "elke",
-   "b": "gara",
-   "games": 211,
-   "winRate": 1,
-   "expected": 0.9495,
-   "change": 0.0505,
-   "z": 3.35,
-   "sure": true
-  },
-  {
-   "a": "ash",
-   "b": "iris",
-   "games": 187,
-   "winRate": 0.6337,
-   "expected": 0.512,
-   "change": 0.1217,
-   "z": 3.33,
-   "sure": true
-  },
-  {
-   "a": "hugo",
-   "b": "jett",
-   "games": 202,
-   "winRate": 0.4134,
-   "expected": 0.3076,
-   "change": 0.1058,
-   "z": 3.26,
-   "sure": false
   },
   {
    "a": "elke",
    "b": "finn",
    "games": 217,
    "winRate": 1,
-   "expected": 0.9543,
-   "change": 0.0457,
-   "z": 3.22,
-   "sure": false
+   "expected": 0.9376,
+   "change": 0.0624,
+   "z": 3.8,
+   "sure": true
+  },
+  {
+   "a": "ash",
+   "b": "elke",
+   "games": 216,
+   "winRate": 0.0046,
+   "expected": 0.067,
+   "change": -0.0624,
+   "z": -3.67,
+   "sure": true
+  },
+  {
+   "a": "elke",
+   "b": "jett",
+   "games": 195,
+   "winRate": 1,
+   "expected": 0.9395,
+   "change": 0.0605,
+   "z": 3.54,
+   "sure": true
   },
   {
    "a": "cleo",
    "b": "elke",
    "games": 194,
    "winRate": 0,
-   "expected": 0.0476,
-   "change": -0.0476,
-   "z": -3.11,
-   "sure": false
-  },
-  {
-   "a": "ash",
-   "b": "gara",
-   "games": 196,
-   "winRate": 0.5153,
-   "expected": 0.6142,
-   "change": -0.0989,
-   "z": -2.84,
-   "sure": false
-  },
-  {
-   "a": "bruno",
-   "b": "hugo",
-   "games": 212,
-   "winRate": 0.5,
-   "expected": 0.5924,
-   "change": -0.0924,
-   "z": -2.74,
-   "sure": false
-  },
-  {
-   "a": "dirk",
-   "b": "gara",
-   "games": 188,
-   "winRate": 0.5452,
-   "expected": 0.64,
-   "change": -0.0948,
-   "z": -2.71,
-   "sure": false
-  },
-  {
-   "a": "elke",
-   "b": "iris",
-   "games": 216,
-   "winRate": 0.9722,
-   "expected": 0.9253,
-   "change": 0.047,
-   "z": 2.62,
-   "sure": false
+   "expected": 0.0593,
+   "change": -0.0593,
+   "z": -3.5,
+   "sure": true
   },
   {
    "a": "bruno",
    "b": "elke",
    "games": 180,
    "winRate": 0,
-   "expected": 0.036,
-   "change": -0.036,
-   "z": -2.59,
-   "sure": false
-  },
-  {
-   "a": "dirk",
-   "b": "jett",
-   "games": 202,
-   "winRate": 0.5347,
-   "expected": 0.6207,
-   "change": -0.0861,
-   "z": -2.52,
-   "sure": false
-  },
-  {
-   "a": "ash",
-   "b": "jett",
-   "games": 209,
-   "winRate": 0.512,
-   "expected": 0.5944,
-   "change": -0.0825,
-   "z": -2.43,
-   "sure": false
-  },
-  {
-   "a": "finn",
-   "b": "gara",
-   "games": 221,
-   "winRate": 0.3959,
-   "expected": 0.4734,
-   "change": -0.0775,
-   "z": -2.31,
-   "sure": false
+   "expected": 0.0632,
+   "change": -0.0632,
+   "z": -3.48,
+   "sure": true
   },
   {
    "a": "elke",
    "b": "hugo",
    "games": 184,
-   "winRate": 1,
-   "expected": 0.975,
-   "change": 0.025,
-   "z": 2.17,
+   "winRate": 0.9973,
+   "expected": 0.9412,
+   "change": 0.0561,
+   "z": 3.23,
    "sure": false
   },
   {
-   "a": "dirk",
+   "a": "ash",
    "b": "iris",
-   "games": 216,
-   "winRate": 0.6065,
-   "expected": 0.5395,
-   "change": 0.067,
-   "z": 1.98,
-   "sure": false
-  },
-  {
-   "a": "ash",
-   "b": "cleo",
-   "games": 205,
-   "winRate": 0.6951,
-   "expected": 0.6288,
-   "change": 0.0663,
-   "z": 1.96,
-   "sure": false
-  },
-  {
-   "a": "cleo",
-   "b": "dirk",
-   "games": 177,
-   "winRate": 0.4124,
-   "expected": 0.3458,
-   "change": 0.0666,
-   "z": 1.86,
-   "sure": false
-  },
-  {
-   "a": "bruno",
-   "b": "gara",
-   "games": 202,
-   "winRate": 0.4752,
-   "expected": 0.4122,
-   "change": 0.063,
-   "z": 1.82,
-   "sure": false
-  },
-  {
-   "a": "dirk",
-   "b": "elke",
-   "games": 191,
-   "winRate": 0.0497,
-   "expected": 0.0864,
-   "change": -0.0367,
-   "z": -1.8,
-   "sure": false
-  },
-  {
-   "a": "bruno",
-   "b": "finn",
-   "games": 205,
-   "winRate": 0.4951,
-   "expected": 0.4382,
-   "change": 0.0569,
-   "z": 1.64,
-   "sure": false
-  },
-  {
-   "a": "finn",
-   "b": "hugo",
-   "games": 203,
-   "winRate": 0.6995,
-   "expected": 0.6507,
-   "change": 0.0488,
-   "z": 1.46,
-   "sure": false
-  },
-  {
-   "a": "bruno",
-   "b": "cleo",
-   "games": 198,
-   "winRate": 0.4722,
-   "expected": 0.4274,
-   "change": 0.0449,
-   "z": 1.28,
-   "sure": false
-  },
-  {
-   "a": "hugo",
-   "b": "iris",
-   "games": 188,
-   "winRate": 0.2021,
-   "expected": 0.2413,
-   "change": -0.0392,
-   "z": -1.25,
-   "sure": false
-  },
-  {
-   "a": "bruno",
-   "b": "jett",
-   "games": 199,
-   "winRate": 0.3643,
-   "expected": 0.3923,
-   "change": -0.028,
-   "z": -0.81,
-   "sure": false
-  },
-  {
-   "a": "gara",
-   "b": "jett",
-   "games": 193,
-   "winRate": 0.4974,
-   "expected": 0.4793,
-   "change": 0.0181,
-   "z": 0.5,
-   "sure": false
-  },
-  {
-   "a": "cleo",
-   "b": "finn",
-   "games": 220,
-   "winRate": 0.4977,
-   "expected": 0.5111,
-   "change": -0.0133,
-   "z": -0.4,
-   "sure": false
-  },
-  {
-   "a": "ash",
-   "b": "hugo",
-   "games": 220,
-   "winRate": 0.7773,
-   "expected": 0.7674,
-   "change": 0.0099,
-   "z": 0.35,
-   "sure": false
-  },
-  {
-   "a": "ash",
-   "b": "finn",
-   "games": 196,
-   "winRate": 0.6429,
-   "expected": 0.6391,
-   "change": 0.0037,
-   "z": 0.11,
+   "games": 187,
+   "winRate": 0.5749,
+   "expected": 0.4652,
+   "change": 0.1096,
+   "z": 3.01,
    "sure": false
   },
   {
    "a": "ash",
    "b": "dirk",
    "games": 206,
-   "winRate": 0.4757,
-   "expected": 0.4725,
-   "change": 0.0033,
-   "z": 0.09,
+   "winRate": 0.2888,
+   "expected": 0.382,
+   "change": -0.0931,
+   "z": -2.75,
+   "sure": false
+  },
+  {
+   "a": "dirk",
+   "b": "finn",
+   "games": 204,
+   "winRate": 0.5441,
+   "expected": 0.6359,
+   "change": -0.0918,
+   "z": -2.73,
+   "sure": false
+  },
+  {
+   "a": "hugo",
+   "b": "iris",
+   "games": 188,
+   "winRate": 0.3378,
+   "expected": 0.4307,
+   "change": -0.093,
+   "z": -2.57,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "dirk",
+   "games": 177,
+   "winRate": 0.4407,
+   "expected": 0.3518,
+   "change": 0.0889,
+   "z": 2.48,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "cleo",
+   "games": 198,
+   "winRate": 0.601,
+   "expected": 0.5167,
+   "change": 0.0843,
+   "z": 2.37,
+   "sure": false
+  },
+  {
+   "a": "iris",
+   "b": "jett",
+   "games": 211,
+   "winRate": 0.6327,
+   "expected": 0.5619,
+   "change": 0.0708,
+   "z": 2.07,
+   "sure": false
+  },
+  {
+   "a": "dirk",
+   "b": "gara",
+   "games": 188,
+   "winRate": 0.5638,
+   "expected": 0.6269,
+   "change": -0.063,
+   "z": -1.79,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "iris",
+   "games": 197,
+   "winRate": 0.4848,
+   "expected": 0.4331,
+   "change": 0.0517,
+   "z": 1.46,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "iris",
+   "games": 190,
+   "winRate": 0.4026,
+   "expected": 0.4496,
+   "change": -0.047,
+   "z": -1.3,
+   "sure": false
+  },
+  {
+   "a": "dirk",
+   "b": "jett",
+   "games": 202,
+   "winRate": 0.6064,
+   "expected": 0.6436,
+   "change": -0.0372,
+   "z": -1.1,
+   "sure": false
+  },
+  {
+   "a": "finn",
+   "b": "jett",
+   "games": 226,
+   "winRate": 0.4735,
+   "expected": 0.5083,
+   "change": -0.0349,
+   "z": -1.05,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "hugo",
+   "games": 202,
+   "winRate": 0.4653,
+   "expected": 0.5024,
+   "change": -0.0371,
+   "z": -1.05,
+   "sure": false
+  },
+  {
+   "a": "finn",
+   "b": "iris",
+   "games": 182,
+   "winRate": 0.4808,
+   "expected": 0.4463,
+   "change": 0.0345,
+   "z": 0.94,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "gara",
+   "games": 195,
+   "winRate": 0.4436,
+   "expected": 0.4769,
+   "change": -0.0333,
+   "z": -0.93,
+   "sure": false
+  },
+  {
+   "a": "gara",
+   "b": "jett",
+   "games": 193,
+   "winRate": 0.5492,
+   "expected": 0.5181,
+   "change": 0.0312,
+   "z": 0.87,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "hugo",
+   "games": 212,
+   "winRate": 0.4906,
+   "expected": 0.5191,
+   "change": -0.0286,
+   "z": -0.83,
+   "sure": false
+  },
+  {
+   "a": "finn",
+   "b": "gara",
+   "games": 221,
+   "winRate": 0.4638,
+   "expected": 0.4903,
+   "change": -0.0265,
+   "z": -0.79,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "finn",
+   "games": 196,
+   "winRate": 0.5459,
+   "expected": 0.5191,
+   "change": 0.0268,
+   "z": 0.75,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "bruno",
+   "games": 192,
+   "winRate": 0.5417,
+   "expected": 0.5158,
+   "change": 0.0259,
+   "z": 0.72,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "jett",
+   "games": 197,
+   "winRate": 0.5178,
+   "expected": 0.4949,
+   "change": 0.0228,
+   "z": 0.64,
+   "sure": false
+  },
+  {
+   "a": "dirk",
+   "b": "hugo",
+   "games": 218,
+   "winRate": 0.6697,
+   "expected": 0.6504,
+   "change": 0.0193,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "finn",
+   "games": 205,
+   "winRate": 0.5244,
+   "expected": 0.5033,
+   "change": 0.021,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "a": "dirk",
+   "b": "iris",
+   "games": 216,
+   "winRate": 0.6042,
+   "expected": 0.5847,
+   "change": 0.0195,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "jett",
+   "games": 209,
+   "winRate": 0.5096,
+   "expected": 0.5274,
+   "change": -0.0179,
+   "z": -0.52,
+   "sure": false
+  },
+  {
+   "a": "gara",
+   "b": "hugo",
+   "games": 209,
+   "winRate": 0.5096,
+   "expected": 0.5255,
+   "change": -0.0159,
+   "z": -0.46,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "dirk",
+   "games": 230,
+   "winRate": 0.3543,
+   "expected": 0.3672,
+   "change": -0.0128,
+   "z": -0.4,
+   "sure": false
+  },
+  {
+   "a": "cleo",
+   "b": "finn",
+   "games": 220,
+   "winRate": 0.475,
+   "expected": 0.4866,
+   "change": -0.0116,
+   "z": -0.34,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "cleo",
+   "games": 205,
+   "winRate": 0.5415,
+   "expected": 0.5325,
+   "change": 0.009,
+   "z": 0.26,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "jett",
+   "games": 199,
+   "winRate": 0.5025,
+   "expected": 0.5117,
+   "change": -0.0092,
+   "z": -0.26,
+   "sure": false
+  },
+  {
+   "a": "finn",
+   "b": "hugo",
+   "games": 203,
+   "winRate": 0.5246,
+   "expected": 0.5158,
+   "change": 0.0088,
+   "z": 0.25,
+   "sure": false
+  },
+  {
+   "a": "bruno",
+   "b": "gara",
+   "games": 202,
+   "winRate": 0.4851,
+   "expected": 0.4936,
+   "change": -0.0085,
+   "z": -0.24,
+   "sure": false
+  },
+  {
+   "a": "hugo",
+   "b": "jett",
+   "games": 202,
+   "winRate": 0.4876,
+   "expected": 0.4925,
+   "change": -0.0049,
+   "z": -0.14,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "gara",
+   "games": 196,
+   "winRate": 0.5051,
+   "expected": 0.5094,
+   "change": -0.0043,
+   "z": -0.12,
+   "sure": false
+  },
+  {
+   "a": "ash",
+   "b": "hugo",
+   "games": 220,
+   "winRate": 0.5386,
+   "expected": 0.5349,
+   "change": 0.0038,
+   "z": 0.11,
    "sure": false
   }
  ],
  "moves": [
   {
    "id": "ash",
-   "action": "special",
-   "possible": 34457,
-   "used": 11804,
-   "share": 0.3426,
-   "winRateWhenUsed": 0.5564
-  },
-  {
-   "id": "ash",
    "action": "near",
-   "possible": 109908,
-   "used": 36804,
-   "share": 0.3349,
-   "winRateWhenUsed": 0.5631
+   "possible": 114400,
+   "used": 37320,
+   "share": 0.3262,
+   "winRateWhenUsed": 0.4725
   },
   {
    "id": "ash",
    "action": "block",
-   "possible": 109908,
-   "used": 22360,
-   "share": 0.2034,
-   "winRateWhenUsed": 0.5584
+   "possible": 114400,
+   "used": 23602,
+   "share": 0.2063,
+   "winRateWhenUsed": 0.434
   },
   {
    "id": "ash",
-   "action": "light",
-   "possible": 109908,
-   "used": 15408,
-   "share": 0.1402,
-   "winRateWhenUsed": 0.5004
+   "action": "special",
+   "possible": 52930,
+   "used": 8978,
+   "share": 0.1696,
+   "winRateWhenUsed": 0.4655
   },
   {
    "id": "ash",
    "action": "heavy",
-   "possible": 109908,
-   "used": 13871,
-   "share": 0.1262,
-   "winRateWhenUsed": 0.6157
+   "possible": 114400,
+   "used": 16534,
+   "share": 0.1445,
+   "winRateWhenUsed": 0.4914
   },
   {
    "id": "ash",
-   "action": "away",
-   "possible": 109908,
-   "used": 8333,
-   "share": 0.0758,
-   "winRateWhenUsed": 0.3951
+   "action": "light",
+   "possible": 114400,
+   "used": 11041,
+   "share": 0.0965,
+   "winRateWhenUsed": 0.4689
   },
   {
    "id": "ash",
    "action": "grab",
-   "possible": 109908,
-   "used": 1328,
-   "share": 0.0121,
-   "winRateWhenUsed": 0.6071
+   "possible": 114400,
+   "used": 8642,
+   "share": 0.0755,
+   "winRateWhenUsed": 0.4851
+  },
+  {
+   "id": "ash",
+   "action": "away",
+   "possible": 114400,
+   "used": 8283,
+   "share": 0.0724,
+   "winRateWhenUsed": 0.3335
+  },
+  {
+   "id": "bruno",
+   "action": "away",
+   "possible": 114430,
+   "used": 61090,
+   "share": 0.5339,
+   "winRateWhenUsed": 0.4254
+  },
+  {
+   "id": "bruno",
+   "action": "block",
+   "possible": 114430,
+   "used": 15485,
+   "share": 0.1353,
+   "winRateWhenUsed": 0.4258
+  },
+  {
+   "id": "bruno",
+   "action": "heavy",
+   "possible": 114430,
+   "used": 13367,
+   "share": 0.1168,
+   "winRateWhenUsed": 0.4544
+  },
+  {
+   "id": "bruno",
+   "action": "light",
+   "possible": 114430,
+   "used": 10470,
+   "share": 0.0915,
+   "winRateWhenUsed": 0.4422
   },
   {
    "id": "bruno",
    "action": "special",
-   "possible": 34398,
-   "used": 10541,
-   "share": 0.3064,
-   "winRateWhenUsed": 0.3557
-  },
-  {
-   "id": "bruno",
-   "action": "light",
-   "possible": 114148,
-   "used": 34039,
-   "share": 0.2982,
-   "winRateWhenUsed": 0.3764
-  },
-  {
-   "id": "bruno",
-   "action": "away",
-   "possible": 114148,
-   "used": 27041,
-   "share": 0.2369,
-   "winRateWhenUsed": 0.3273
-  },
-  {
-   "id": "bruno",
-   "action": "heavy",
-   "possible": 114148,
-   "used": 26954,
-   "share": 0.2361,
-   "winRateWhenUsed": 0.3955
-  },
-  {
-   "id": "bruno",
-   "action": "block",
-   "possible": 114148,
-   "used": 7080,
-   "share": 0.062,
-   "winRateWhenUsed": 0.3303
+   "possible": 73927,
+   "used": 4385,
+   "share": 0.0593,
+   "winRateWhenUsed": 0.4365
   },
   {
    "id": "bruno",
    "action": "grab",
-   "possible": 114148,
-   "used": 4623,
-   "share": 0.0405,
-   "winRateWhenUsed": 0.4506
+   "possible": 114430,
+   "used": 5611,
+   "share": 0.049,
+   "winRateWhenUsed": 0.4422
   },
   {
    "id": "bruno",
    "action": "near",
-   "possible": 114148,
-   "used": 3870,
-   "share": 0.0339,
-   "winRateWhenUsed": 0.3305
-  },
-  {
-   "id": "cleo",
-   "action": "light",
-   "possible": 107983,
-   "used": 54670,
-   "share": 0.5063,
-   "winRateWhenUsed": 0.4674
-  },
-  {
-   "id": "cleo",
-   "action": "special",
-   "possible": 37499,
-   "used": 9797,
-   "share": 0.2613,
-   "winRateWhenUsed": 0.4252
+   "possible": 114430,
+   "used": 4022,
+   "share": 0.0351,
+   "winRateWhenUsed": 0.4178
   },
   {
    "id": "cleo",
    "action": "away",
-   "possible": 107983,
-   "used": 19490,
-   "share": 0.1805,
-   "winRateWhenUsed": 0.3598
+   "possible": 109949,
+   "used": 31273,
+   "share": 0.2844,
+   "winRateWhenUsed": 0.4168
   },
   {
    "id": "cleo",
    "action": "block",
-   "possible": 107983,
-   "used": 11878,
-   "share": 0.11,
-   "winRateWhenUsed": 0.4167
+   "possible": 109949,
+   "used": 28679,
+   "share": 0.2608,
+   "winRateWhenUsed": 0.4081
   },
   {
    "id": "cleo",
-   "action": "heavy",
-   "possible": 107983,
-   "used": 6410,
-   "share": 0.0594,
-   "winRateWhenUsed": 0.4719
+   "action": "light",
+   "possible": 109949,
+   "used": 23821,
+   "share": 0.2167,
+   "winRateWhenUsed": 0.4635
   },
   {
    "id": "cleo",
    "action": "grab",
-   "possible": 107983,
-   "used": 4674,
-   "share": 0.0433,
+   "possible": 109949,
+   "used": 12006,
+   "share": 0.1092,
+   "winRateWhenUsed": 0.471
+  },
+  {
+   "id": "cleo",
+   "action": "special",
+   "possible": 67240,
+   "used": 5459,
+   "share": 0.0812,
+   "winRateWhenUsed": 0.4456
+  },
+  {
+   "id": "cleo",
+   "action": "near",
+   "possible": 109949,
+   "used": 4932,
+   "share": 0.0449,
+   "winRateWhenUsed": 0.4145
+  },
+  {
+   "id": "cleo",
+   "action": "heavy",
+   "possible": 109949,
+   "used": 3779,
+   "share": 0.0344,
+   "winRateWhenUsed": 0.4561
+  },
+  {
+   "id": "dirk",
+   "action": "near",
+   "possible": 117938,
+   "used": 55363,
+   "share": 0.4694,
+   "winRateWhenUsed": 0.5796
+  },
+  {
+   "id": "dirk",
+   "action": "special",
+   "possible": 50659,
+   "used": 9746,
+   "share": 0.1924,
+   "winRateWhenUsed": 0.5755
+  },
+  {
+   "id": "dirk",
+   "action": "block",
+   "possible": 117938,
+   "used": 22493,
+   "share": 0.1907,
+   "winRateWhenUsed": 0.5698
+  },
+  {
+   "id": "dirk",
+   "action": "heavy",
+   "possible": 117938,
+   "used": 12863,
+   "share": 0.1091,
+   "winRateWhenUsed": 0.5747
+  },
+  {
+   "id": "dirk",
+   "action": "light",
+   "possible": 117938,
+   "used": 11440,
+   "share": 0.097,
+   "winRateWhenUsed": 0.5574
+  },
+  {
+   "id": "dirk",
+   "action": "away",
+   "possible": 117938,
+   "used": 3181,
+   "share": 0.027,
+   "winRateWhenUsed": 0.4932
+  },
+  {
+   "id": "dirk",
+   "action": "grab",
+   "possible": 117938,
+   "used": 2852,
+   "share": 0.0242,
+   "winRateWhenUsed": 0.5993
+  },
+  {
+   "id": "elke",
+   "action": "special",
+   "possible": 15352,
+   "used": 10949,
+   "share": 0.7132,
+   "winRateWhenUsed": 0.9199
+  },
+  {
+   "id": "elke",
+   "action": "block",
+   "possible": 71622,
+   "used": 28673,
+   "share": 0.4003,
+   "winRateWhenUsed": 0.9116
+  },
+  {
+   "id": "elke",
+   "action": "light",
+   "possible": 71622,
+   "used": 12577,
+   "share": 0.1756,
+   "winRateWhenUsed": 0.965
+  },
+  {
+   "id": "elke",
+   "action": "near",
+   "possible": 71622,
+   "used": 11710,
+   "share": 0.1635,
+   "winRateWhenUsed": 0.9956
+  },
+  {
+   "id": "elke",
+   "action": "away",
+   "possible": 71622,
+   "used": 5395,
+   "share": 0.0753,
+   "winRateWhenUsed": 0.9089
+  },
+  {
+   "id": "elke",
+   "action": "grab",
+   "possible": 71622,
+   "used": 1695,
+   "share": 0.0237,
+   "winRateWhenUsed": 0.9572
+  },
+  {
+   "id": "elke",
+   "action": "heavy",
+   "possible": 71622,
+   "used": 623,
+   "share": 0.0087,
+   "winRateWhenUsed": 0.9364
+  },
+  {
+   "id": "finn",
+   "action": "away",
+   "possible": 114530,
+   "used": 60772,
+   "share": 0.5306,
+   "winRateWhenUsed": 0.4313
+  },
+  {
+   "id": "finn",
+   "action": "block",
+   "possible": 114530,
+   "used": 22845,
+   "share": 0.1995,
+   "winRateWhenUsed": 0.4269
+  },
+  {
+   "id": "finn",
+   "action": "light",
+   "possible": 114530,
+   "used": 9017,
+   "share": 0.0787,
+   "winRateWhenUsed": 0.4754
+  },
+  {
+   "id": "finn",
+   "action": "grab",
+   "possible": 114530,
+   "used": 8570,
+   "share": 0.0748,
+   "winRateWhenUsed": 0.4852
+  },
+  {
+   "id": "finn",
+   "action": "heavy",
+   "possible": 114530,
+   "used": 8143,
+   "share": 0.0711,
    "winRateWhenUsed": 0.4772
   },
   {
-   "id": "cleo",
-   "action": "near",
-   "possible": 107983,
-   "used": 1064,
-   "share": 0.0099,
-   "winRateWhenUsed": 0.3222
-  },
-  {
-   "id": "dirk",
-   "action": "near",
-   "possible": 117679,
-   "used": 58672,
-   "share": 0.4986,
-   "winRateWhenUsed": 0.5832
-  },
-  {
-   "id": "dirk",
-   "action": "block",
-   "possible": 117679,
-   "used": 29038,
-   "share": 0.2468,
-   "winRateWhenUsed": 0.5884
-  },
-  {
-   "id": "dirk",
-   "action": "special",
-   "possible": 48251,
-   "used": 11175,
-   "share": 0.2316,
-   "winRateWhenUsed": 0.5835
-  },
-  {
-   "id": "dirk",
-   "action": "light",
-   "possible": 117679,
-   "used": 9194,
-   "share": 0.0781,
-   "winRateWhenUsed": 0.4957
-  },
-  {
-   "id": "dirk",
-   "action": "heavy",
-   "possible": 117679,
-   "used": 6526,
-   "share": 0.0555,
-   "winRateWhenUsed": 0.5835
-  },
-  {
-   "id": "dirk",
-   "action": "away",
-   "possible": 117679,
-   "used": 2461,
-   "share": 0.0209,
-   "winRateWhenUsed": 0.3533
-  },
-  {
-   "id": "dirk",
-   "action": "grab",
-   "possible": 117679,
-   "used": 613,
-   "share": 0.0052,
-   "winRateWhenUsed": 0.5505
-  },
-  {
-   "id": "elke",
-   "action": "special",
-   "possible": 12602,
-   "used": 12146,
-   "share": 0.9638,
-   "winRateWhenUsed": 0.9371
-  },
-  {
-   "id": "elke",
-   "action": "block",
-   "possible": 68690,
-   "used": 39211,
-   "share": 0.5708,
-   "winRateWhenUsed": 0.9371
-  },
-  {
-   "id": "elke",
-   "action": "near",
-   "possible": 68690,
-   "used": 13202,
-   "share": 0.1922,
-   "winRateWhenUsed": 0.9836
-  },
-  {
-   "id": "elke",
-   "action": "away",
-   "possible": 68690,
-   "used": 3310,
-   "share": 0.0482,
-   "winRateWhenUsed": 0.9311
-  },
-  {
-   "id": "elke",
-   "action": "grab",
-   "possible": 68690,
-   "used": 327,
-   "share": 0.0048,
-   "winRateWhenUsed": 0.9878
-  },
-  {
-   "id": "elke",
-   "action": "heavy",
-   "possible": 68690,
-   "used": 257,
-   "share": 0.0037,
-   "winRateWhenUsed": 0.9559
-  },
-  {
-   "id": "elke",
-   "action": "light",
-   "possible": 68690,
-   "used": 237,
-   "share": 0.0035,
-   "winRateWhenUsed": 0.961
-  },
-  {
-   "id": "finn",
-   "action": "away",
-   "possible": 113846,
-   "used": 40122,
-   "share": 0.3524,
-   "winRateWhenUsed": 0.4113
-  },
-  {
-   "id": "finn",
-   "action": "light",
-   "possible": 113846,
-   "used": 26907,
-   "share": 0.2363,
-   "winRateWhenUsed": 0.4641
-  },
-  {
    "id": "finn",
    "action": "special",
-   "possible": 51005,
-   "used": 8471,
-   "share": 0.1661,
-   "winRateWhenUsed": 0.4124
-  },
-  {
-   "id": "finn",
-   "action": "heavy",
-   "possible": 113846,
-   "used": 14832,
-   "share": 0.1303,
-   "winRateWhenUsed": 0.4602
-  },
-  {
-   "id": "finn",
-   "action": "block",
-   "possible": 113846,
-   "used": 13654,
-   "share": 0.1199,
-   "winRateWhenUsed": 0.416
-  },
-  {
-   "id": "finn",
-   "action": "grab",
-   "possible": 113846,
-   "used": 9657,
-   "share": 0.0848,
-   "winRateWhenUsed": 0.4633
+   "possible": 76409,
+   "used": 4221,
+   "share": 0.0552,
+   "winRateWhenUsed": 0.466
   },
   {
    "id": "finn",
    "action": "near",
-   "possible": 113846,
-   "used": 203,
-   "share": 0.0018,
-   "winRateWhenUsed": 0.0069
-  },
-  {
-   "id": "gara",
-   "action": "special",
-   "possible": 30918,
-   "used": 10658,
-   "share": 0.3447,
-   "winRateWhenUsed": 0.4404
-  },
-  {
-   "id": "gara",
-   "action": "light",
-   "possible": 109817,
-   "used": 30158,
-   "share": 0.2746,
-   "winRateWhenUsed": 0.4518
+   "possible": 114530,
+   "used": 962,
+   "share": 0.0084,
+   "winRateWhenUsed": 0.4429
   },
   {
    "id": "gara",
    "action": "near",
-   "possible": 109817,
-   "used": 26356,
-   "share": 0.24,
-   "winRateWhenUsed": 0.419
+   "possible": 115025,
+   "used": 30344,
+   "share": 0.2638,
+   "winRateWhenUsed": 0.4369
   },
   {
    "id": "gara",
    "action": "heavy",
-   "possible": 109817,
-   "used": 22846,
-   "share": 0.208,
-   "winRateWhenUsed": 0.4512
-  },
-  {
-   "id": "gara",
-   "action": "away",
-   "possible": 109817,
-   "used": 12225,
-   "share": 0.1113,
-   "winRateWhenUsed": 0.3151
+   "possible": 115025,
+   "used": 22732,
+   "share": 0.1976,
+   "winRateWhenUsed": 0.4725
   },
   {
    "id": "gara",
    "action": "block",
-   "possible": 109817,
-   "used": 7320,
-   "share": 0.0667,
-   "winRateWhenUsed": 0.3844
+   "possible": 115025,
+   "used": 20094,
+   "share": 0.1747,
+   "winRateWhenUsed": 0.4085
   },
   {
    "id": "gara",
-   "action": "grab",
-   "possible": 109817,
-   "used": 254,
-   "share": 0.0023,
-   "winRateWhenUsed": 0.4892
-  },
-  {
-   "id": "hugo",
-   "action": "away",
-   "possible": 115234,
-   "used": 27797,
-   "share": 0.2412,
-   "winRateWhenUsed": 0.2391
-  },
-  {
-   "id": "hugo",
    "action": "light",
-   "possible": 115234,
-   "used": 26457,
-   "share": 0.2296,
-   "winRateWhenUsed": 0.2882
-  },
-  {
-   "id": "hugo",
-   "action": "heavy",
-   "possible": 115234,
-   "used": 26387,
-   "share": 0.229,
-   "winRateWhenUsed": 0.3149
-  },
-  {
-   "id": "hugo",
-   "action": "block",
-   "possible": 115234,
-   "used": 18709,
-   "share": 0.1624,
-   "winRateWhenUsed": 0.2173
-  },
-  {
-   "id": "hugo",
-   "action": "special",
-   "possible": 60104,
-   "used": 6656,
-   "share": 0.1107,
-   "winRateWhenUsed": 0.2967
-  },
-  {
-   "id": "hugo",
-   "action": "grab",
-   "possible": 115234,
-   "used": 5013,
-   "share": 0.0435,
-   "winRateWhenUsed": 0.3086
-  },
-  {
-   "id": "hugo",
-   "action": "near",
-   "possible": 115234,
-   "used": 4215,
-   "share": 0.0366,
-   "winRateWhenUsed": 0.1848
-  },
-  {
-   "id": "iris",
-   "action": "light",
-   "possible": 95343,
-   "used": 52995,
-   "share": 0.5558,
-   "winRateWhenUsed": 0.576
-  },
-  {
-   "id": "iris",
-   "action": "special",
-   "possible": 21104,
-   "used": 10233,
-   "share": 0.4849,
-   "winRateWhenUsed": 0.5448
-  },
-  {
-   "id": "iris",
-   "action": "away",
-   "possible": 95343,
-   "used": 11669,
-   "share": 0.1224,
-   "winRateWhenUsed": 0.514
-  },
-  {
-   "id": "iris",
-   "action": "heavy",
-   "possible": 95343,
-   "used": 10240,
-   "share": 0.1074,
-   "winRateWhenUsed": 0.5761
-  },
-  {
-   "id": "iris",
-   "action": "block",
-   "possible": 95343,
-   "used": 7760,
-   "share": 0.0814,
-   "winRateWhenUsed": 0.5587
-  },
-  {
-   "id": "iris",
-   "action": "grab",
-   "possible": 95343,
-   "used": 2063,
-   "share": 0.0216,
-   "winRateWhenUsed": 0.6988
-  },
-  {
-   "id": "iris",
-   "action": "near",
-   "possible": 95343,
-   "used": 383,
-   "share": 0.004,
-   "winRateWhenUsed": 0.148
-  },
-  {
-   "id": "jett",
-   "action": "special",
-   "possible": 25816,
-   "used": 11239,
-   "share": 0.4354,
+   "possible": 115025,
+   "used": 15544,
+   "share": 0.1351,
    "winRateWhenUsed": 0.461
   },
   {
-   "id": "jett",
+   "id": "gara",
+   "action": "away",
+   "possible": 115025,
+   "used": 15479,
+   "share": 0.1346,
+   "winRateWhenUsed": 0.3987
+  },
+  {
+   "id": "gara",
+   "action": "special",
+   "possible": 72476,
+   "used": 4793,
+   "share": 0.0661,
+   "winRateWhenUsed": 0.4748
+  },
+  {
+   "id": "gara",
+   "action": "grab",
+   "possible": 115025,
+   "used": 6039,
+   "share": 0.0525,
+   "winRateWhenUsed": 0.4909
+  },
+  {
+   "id": "hugo",
+   "action": "away",
+   "possible": 115427,
+   "used": 53014,
+   "share": 0.4593,
+   "winRateWhenUsed": 0.4111
+  },
+  {
+   "id": "hugo",
+   "action": "block",
+   "possible": 115427,
+   "used": 19477,
+   "share": 0.1687,
+   "winRateWhenUsed": 0.4023
+  },
+  {
+   "id": "hugo",
+   "action": "heavy",
+   "possible": 115427,
+   "used": 15081,
+   "share": 0.1307,
+   "winRateWhenUsed": 0.4367
+  },
+  {
+   "id": "hugo",
    "action": "light",
-   "possible": 105072,
-   "used": 30514,
-   "share": 0.2904,
-   "winRateWhenUsed": 0.4705
+   "possible": 115427,
+   "used": 13051,
+   "share": 0.1131,
+   "winRateWhenUsed": 0.4292
+  },
+  {
+   "id": "hugo",
+   "action": "grab",
+   "possible": 115427,
+   "used": 8280,
+   "share": 0.0717,
+   "winRateWhenUsed": 0.4038
+  },
+  {
+   "id": "hugo",
+   "action": "special",
+   "possible": 82521,
+   "used": 3131,
+   "share": 0.0379,
+   "winRateWhenUsed": 0.4128
+  },
+  {
+   "id": "hugo",
+   "action": "near",
+   "possible": 115427,
+   "used": 3393,
+   "share": 0.0294,
+   "winRateWhenUsed": 0.3453
+  },
+  {
+   "id": "iris",
+   "action": "light",
+   "possible": 104852,
+   "used": 35241,
+   "share": 0.3361,
+   "winRateWhenUsed": 0.5307
+  },
+  {
+   "id": "iris",
+   "action": "special",
+   "possible": 39538,
+   "used": 9404,
+   "share": 0.2378,
+   "winRateWhenUsed": 0.5245
+  },
+  {
+   "id": "iris",
+   "action": "away",
+   "possible": 104852,
+   "used": 21468,
+   "share": 0.2047,
+   "winRateWhenUsed": 0.4612
+  },
+  {
+   "id": "iris",
+   "action": "block",
+   "possible": 104852,
+   "used": 19155,
+   "share": 0.1827,
+   "winRateWhenUsed": 0.4773
+  },
+  {
+   "id": "iris",
+   "action": "grab",
+   "possible": 104852,
+   "used": 7709,
+   "share": 0.0735,
+   "winRateWhenUsed": 0.5796
+  },
+  {
+   "id": "iris",
+   "action": "heavy",
+   "possible": 104852,
+   "used": 7688,
+   "share": 0.0733,
+   "winRateWhenUsed": 0.527
+  },
+  {
+   "id": "iris",
+   "action": "near",
+   "possible": 104852,
+   "used": 4187,
+   "share": 0.0399,
+   "winRateWhenUsed": 0.6004
   },
   {
    "id": "jett",
    "action": "near",
-   "possible": 105072,
-   "used": 21334,
-   "share": 0.203,
-   "winRateWhenUsed": 0.4505
-  },
-  {
-   "id": "jett",
-   "action": "away",
-   "possible": 105072,
-   "used": 14346,
-   "share": 0.1365,
-   "winRateWhenUsed": 0.3601
+   "possible": 114763,
+   "used": 31511,
+   "share": 0.2746,
+   "winRateWhenUsed": 0.431
   },
   {
    "id": "jett",
    "action": "block",
-   "possible": 105072,
-   "used": 12029,
-   "share": 0.1145,
-   "winRateWhenUsed": 0.436
+   "possible": 114763,
+   "used": 20886,
+   "share": 0.182,
+   "winRateWhenUsed": 0.3925
   },
   {
    "id": "jett",
-   "action": "heavy",
-   "possible": 105072,
-   "used": 11207,
-   "share": 0.1067,
-   "winRateWhenUsed": 0.5683
+   "action": "light",
+   "possible": 114763,
+   "used": 19601,
+   "share": 0.1708,
+   "winRateWhenUsed": 0.4436
   },
   {
    "id": "jett",
    "action": "grab",
-   "possible": 105072,
-   "used": 4403,
-   "share": 0.0419,
-   "winRateWhenUsed": 0.5668
+   "possible": 114763,
+   "used": 15530,
+   "share": 0.1353,
+   "winRateWhenUsed": 0.4698
+  },
+  {
+   "id": "jett",
+   "action": "away",
+   "possible": 114763,
+   "used": 14532,
+   "share": 0.1266,
+   "winRateWhenUsed": 0.3881
+  },
+  {
+   "id": "jett",
+   "action": "special",
+   "possible": 69051,
+   "used": 5387,
+   "share": 0.078,
+   "winRateWhenUsed": 0.4532
+  },
+  {
+   "id": "jett",
+   "action": "heavy",
+   "possible": 114763,
+   "used": 7316,
+   "share": 0.0637,
+   "winRateWhenUsed": 0.4747
   }
  ]
 }

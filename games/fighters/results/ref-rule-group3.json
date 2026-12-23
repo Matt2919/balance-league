@@ -1,0 +1,149 @@
+{
+ "summary": {
+  "game": "fighters",
+  "matches": 10000,
+  "seed": 30000000,
+  "patch": "rule.json",
+  "player": "learned",
+  "seconds": 9.2,
+  "matchesPerSecond": 1091.6,
+  "averageLength": 110.3,
+  "ends": {
+   "time": 8155,
+   "knockout": 1809,
+   "double knockout": 36
+  },
+  "leftWinRate": 0.5041,
+  "spread": {
+   "all": {
+    "pieces": 10,
+    "measured": 0.1434,
+    "corrected": 0.143,
+    "outside45to55": 5
+   }
+  },
+  "playerNoise": 0.0161
+ },
+ "pieces": [
+  {
+   "id": "elke",
+   "name": "Elke",
+   "games": 2044,
+   "wins": 1839,
+   "draws": 76,
+   "winRate": 0.9183,
+   "ci95": [
+    0.9056,
+    0.9294
+   ]
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "games": 2051,
+   "wins": 391,
+   "draws": 1278,
+   "winRate": 0.5022,
+   "ci95": [
+    0.4806,
+    0.5238
+   ]
+  },
+  {
+   "id": "gara",
+   "name": "Gara",
+   "games": 1978,
+   "wins": 198,
+   "draws": 1542,
+   "winRate": 0.4899,
+   "ci95": [
+    0.4679,
+    0.5119
+   ]
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "games": 1943,
+   "wins": 215,
+   "draws": 1461,
+   "winRate": 0.4866,
+   "ci95": [
+    0.4644,
+    0.5088
+   ]
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "games": 1968,
+   "wins": 134,
+   "draws": 1532,
+   "winRate": 0.4573,
+   "ci95": [
+    0.4354,
+    0.4794
+   ]
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "games": 2059,
+   "wins": 219,
+   "draws": 1425,
+   "winRate": 0.4524,
+   "ci95": [
+    0.431,
+    0.474
+   ]
+  },
+  {
+   "id": "jett",
+   "name": "Jett",
+   "games": 2068,
+   "wins": 129,
+   "draws": 1584,
+   "winRate": 0.4454,
+   "ci95": [
+    0.4241,
+    0.4669
+   ]
+  },
+  {
+   "id": "finn",
+   "name": "Finn",
+   "games": 1960,
+   "wins": 78,
+   "draws": 1469,
+   "winRate": 0.4145,
+   "ci95": [
+    0.3929,
+    0.4365
+   ]
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "games": 1941,
+   "wins": 104,
+   "draws": 1393,
+   "winRate": 0.4124,
+   "ci95": [
+    0.3907,
+    0.4345
+   ]
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "games": 1988,
+   "wins": 106,
+   "draws": 1414,
+   "winRate": 0.409,
+   "ci95": [
+    0.3875,
+    0.4307
+   ]
+  }
+ ]
+}

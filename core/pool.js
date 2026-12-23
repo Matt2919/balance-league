@@ -4,7 +4,7 @@ const path = require('path');
 const { Worker } = require('worker_threads');
 
 function run(job, args) {
-  const of = Math.max(1, Math.min(args.copies || Infinity, os.cpus().length - 1));
+  const of = Math.max(1, Math.min(args.copies || Infinity, args.most || Infinity, os.cpus().length - 1));
   return Promise.all(Array.from({ length: of }, (_, part) => new Promise((resolve, reject) => {
     const w = new Worker(path.join(__dirname, 'worker.js'), { workerData: { job, part, of, args } });
     w.once('message', resolve);

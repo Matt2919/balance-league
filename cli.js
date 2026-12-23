@@ -2,14 +2,12 @@
 // The balance league:  node cli.js <command> <game> ...   (no arguments: help)
 const fs = require('fs');
 const path = require('path');
-const { spawn } = require('child_process');
 const { load, names, play } = require('./core/game');
 const pool = require('./core/pool');
 const Patch = require('./core/patch');
-const Learn = require('./core/learn');
 const { inspect, editable } = require('./core/contract');
 const { closeAll } = require('./core/program');
-const { Z, round, pct, se, wilson, spread } = require('./core/stats');
+const { Z, round, pct, se, wilson, spread, styles } = require('./core/stats');
 const Real = require('./core/real');
 
 const HELP = `node cli.js <command> <game> [arguments] [--patch file] [--brain file | random]
@@ -22,7 +20,7 @@ Start here
 
 One step at a time
   games                                list the games in games/
-  learn    <game> [rounds] [matches] [seed]   teach a player by self-play -> brain.json, or the --brain file
+  learn    <game> [rounds] [matches] [seed]   teach players by self-play, 4 or --players n -> brain.json, or the --brain file
   measure  <game> [matches] [seed] [name]   win rate of every piece in random loadouts -> results/<name>.json, .md
   levers   <game> [matches]            which numbers make a piece stronger? -> results/levers.json, for tune
   tune     <game> [rounds] [matches]   no-agent balancer: nudge the furthest outliers -> patches/rule.json
@@ -30,6 +28,10 @@ One step at a time
   probe    <game> <patch> [matches]    quick test of the patched pieces (never uses the referee's seeds)
   league   <game> [name]               round robin of the drafted teams in teams/*.json
   referee  <game> <before> <after>...  compare measured results and judge each patch -> results/referee.md
+
+Your targets
+  targets  <game> [matches]            does the game meet targets.json, and did an update break any? Exits with 1 if so
+  accept   <game>                      compare later updates with the last "targets" run -> accepted.json
 
 Look closer
   skill    <game> [matches]            every piece with beginners, average and strong players -> results/skill.json
@@ -45,12 +47,13 @@ Real matches
 
 --skill 0.25   measure, tune, probe or league with weaker players (0 to 1)
 --meta         draw the teams seen in real matches instead of random ones
---real         tune toward what real matches show`;
+--real         tune toward what real matches show
+--strict       targets also exits with 1 when a target is unsure, or was missed before too`;
 
 const argv = process.argv.slice(2);
 const flag = (name) => { const at = argv.indexOf('--' + name); return at < 0 ? undefined : argv.splice(at, 2)[1]; };
 const has = (name) => { const at = argv.indexOf('--' + name); return at >= 0 && !!argv.splice(at, 1); };
-const options = { patch: flag('patch'), brain: flag('brain'), skill: flag('skill'), meta: has('meta'), real: has('real') };
+const options = { patch: flag('patch'), brain: flag('brain'), skill: flag('skill'), players: flag('players'), meta: has('meta'), real: has('real'), strict: has('strict') };
 const [command, gameName, ...rest] = argv;
 const add = (into, from) => { for (const k in from) into[k] = typeof from[k] === 'object' ? add(into[k] || {}, from[k]) : (into[k] || 0) + from[k]; return into; };
 const total = (parts) => parts.reduce(add, {});
@@ -119,26 +122,28 @@ const commands = {
     const { game, file, save, args } = open();
     if (game.play) stop(`${game.name} plays itself; there is nothing to learn.`);
     if (args.patch) Patch.apply(game, Patch.read(args.patch));
-    const t0 = Date.now(), curve = [];
-    const { net, first, best, played } = Learn.learn(game, { rounds: +rounds, matches: +matches, seed: +seed, log: (p) => { curve.push(p); console.log(`round ${p.round}: ${p.played} matches played, beats random play in ${pct(p.againstRandom)}`); } });
-    const target = args.brain, extra = options.brain ? '-' + path.basename(target, '.json') : '';
-    fs.writeFileSync(target, JSON.stringify({ game: game.name, patch: args.patch && path.basename(args.patch), played, net }) + '\n');
-    save(`work/first${extra}.json`, JSON.stringify({ net: first }));
-    const exam = async (rival) => { const s = total(await pool.run('duel', { ...args, brain: target, rival, matches: 4000 })); return round(s[1] / s[0]); };
-    const report = { played, seed: +seed, kept: curve[best].round, seconds: round((Date.now() - t0) / 1000, 1), curve, exam: { matches: 4000, againstRandom: await exam(null), againstRoundOne: await exam(file(`work/first${extra}.json`)) } };
+    const t0 = Date.now(), count = +(options.players || 4), target = args.brain, extra = options.brain ? '-' + path.basename(target, '.json') : '';
+    if (!(count >= 1 && count <= 16)) stop('--players is a number from 1 to 16.');
+    // each has its own seeds, so no two of them saw the same matches
+    const seeds = Array.from({ length: count }, (_, i) => +seed + i), found = (await pool.run('teach', { ...args, brain: undefined, seeds, most: count, rounds: +rounds, matches: +matches })).flat().sort((a, b) => a.seed - b.seed);
+    const write = (to, key) => { fs.mkdirSync(path.dirname(to), { recursive: true }); fs.writeFileSync(to, JSON.stringify({ game: game.name, patch: args.patch && path.basename(args.patch), played: found[0].played, nets: found.map((p) => p[key]) }) + '\n'); };
+    write(target, 'net');
+    write(file(`work/first${extra}.json`), 'first');
+    const exam = async (rival) => { const s = total(await pool.run('duel', { ...args, patch: undefined, brain: target, rival, matches: 4000 })); return round(s[1] / s[0]); };
+    const report = { seconds: round((Date.now() - t0) / 1000, 1), players: found.map(({ seed, played, kept, curve }) => ({ seed, played, kept, curve })), exam: { matches: 4000, againstRandom: await exam(null), againstRoundOne: await exam(file(`work/first${extra}.json`)) } };
     save(`results/learning${extra}.json`, report);
-    console.log(`Kept the player from round ${report.kept}. Exam on 4,000 unseen matches: ${pct(report.exam.againstRandom)} against random play, ${pct(report.exam.againstRoundOne)} against itself after round 1. ${report.seconds}s.`);
+    console.log(`Taught ${count} player${count > 1 ? 's' : ''} apart. Exam on 4,000 unseen matches: ${pct(report.exam.againstRandom)} against random play, ${pct(report.exam.againstRoundOne)} against themselves after round 1. ${report.seconds}s.`);
   },
 
   async measure(matches = 20000, seed = 1000000, name = 'baseline') {
     const { game, save, args } = open(), t0 = Date.now();
     const sum = total(await pool.run('measure', { ...args, matches: +matches, seed: +seed })), seconds = (Date.now() - t0) / 1000;
-    const rows = rowsOf(game, sum.pieces), s = spreads(rows), left = (sum.left[0] + sum.left[2] / 2) / matches;
-    const summary = { game: game.name, matches: +matches, seed: +seed, patch: args.patch && path.basename(args.patch), player: game.play ? 'built in' : args.brain ? 'learned' : 'random', skill: args.skill, teams: args.drafts && 'as in real matches', seconds: round(seconds, 1), matchesPerSecond: round(matches / seconds, 1), averageLength: round(sum.length / matches, 1), ends: sum.reasons, leftWinRate: round(left), spread: s };
+    const rows = rowsOf(game, sum.pieces), s = spreads(rows), style = styles(sum.pieces), left = (sum.left[0] + sum.left[2] / 2) / matches;
+    const summary = { game: game.name, matches: +matches, seed: +seed, patch: args.patch && path.basename(args.patch), player: game.play ? 'built in' : args.brain ? 'learned' : 'random', skill: args.skill, teams: args.drafts && 'as in real matches', seconds: round(seconds, 1), matchesPerSecond: round(matches / seconds, 1), averageLength: round(sum.length / matches, 1), ends: sum.reasons, leftWinRate: round(left), spread: s, playerNoise: style ? round(style) : undefined };
     const extra = Object.keys(rows[0]).filter((k) => !['id', 'name', 'group', 'games', 'wins', 'draws', 'winRate', 'ci95'].includes(k));
     const table = (list) => [`| Piece | Games | Win rate | 95% interval | ${extra.join(' | ')} |`, '|---|---|---|---|' + '---|'.repeat(extra.length || 1)].concat(list.map((r) => `| ${r.name} | ${r.games} | ${pct(r.winRate)} | ${pct(r.ci95[0])} to ${pct(r.ci95[1])} | ${extra.map((k) => r[k]).join(' | ')} |`)).join('\n');
     const md = [`# ${game.title}: ${name}`, '', `${matches} random matches from seed ${seed}, ${summary.matchesPerSecond} per second, ${summary.player} player. Left side won ${pct(left)}. Ends: ${JSON.stringify(sum.reasons)}.`, '',
-      `Spread of win rates around 50% (standard deviation, sampling noise removed): ${Object.entries(s).map(([k, v]) => `${k} ${pct(v.corrected)}`).join(', ')}. ${s.all.outside45to55} of ${rows.length} pieces are outside 45% to 55%.`, ''];
+      `Spread of win rates around 50% (standard deviation, sampling noise removed): ${Object.entries(s).map(([k, v]) => `${k} ${pct(v.corrected)}`).join(', ')}. ${s.all.outside45to55} of ${rows.length} pieces are outside 45% to 55%.${style ? ` The players have their own styles, so a win rate may be off by about ${pct(Z * style)} on top of the interval.` : ''}`, ''];
     for (const g of new Set(rows.map((r) => r.group))) {
       const list = rows.filter((r) => r.group === g), label = g ? ` (${g})` : '';
       if (list.length <= 24) md.push(`## Win rates${label}`, '', table(list), '');
@@ -262,22 +267,18 @@ const commands = {
     console.log(md);
   },
 
-  // From rules to report. A learned game is judged with two separately taught players, since one can mislead.
+  // From rules to report.
   async auto(matches = 10000) {
-    const { game, file } = open(), step = (text) => console.log(`\n== ${text}`), second = file('work/second.json');
+    const { game, file } = open(), step = (text) => console.log(`\n== ${text}`);
     step('Checking the adapter');
     await commands.check();
     if (process.exitCode) return;
     // a player is taught again when a file next to it has changed since
-    const changed = Math.max(...fs.readdirSync(game.dir, { withFileTypes: true }).filter((f) => f.isFile() && f.name !== 'brain.json').map((f) => fs.statSync(file(f.name)).mtimeMs));
-    const teach = (brain, seed) => new Promise((resolve) => {
-      if (fs.existsSync(brain) && fs.statSync(brain).mtimeMs > changed) { console.log(`Already taught: ${brain}`); return resolve(); }
-      spawn(process.execPath, [__filename, 'learn', gameName, 25, 400, seed, '--brain', brain], { stdio: 'inherit' }).on('close', (code) => (code ? stop('Teaching failed.') : resolve()));
-    });
+    const changed = Math.max(...fs.readdirSync(game.dir, { withFileTypes: true }).filter((f) => f.isFile() && !['brain.json', 'targets.json', 'accepted.json'].includes(f.name)).map((f) => fs.statSync(file(f.name)).mtimeMs));
     if (!game.play) {
-      step('Teaching two players');
-      fs.mkdirSync(path.dirname(second), { recursive: true });
-      await Promise.all([teach(file('brain.json'), 1), teach(second, 2)]);
+      step('Teaching');
+      if (fs.existsSync(file('brain.json')) && fs.statSync(file('brain.json')).mtimeMs > changed) console.log(`Already taught: ${file('brain.json')}`);
+      else await commands.learn();
     }
     step('Measuring every piece');
     await commands.measure(matches);
@@ -291,30 +292,27 @@ const commands = {
       step('Maps, sides, partners, opponents and actions');
       await commands.detail(matches);
       if (game.rules) { step('The numbers of the game itself'); await commands.rules(matches / 5); }
+      if (fs.existsSync(file('targets.json'))) { step('Your targets'); await commands.targets(matches); process.exitCode = 0; }
       step('Export');
       commands.export();
     };
     step('Writing a patch with a simple rule');
     if (!game.nudge) await commands.levers();
     if (!(await commands.tune(5, matches)).length) { console.log('The rule found nothing better than the game as it is.'); return look(); }
-    const names = game.play ? [''] : ['', '-second'];
-    for (const n of names) for (const [name, patch] of [['ref-before', undefined], ['ref-rule', 'rule']]) {
-      Object.assign(options, { patch, brain: n ? second : undefined });
-      step(`Playing unseen matches: ${name}${n}`);
-      await commands.measure(matches, 30000000, name + n);
+    for (const [name, patch] of [['ref-before', undefined], ['ref-rule', 'rule']]) {
+      options.patch = patch;
+      step(`Playing unseen matches: ${name}`);
+      await commands.measure(matches, 30000000, name);
     }
-    Object.assign(options, { patch: undefined, brain: undefined });
+    options.patch = undefined;
     step('Judging the patch');
-    const report = [];
-    for (const n of names) { commands.referee('ref-before' + n, 'ref-rule' + n); report.push(...['ref-before', 'ref-rule'].map((r) => json(file('results', `${r}${n}.json`)))); }
+    commands.referee('ref-before', 'ref-rule');
+    const report = ['ref-before', 'ref-rule'].map((r) => json(file('results', `${r}.json`))), noise = report[0].summary.playerNoise;
     const spreadOf = (r) => pct(r.summary.spread.all.corrected);
     await look('rule');
     step('In short');
-    names.forEach((n, i) => console.log(`${game.play ? 'Spread' : i ? 'Second player: spread' : 'First player: spread'} ${spreadOf(report[2 * i])} before the patch, ${spreadOf(report[2 * i + 1])} after (lower is better balanced).`));
-    if (!game.play) {
-      const same = alike(report[0].pieces, report[2].pieces);
-      console.log(`The two players agree ${same.toFixed(2)} about which pieces are strong (1 is perfect).${same < 0.9 ? ' That is low: what one of them finds may not hold for the other.' : ''}`);
-    }
+    console.log(`Spread ${spreadOf(report[0])} before the patch, ${spreadOf(report[1])} after (lower is better balanced).`);
+    if (noise) console.log(`The players have their own styles, so a win rate may be off by about ${pct(Z * noise)}.${noise > 0.025 ? ' That is a lot. More players help: learn --players 8.' : ''}`);
     console.log(`Everything is in ${file('results')}. The patch is a suggestion: ${file('patches', 'rule.json')}`);
   },
 };

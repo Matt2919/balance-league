@@ -3,87 +3,87 @@
   "rule": "as it is",
   "from": null,
   "to": null,
-  "spread": 0.1657,
-  "draws": 0.555,
-  "averageLength": 105.1,
-  "leftWinRate": 0.496
+  "spread": 0.1416,
+  "draws": 0.6625,
+  "averageLength": 109.1,
+  "leftWinRate": 0.4918
  },
  {
   "rule": "far",
   "from": 6,
   "to": 4,
-  "spread": 0.2107,
-  "draws": 0.3365,
-  "averageLength": 78.6,
-  "leftWinRate": 0.4838,
+  "spread": 0.2371,
+  "draws": 0.2935,
+  "averageLength": 78.2,
+  "leftWinRate": 0.4828,
   "mostChanged": {
    "id": "dirk",
-   "change": 0.3593
+   "change": 0.3774
   }
  },
  {
   "rule": "far",
   "from": 6,
   "to": 8,
-  "spread": 0.1466,
-  "draws": 0.634,
-  "averageLength": 111.7,
-  "leftWinRate": 0.494,
+  "spread": 0.1302,
+  "draws": 0.7535,
+  "averageLength": 113.4,
+  "leftWinRate": 0.4883,
   "mostChanged": {
-   "id": "elke",
-   "change": -0.0894
+   "id": "iris",
+   "change": -0.0396
   }
  },
  {
   "rule": "energy",
   "from": 4,
   "to": 3,
-  "spread": 0.176,
-  "draws": 0.5205,
-  "averageLength": 102.3,
-  "leftWinRate": 0.5032,
+  "spread": 0.145,
+  "draws": 0.6555,
+  "averageLength": 106.8,
+  "leftWinRate": 0.4913,
   "mostChanged": {
-   "id": "hugo",
-   "change": -0.0453
+   "id": "dirk",
+   "change": 0.0253
   }
  },
  {
   "rule": "energy",
   "from": 4,
   "to": 5,
-  "spread": 0.1606,
-  "draws": 0.5825,
-  "averageLength": 107.3,
-  "leftWinRate": 0.4958,
+  "spread": 0.1403,
+  "draws": 0.675,
+  "averageLength": 111,
+  "leftWinRate": 0.4935,
   "mostChanged": {
-   "id": "cleo",
-   "change": -0.0347
+   "id": "iris",
+   "change": -0.0179
   }
  },
  {
   "rule": "ticks",
   "from": 60,
   "to": 48,
-  "spread": 0.1599,
-  "draws": 0.579,
-  "averageLength": 86.7,
-  "leftWinRate": 0.4945,
+  "spread": 0.1371,
+  "draws": 0.684,
+  "averageLength": 89.4,
+  "leftWinRate": 0.4905,
   "mostChanged": {
-   "id": "hugo",
-   "change": 0.0277
+   "id": "elke",
+   "change": -0.0121
   }
  },
  {
   "rule": "ticks",
   "from": 60,
   "to": 72,
-  "spread": 0.1735,
-  "draws": 0.524,
-  "averageLength": 123.4,
-  "leftWinRate": 0.4965,
+  "spread": 0.1411,
+  "draws": 0.656,
+  "averageLength": 128.5,
+  "leftWinRate": 0.4885,
   "mostChanged": {
-   "id": "hugo",
-   "change": -0.0289
+   "id": "gara",
+   "change": -0.0143
   }
  }
 ]

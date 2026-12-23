@@ -102,4 +102,8 @@ A program in another language gets `"skill": [1, 0.25]` with a match when it isn
 1. `check` must say `ok`. A `Note` is worth a look: often a number the rules do not read from `data`.
 2. In the exam after learning, the player should be well above 50% against random play **and** against itself after round 1. If not, `observe` or the actions probably miss something that matters.
 3. Read the strongest and weakest pieces. If they make no sense, look for a bug before you balance anything.
-4. `auto` teaches two players. If they disagree about which pieces are strong, the results depend on the player, so don't balance on them yet.
+4. `auto` teaches four players and says how far a win rate may be off because of who plays. If that is more than a few points, teach more with `learn --players 8` before you balance anything.
+
+## Then
+
+Write what you want in `targets.json`, run `targets` and `accept`, and run `targets` again after every update: [TARGETS.md](TARGETS.md).

@@ -57,7 +57,7 @@ function study(game, examples) {
 function reader(game, plan) {
   if (!plan || !plan.keys) return (state, actions, who) => {
     const see = game.observe(state, who);
-    return actions.map((a) => { const x = see.concat(game.describe(state, a, who)); return plan ? x.map((v, i) => v / plan.scale[i]) : x; });
+    return actions.map((a) => { const x = Float64Array.from(see.concat(game.describe(state, a, who))); if (plan) for (let i = 0; i < x.length; i++) x[i] /= plan.scale[i]; return x; });
   };
   const at = new Map(plan.keys.map((k, i) => [k, i])), piles = new Set(plan.piles);
   const into = (x) => (key, v) => { const i = at.get(key); if (i !== undefined) x[i] += v / plan.scale[i]; };
