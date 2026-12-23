@@ -13,6 +13,7 @@ Nothing to install: Node 20 or newer is enough. `node cli.js` prints the help.
 | Use gameplay videos | `watch`, then `real`. Look at the pictures only for what the text did not tell: [WATCHING.md](WATCHING.md) |
 | Guess a real patch from footage | Log the rounds in `studies/<name>/rounds.csv` with `pool.json`, run `node studies/guess.js studies/<name>`, commit the guesses **before** opening patch notes, then write `changes.csv` and add `score`. Things both sides can use go under `"both"` in `pool.json` |
 | Guess a real patch from published rates | Same, with `usage.csv` (`patch,month,id,use,win`) and `node studies/usage.js studies/<name>`; example: `studies/sf6-2026` |
+| Learn from a long patch history | `studies/learn.js` (daily picks, bans and wins, plus past changes); example: `studies/dota2`. Tune only on older patches, commit the rule, then score the newer ones once |
 | Report findings | `export`, and `coverage` for what they leave out |
 | Run agents as designers | [AGENT_ROUND.md](AGENT_ROUND.md). Give the owner a token estimate first |
 

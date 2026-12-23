@@ -1,0 +1,45 @@
+hero,guess,sure,reason
+H043,nerf,0.80,Contest 62 with 56% wins and no recent nerfs
+H030,nerf,0.72,Two thirds contested after repeated nerfs
+H125,nerf,0.70,Most contested hero with positive wins
+H046,nerf,0.70,Contest quadrupled with 55% wins
+H111,nerf,0.68,Contest 57 with positive wins
+H074,nerf,0.65,Over half contested with 52% wins
+H059,nerf,0.65,Over half contested with 53% wins
+H085,nerf,0.62,Highest pick rate after contest more than doubled
+H068,nerf,0.60,Popular with 54% wins
+H110,nerf,0.58,Contest rose to 45 with many bans
+H070,nerf,0.57,Contest nearly doubled and winning
+H026,nerf,0.57,Contest doubled with 58% wins
+H094,nerf,0.57,Often banned with 58% wins
+H081,nerf,0.55,Contest rising to 42 after nerfs
+H103,nerf,0.55,Contest tripled after buffs with 57% wins
+H019,nerf,0.53,High pick rate and rising with 52% wins
+H036,nerf,0.52,Contest doubled with 53% wins
+H042,nerf,0.52,Wins 58% despite recent nerfs
+H060,nerf,0.52,Steadily popular and winning without recent nerfs
+H063,nerf,0.52,Contest rising to 37
+H064,nerf,0.52,Still often banned after steady nerfs
+H122,nerf,0.52,Often banned with 54% wins
+H020,buff,0.65,Rare with 35% wins and steady buffs
+H017,buff,0.63,Rare with 41% wins and steady buffs
+H027,buff,0.60,Rare and fading with 44% wins
+H047,buff,0.60,Low contest with 40% wins
+H051,buff,0.60,Low contest with 38% wins
+H106,buff,0.60,Low contest with 38% wins
+H018,buff,0.58,Rare and fading with 44% wins
+H023,buff,0.58,Practically unplayed with 43% wins
+H092,buff,0.58,Low contest and weak with a recent buff
+H073,buff,0.55,Rarely picked with 43% wins
+H098,buff,0.55,Contest fell and wins are low
+H029,buff,0.53,Untouched for four patches with 45% wins
+H072,buff,0.53,Almost never picked with weak wins
+H100,buff,0.53,Untouched for four patches with 46% wins
+H116,buff,0.53,Low contest with 45% wins
+H118,buff,0.53,Low contest with 46% wins
+H128,buff,0.53,Practically unplayed and recently buffed
+H002,buff,0.52,Low contest with 46% wins
+H005,buff,0.52,Modest contest and 47% wins after a buff
+H049,buff,0.52,Rarely picked with 36% wins
+H071,buff,0.52,Contest fell with 47% wins
+H117,buff,0.52,Low contest and falling
