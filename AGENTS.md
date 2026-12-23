@@ -1,0 +1,30 @@
+# Instructions for agents
+
+This repository is the balance league. It balances competitive games by simulation and can teach itself to play them. Read [README.md](README.md) first.
+
+Nothing to install: Node 20 or newer is enough. `node cli.js` prints the help.
+
+## Common tasks
+
+| Task | Do this |
+|---|---|
+| Balance a game | `measure`, then `tune` or an agent patch, then `referee`. See [README.md](README.md) |
+| Add a game | Follow [ADAPTERS.md](ADAPTERS.md). Only add an adapter folder, here in `games/` or in the game's own project |
+| Run agents as designers | [AGENT_ROUND.md](AGENT_ROUND.md). Give the owner a token estimate first |
+
+## Checks
+
+After a change to `core/` or `cli.js`:
+
+1. `node cli.js check cards` and `node cli.js check fighters` must say `ok`.
+2. `node cli.js measure cards 20000 30000000 ref-before` and `node cli.js measure fighters 10000 30000000 ref-before` must leave `git diff` empty except for `seconds` and `matchesPerSecond`.
+
+## Rules
+
+- `core/` and `cli.js` know nothing about any one game. Keep it that way.
+- Report results as they are, also when a simple rule beats the agents. Judge patches only with `referee`, on seeds nobody tuned to.
+- For a learned game, measure with two separately taught players. Trust only what both show.
+- A patch is a suggestion. The owner of the game decides whether it goes in.
+- Match the code style: small files, few comments, no dependencies.
+- Keep usage low. Let code play the matches; use agents only for decisions.
+- Keep this repository private unless the owner says otherwise.

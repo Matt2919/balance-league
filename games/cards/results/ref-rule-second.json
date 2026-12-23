@@ -1,0 +1,290 @@
+{
+ "summary": {
+  "game": "cards",
+  "matches": 20000,
+  "seed": 30000000,
+  "patch": "rule.json",
+  "player": "learned",
+  "seconds": 3.5,
+  "matchesPerSecond": 5638.6,
+  "averageLength": 31.3,
+  "ends": {
+   "finished": 20000
+  },
+  "leftWinRate": 0.5022,
+  "spread": {
+   "all": {
+    "pieces": 18,
+    "measured": 0.0384,
+    "corrected": 0.0382,
+    "outside45to55": 4
+   },
+   "units": {
+    "pieces": 13,
+    "measured": 0.0369,
+    "corrected": 0.0367,
+    "outside45to55": 3
+   },
+   "spells": {
+    "pieces": 5,
+    "measured": 0.0421,
+    "corrected": 0.0419,
+    "outside45to55": 1
+   }
+  }
+ },
+ "pieces": [
+  {
+   "id": "scout",
+   "name": "Scout",
+   "group": "units",
+   "cost": 1,
+   "games": 13343,
+   "wins": 7359,
+   "draws": 0,
+   "winRate": 0.5515,
+   "ci95": [
+    0.5431,
+    0.5599
+   ]
+  },
+  {
+   "id": "champion",
+   "name": "Champion",
+   "group": "units",
+   "cost": 5,
+   "games": 13074,
+   "wins": 7206,
+   "draws": 0,
+   "winRate": 0.5512,
+   "ci95": [
+    0.5426,
+    0.5597
+   ]
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "group": "spells",
+   "cost": 3,
+   "games": 13438,
+   "wins": 7371,
+   "draws": 0,
+   "winRate": 0.5485,
+   "ci95": [
+    0.5401,
+    0.5569
+   ]
+  },
+  {
+   "id": "raider",
+   "name": "Raider",
+   "group": "units",
+   "cost": 2,
+   "games": 13292,
+   "wins": 7198,
+   "draws": 0,
+   "winRate": 0.5415,
+   "ci95": [
+    0.533,
+    0.55
+   ]
+  },
+  {
+   "id": "wall",
+   "name": "Wall",
+   "group": "units",
+   "cost": 2,
+   "games": 13459,
+   "wins": 7157,
+   "draws": 0,
+   "winRate": 0.5318,
+   "ci95": [
+    0.5233,
+    0.5402
+   ]
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "group": "units",
+   "cost": 4,
+   "games": 13283,
+   "wins": 6998,
+   "draws": 0,
+   "winRate": 0.5268,
+   "ci95": [
+    0.5183,
+    0.5353
+   ]
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "group": "units",
+   "cost": 3,
+   "games": 13229,
+   "wins": 6944,
+   "draws": 0,
+   "winRate": 0.5249,
+   "ci95": [
+    0.5164,
+    0.5334
+   ]
+  },
+  {
+   "id": "wolf",
+   "name": "Wolf",
+   "group": "units",
+   "cost": 3,
+   "games": 13318,
+   "wins": 6836,
+   "draws": 0,
+   "winRate": 0.5133,
+   "ci95": [
+    0.5048,
+    0.5218
+   ]
+  },
+  {
+   "id": "squire",
+   "name": "Squire",
+   "group": "units",
+   "cost": 2,
+   "games": 13354,
+   "wins": 6831,
+   "draws": 0,
+   "winRate": 0.5115,
+   "ci95": [
+    0.5031,
+    0.52
+   ]
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "group": "spells",
+   "cost": 1,
+   "games": 13243,
+   "wins": 6656,
+   "draws": 0,
+   "winRate": 0.5026,
+   "ci95": [
+    0.4941,
+    0.5111
+   ]
+  },
+  {
+   "id": "storm",
+   "name": "Storm",
+   "group": "spells",
+   "cost": 4,
+   "games": 13508,
+   "wins": 6549,
+   "draws": 0,
+   "winRate": 0.4848,
+   "ci95": [
+    0.4764,
+    0.4933
+   ]
+  },
+  {
+   "id": "ogre",
+   "name": "Ogre",
+   "group": "units",
+   "cost": 4,
+   "games": 13246,
+   "wins": 6388,
+   "draws": 0,
+   "winRate": 0.4823,
+   "ci95": [
+    0.4738,
+    0.4908
+   ]
+  },
+  {
+   "id": "archer",
+   "name": "Archer",
+   "group": "units",
+   "cost": 3,
+   "games": 13418,
+   "wins": 6419,
+   "draws": 0,
+   "winRate": 0.4784,
+   "ci95": [
+    0.4699,
+    0.4868
+   ]
+  },
+  {
+   "id": "knight",
+   "name": "Knight",
+   "group": "units",
+   "cost": 3,
+   "games": 13373,
+   "wins": 6394,
+   "draws": 0,
+   "winRate": 0.4781,
+   "ci95": [
+    0.4697,
+    0.4866
+   ]
+  },
+  {
+   "id": "drake",
+   "name": "Drake",
+   "group": "units",
+   "cost": 5,
+   "games": 13203,
+   "wins": 5989,
+   "draws": 0,
+   "winRate": 0.4536,
+   "ci95": [
+    0.4451,
+    0.4621
+   ]
+  },
+  {
+   "id": "mend",
+   "name": "Mend",
+   "group": "spells",
+   "cost": 2,
+   "games": 13459,
+   "wins": 6069,
+   "draws": 0,
+   "winRate": 0.4509,
+   "ci95": [
+    0.4425,
+    0.4593
+   ]
+  },
+  {
+   "id": "insight",
+   "name": "Insight",
+   "group": "spells",
+   "cost": 2,
+   "games": 13417,
+   "wins": 5875,
+   "draws": 0,
+   "winRate": 0.4379,
+   "ci95": [
+    0.4295,
+    0.4463
+   ]
+  },
+  {
+   "id": "giant",
+   "name": "Giant",
+   "group": "units",
+   "cost": 6,
+   "games": 13343,
+   "wins": 5761,
+   "draws": 0,
+   "winRate": 0.4318,
+   "ci95": [
+    0.4234,
+    0.4402
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+// Loads a game adapter (games/<name>/index.js, or a folder elsewhere) and plays one match of it. The adapter contract is in ../ADAPTERS.md.
+const fs = require('fs');
+const path = require('path');
+const GAMES = path.join(__dirname, '..', 'games');
+
+// A small seeded random generator, so a seed fixes a whole match.
+function mulberry(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const names = () => fs.readdirSync(GAMES).filter((d) => fs.existsSync(path.join(GAMES, d, 'index.js')));
+const sample = (list, n, rng) => {
+  const a = list.slice();
+  for (let i = 0; i < n; i++) { const j = i + Math.floor(rng() * (a.length - i)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a.slice(0, n);
+};
+// What a game gets unless it says otherwise: a loadout is a list of `size` different ids.
+const usual = (own) => ({
+  rng: mulberry,
+  info: (id) => ({ name: own.data[id].name || id }),
+  draft: (rng) => sample(Object.keys(own.data), own.size, rng),
+  ids: (loadout) => loadout,
+  put: (loadout, id, k) => { loadout[k % loadout.length] = id; },
+  // a drafted team from a file -> a loadout, or an error if it breaks the rules
+  loadout: ({ picks }) => {
+    if (picks.length !== own.size || new Set(picks).size !== own.size || !picks.every((id) => Object.hasOwn(own.data, id))) throw new Error(`needs ${own.size} different known ids: ${picks.join(' ')}`);
+    return picks;
+  },
+});
+// `game` is a name in games/ or the path of an adapter folder in another project.
+function load(game) {
+  const dir = names().includes(game) ? path.join(GAMES, game) : path.resolve(game || '');
+  if (!game || !fs.existsSync(path.join(dir, 'index.js'))) throw new Error(`No game "${game}". Give the path of an adapter folder, or one of: ${names().join(', ')}`);
+  const own = require(dir);
+  return { ...usual(own), ...own, name: path.basename(dir), dir };
+}
+
+const randomPlayer = (state, actions, who, rng) => Math.floor(rng() * actions.length);
+
+// -> { winner: 0 | 1 | null, reason, length, pieces? }
+// A game that plays itself has play(). Any other game is played decision by decision by players[0] and players[1].
+function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, randomPlayer], watch }) {
+  if (game.play) return game.play({ loadouts, seed, scene });
+  const state = game.start({ loadouts, rng: mulberry(seed ^ 0x2545f491), scene });
+  // the draft, the game and the players each get their own luck, or who starts would depend on who was drafted
+  const rng = mulberry(seed ^ 0x5bd1e995);
+  let result, length = 0;
+  while (!(result = game.result(state))) {
+    if (++length > (game.maxDecisions || 2000)) return { winner: null, reason: 'too long', length };
+    const who = game.turn(state), actions = game.actions(state);
+    const pick = actions.length > 1 ? players[who](state, actions, who, rng) : 0;
+    if (watch) watch(state, actions, pick, who);
+    game.act(state, actions[pick]);
+  }
+  return { reason: 'finished', ...result, length };
+}
+module.exports = { load, names, play, mulberry, randomPlayer };

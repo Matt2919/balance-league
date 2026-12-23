@@ -1,0 +1,128 @@
+[
+ {
+  "id": "warden",
+  "path": "atk",
+  "from": 15,
+  "to": 12,
+  "reason": "win rate 52.5% in round 5"
+ },
+ {
+  "id": "warden",
+  "path": "hp",
+  "from": 50,
+  "to": 40,
+  "reason": "win rate 52.5% in round 5"
+ },
+ {
+  "id": "insight",
+  "path": "heal",
+  "from": 10,
+  "to": 12,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "paladin",
+  "path": "atk",
+  "from": 25,
+  "to": 20,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "paladin",
+  "path": "hp",
+  "from": 50,
+  "to": 40,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "giant",
+  "path": "atk",
+  "from": 60,
+  "to": 72,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "giant",
+  "path": "hp",
+  "from": 80,
+  "to": 96,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "raider",
+  "path": "atk",
+  "from": 20,
+  "to": 16,
+  "reason": "win rate 54.1% in round 5"
+ },
+ {
+  "id": "raider",
+  "path": "hp",
+  "from": 10,
+  "to": 8,
+  "reason": "win rate 54.1% in round 5"
+ },
+ {
+  "id": "mend",
+  "path": "heal",
+  "from": 25,
+  "to": 30,
+  "reason": "win rate 45.0% in round 5"
+ },
+ {
+  "id": "drake",
+  "path": "atk",
+  "from": 50,
+  "to": 60,
+  "reason": "win rate 45.5% in round 5"
+ },
+ {
+  "id": "drake",
+  "path": "hp",
+  "from": 55,
+  "to": 66,
+  "reason": "win rate 45.5% in round 5"
+ },
+ {
+  "id": "wolf",
+  "path": "atk",
+  "from": 25,
+  "to": 20,
+  "reason": "win rate 51.8% in round 5"
+ },
+ {
+  "id": "wolf",
+  "path": "hp",
+  "from": 20,
+  "to": 16,
+  "reason": "win rate 51.8% in round 5"
+ },
+ {
+  "id": "wall",
+  "path": "atk",
+  "from": 5,
+  "to": 4,
+  "reason": "win rate 53.0% in round 5"
+ },
+ {
+  "id": "wall",
+  "path": "hp",
+  "from": 45,
+  "to": 36,
+  "reason": "win rate 53.0% in round 5"
+ },
+ {
+  "id": "ogre",
+  "path": "atk",
+  "from": 40,
+  "to": 45,
+  "reason": "win rate 49.8% in round 5"
+ },
+ {
+  "id": "ogre",
+  "path": "hp",
+  "from": 50,
+  "to": 57,
+  "reason": "win rate 49.8% in round 5"
+ }
+]

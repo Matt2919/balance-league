@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "game": "fighters",
+  "matches": 10000,
+  "seed": 30000000,
+  "player": "learned",
+  "seconds": 6.8,
+  "matchesPerSecond": 1478.2,
+  "averageLength": 113,
+  "ends": {
+   "time": 8407,
+   "knockout": 1500,
+   "double knockout": 93
+  },
+  "leftWinRate": 0.4986,
+  "spread": {
+   "all": {
+    "pieces": 10,
+    "measured": 0.126,
+    "corrected": 0.1256,
+    "outside45to55": 8
+   }
+  }
+ },
+ "pieces": [
+  {
+   "id": "elke",
+   "name": "Elke",
+   "games": 2044,
+   "wins": 1626,
+   "draws": 183,
+   "winRate": 0.8403,
+   "ci95": [
+    0.8237,
+    0.8555
+   ]
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "games": 1943,
+   "wins": 502,
+   "draws": 1408,
+   "winRate": 0.6207,
+   "ci95": [
+    0.5989,
+    0.642
+   ]
+  },
+  {
+   "id": "gara",
+   "name": "Gara",
+   "games": 1978,
+   "wins": 17,
+   "draws": 1768,
+   "winRate": 0.4555,
+   "ci95": [
+    0.4337,
+    0.4775
+   ]
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "games": 1968,
+   "wins": 38,
+   "draws": 1712,
+   "winRate": 0.4543,
+   "ci95": [
+    0.4324,
+    0.4763
+   ]
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "games": 1941,
+   "wins": 0,
+   "draws": 1744,
+   "winRate": 0.4493,
+   "ci95": [
+    0.4272,
+    0.4715
+   ]
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "games": 2059,
+   "wins": 2,
+   "draws": 1843,
+   "winRate": 0.4485,
+   "ci95": [
+    0.4272,
+    0.4701
+   ]
+  },
+  {
+   "id": "jett",
+   "name": "Jett",
+   "games": 2068,
+   "wins": 12,
+   "draws": 1813,
+   "winRate": 0.4441,
+   "ci95": [
+    0.4229,
+    0.4656
+   ]
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "games": 2051,
+   "wins": 48,
+   "draws": 1714,
+   "winRate": 0.4412,
+   "ci95": [
+    0.4199,
+    0.4628
+   ]
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "games": 1988,
+   "wins": 1,
+   "draws": 1701,
+   "winRate": 0.4283,
+   "ci95": [
+    0.4067,
+    0.4502
+   ]
+  },
+  {
+   "id": "finn",
+   "name": "Finn",
+   "games": 1960,
+   "wins": 3,
+   "draws": 1616,
+   "winRate": 0.4138,
+   "ci95": [
+    0.3922,
+    0.4357
+   ]
+  }
+ ]
+}

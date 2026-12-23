@@ -1,0 +1,43 @@
+{
+ "played": 10000,
+ "seed": 2,
+ "kept": 25,
+ "seconds": 681.9,
+ "curve": [
+  {
+   "round": 1,
+   "played": 400,
+   "againstRandom": 0.74125
+  },
+  {
+   "round": 5,
+   "played": 2000,
+   "againstRandom": 0.75875
+  },
+  {
+   "round": 10,
+   "played": 4000,
+   "againstRandom": 0.69875
+  },
+  {
+   "round": 15,
+   "played": 6000,
+   "againstRandom": 0.77875
+  },
+  {
+   "round": 20,
+   "played": 8000,
+   "againstRandom": 0.75
+  },
+  {
+   "round": 25,
+   "played": 10000,
+   "againstRandom": 0.74375
+  }
+ ],
+ "exam": {
+  "matches": 4000,
+  "againstRandom": 0.747,
+  "againstRoundOne": 0.6095
+ }
+}

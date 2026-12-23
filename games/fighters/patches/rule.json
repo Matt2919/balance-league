@@ -1,0 +1,275 @@
+[
+ {
+  "id": "elke",
+  "path": "hp",
+  "from": 54,
+  "to": 44,
+  "reason": "win rate 94.0% in round 5"
+ },
+ {
+  "id": "elke",
+  "path": "light.damage",
+  "from": 5,
+  "to": 4,
+  "reason": "win rate 94.0% in round 5"
+ },
+ {
+  "id": "elke",
+  "path": "heavy.damage",
+  "from": 12,
+  "to": 10,
+  "reason": "win rate 94.0% in round 5"
+ },
+ {
+  "id": "elke",
+  "path": "grab.damage",
+  "from": 10,
+  "to": 8,
+  "reason": "win rate 94.0% in round 5"
+ },
+ {
+  "id": "elke",
+  "path": "special.damage",
+  "from": 20,
+  "to": 16,
+  "reason": "win rate 94.0% in round 5"
+ },
+ {
+  "id": "hugo",
+  "path": "hp",
+  "from": 84,
+  "to": 100,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "hugo",
+  "path": "light.damage",
+  "from": 7,
+  "to": 8,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "hugo",
+  "path": "heavy.damage",
+  "from": 18,
+  "to": 21,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "hugo",
+  "path": "grab.damage",
+  "from": 28,
+  "to": 33,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "hugo",
+  "path": "special.damage",
+  "from": 24,
+  "to": 28,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "bruno",
+  "path": "hp",
+  "from": 78,
+  "to": 93,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "bruno",
+  "path": "light.damage",
+  "from": 9,
+  "to": 10,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "bruno",
+  "path": "heavy.damage",
+  "from": 22,
+  "to": 26,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "bruno",
+  "path": "grab.damage",
+  "from": 22,
+  "to": 26,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "bruno",
+  "path": "special.damage",
+  "from": 30,
+  "to": 36,
+  "reason": "win rate 39.4% in round 5"
+ },
+ {
+  "id": "finn",
+  "path": "hp",
+  "from": 57,
+  "to": 68,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "finn",
+  "path": "light.damage",
+  "from": 10,
+  "to": 12,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "finn",
+  "path": "heavy.damage",
+  "from": 16,
+  "to": 19,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "finn",
+  "path": "grab.damage",
+  "from": 16,
+  "to": 19,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "finn",
+  "path": "special.damage",
+  "from": 20,
+  "to": 24,
+  "reason": "win rate 42.6% in round 5"
+ },
+ {
+  "id": "cleo",
+  "path": "hp",
+  "from": 51,
+  "to": 61,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "cleo",
+  "path": "light.damage",
+  "from": 8,
+  "to": 9,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "cleo",
+  "path": "heavy.damage",
+  "from": 14,
+  "to": 16,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "cleo",
+  "path": "grab.damage",
+  "from": 12,
+  "to": 14,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "cleo",
+  "path": "special.damage",
+  "from": 22,
+  "to": 26,
+  "reason": "win rate 44.2% in round 5"
+ },
+ {
+  "id": "gara",
+  "path": "hp",
+  "from": 69,
+  "to": 80,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "gara",
+  "path": "light.damage",
+  "from": 7,
+  "to": 8,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "gara",
+  "path": "heavy.damage",
+  "from": 20,
+  "to": 23,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "gara",
+  "path": "grab.damage",
+  "from": 16,
+  "to": 18,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "gara",
+  "path": "special.damage",
+  "from": 26,
+  "to": 30,
+  "reason": "win rate 52.3% in round 5"
+ },
+ {
+  "id": "dirk",
+  "path": "hp",
+  "from": 60,
+  "to": 48,
+  "reason": "win rate 57.1% in round 5"
+ },
+ {
+  "id": "dirk",
+  "path": "light.damage",
+  "from": 6,
+  "to": 5,
+  "reason": "win rate 57.1% in round 5"
+ },
+ {
+  "id": "dirk",
+  "path": "heavy.damage",
+  "from": 14,
+  "to": 12,
+  "reason": "win rate 57.1% in round 5"
+ },
+ {
+  "id": "dirk",
+  "path": "grab.damage",
+  "from": 10,
+  "to": 8,
+  "reason": "win rate 57.1% in round 5"
+ },
+ {
+  "id": "dirk",
+  "path": "special.damage",
+  "from": 20,
+  "to": 16,
+  "reason": "win rate 57.1% in round 5"
+ },
+ {
+  "id": "ash",
+  "path": "hp",
+  "from": 60,
+  "to": 53,
+  "reason": "win rate 48.8% in round 5"
+ },
+ {
+  "id": "ash",
+  "path": "heavy.damage",
+  "from": 16,
+  "to": 15,
+  "reason": "win rate 48.8% in round 5"
+ },
+ {
+  "id": "ash",
+  "path": "grab.damage",
+  "from": 14,
+  "to": 13,
+  "reason": "win rate 48.8% in round 5"
+ },
+ {
+  "id": "ash",
+  "path": "special.damage",
+  "from": 24,
+  "to": 22,
+  "reason": "win rate 48.8% in round 5"
+ }
+]
