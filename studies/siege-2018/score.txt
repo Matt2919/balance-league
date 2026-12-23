@@ -1,0 +1,9 @@
+locked guesses: 2 of 13 right, 1.8 expected by chance (at least as good in 58% of random draws)
+  nerf: right ela | wrong smoke, ash, buck, thermite, jager | missed blitz, vigil, hibana, ying
+  buff: right kapkan | wrong dokkaebi, doc, fuze, tachanka, frost, caveira | missed blitz, jager, glaz, echo
+locked guesses, unclear changes counted too: 5 of 13 right, 2.8 expected by chance (at least as good in 10% of random draws)
+  nerf: right ela | wrong smoke, ash, buck, thermite, jager | missed blitz, vigil, hibana, ying
+  buff: right doc, kapkan, frost, caveira | wrong dokkaebi, fuze, tachanka | missed blitz, jager, glaz, echo, mute, castle
+pick rate alone (not locked): 3 of 17 right, 2.4 expected by chance (at least as good in 44% of random draws)
+  nerf: right hibana, ela | wrong smoke, mira, bandit, ash, buck, zofia, thermite, jager | missed blitz, vigil, ying
+  buff: right kapkan | wrong dokkaebi, doc, fuze, tachanka, frost, caveira | missed blitz, jager, glaz, echo

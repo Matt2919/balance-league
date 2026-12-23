@@ -11,6 +11,7 @@ Nothing to install: Node 20 or newer is enough. `node cli.js` prints the help.
 | Balance a game | `measure`, then `tune` or an agent patch, then `referee`. See [README.md](README.md) |
 | Add a game | `new <folder>`, change it into the game, `check` after every step, then `auto`. Follow [ADAPTERS.md](ADAPTERS.md). Only add an adapter folder, here in `games/` or in the game's own project |
 | Use gameplay videos | `watch`, then `real`. Look at the pictures only for what the text did not tell: [WATCHING.md](WATCHING.md) |
+| Guess a real patch from footage | Log the rounds in `studies/<name>/rounds.csv` with `pool.json`, run `node studies/guess.js studies/<name>`, commit the guesses **before** opening patch notes, then write `changes.csv` and add `score` |
 | Report findings | `export`, and `coverage` for what they leave out |
 | Run agents as designers | [AGENT_ROUND.md](AGENT_ROUND.md). Give the owner a token estimate first |
 

@@ -105,7 +105,11 @@ Both sides play at the same level. Level 0.1 is close to random, 1 is the best p
 
 ## Watching videos
 
-`test/watch.js` films six matches of the fighting game with plain letters and lets the league watch them. It read all six right, winners included, and found the one number that was changed on purpose. That shows the way works, not that it reads every game: no video of a commercial game or of human players has been tried.
+`test/watch.js` films six matches of the fighting game with plain letters and lets the league watch them. It read all six right, winners included, and found the one number that was changed on purpose. That shows the way works, not that it reads every game: the program itself has not been tried on a video of a commercial game.
+
+## Guessing a real patch
+
+An agent watched the final of the Rainbow Six Siege world championship of February 2018, wrote down all 43 rounds, and a fixed rule guessed the next balance changes. 2 of 13 guesses were right, 1.8 were expected by chance. So **one professional match does not predict what developers change.** The guesses were committed before the patch notes were opened, but the agent knew the game's history, so even this was not a blind test. Details: [studies/siege-2018](studies/siege-2018/README.md).
 
 ## Limits
 
