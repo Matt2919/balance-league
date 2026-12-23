@@ -109,7 +109,9 @@ Both sides play at the same level. Level 0.1 is close to random, 1 is the best p
 
 ## Guessing a real patch
 
-Fixed rules guessed what the developers of three real games would change next. The guesses were committed before the patch notes were opened.
+**Learning from many past patches works far better than a fixed rule.** In [Dota 2](studies/dota2/README.md) a rule learned from 89 patches was right in 131 of 199 guesses (66%, by chance 22%) on 20 newer patches it had never seen: 70% for nerfs, 52% for buffs. Skipping quick repair patches gives 74%, but that was decided after the test. It names only the heroes it is sure about, about 1 in 5 of the nerfs.
+
+Before that, fixed rules guessed what the developers of three real games would change next. The guesses were committed before the patch notes were opened.
 
 | Game | Data | Right | By chance |
 |---|---|---|---|
@@ -118,13 +120,13 @@ Fixed rules guessed what the developers of three real games would change next. T
 | [Street Fighter 6, 2026](studies/sf6-2026/README.md) | official usage and win rates, 3 patches | 26 of 46 | 22.3 |
 | Together | | 33 of 81 | 27.6 |
 
-**Usage and wins say a little about what developers change, far too little to rely on.** No game alone is clearly better than chance; together they are about two standard deviations above it, which was only added up afterwards. Of the 31 nerf guesses 6 were right (3.9 by chance).
+**With a fixed rule, usage and wins say little about what developers change.** No game alone is clearly better than chance; together they are about two standard deviations above it, which was only added up afterwards. Of the 31 nerf guesses 6 were right (3.9 by chance).
 
 - Being used a lot is not a fault. Most popular things were left alone.
 - Developers also have aims that no win rate shows: variety, fun, something new.
 - Only the last Street Fighter 6 patch was a blind test. The agent knew parts of the history of the other two games.
 
-So the league answers "what is too strong?", not "what will the developers do?".
+So the league itself answers "what is too strong?". Foreseeing what the developers do needs a long record of their patches.
 
 ## Limits
 

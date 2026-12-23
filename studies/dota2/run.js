@@ -1,9 +1,10 @@
 // Guess Dota 2 patches: node studies/dota2/run.js <folder for raw data> <first patch> [last patch]
 // The rule: before each patch, learn from all earlier patches, then name every hero that is at least 50% likely to be nerfed or buffed.
+// Version 2 (the default) does not guess a patch that comes within 10 days of the last one: those are quick repairs. Add "v1" for the locked first version.
 // It never sees the patch it guesses. A patch that is not in changes.csv is only guessed, not scored ("next" is the coming one).
 const fs = require('fs'), path = require('path');
 const { rowsFor, fit, chance } = require('../learn');
-const SURE = 0.5, [, , dir, first, last = first] = process.argv;
+const v1 = process.argv.includes('v1'), [, , dir, first, last = first] = process.argv.filter((a) => a !== 'v1'), SURE = 0.5, WAIT = v1 ? 0 : 10 * 86400;
 const table = (f) => fs.readFileSync(f, 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
 const name = new Map(table(path.join(dir, 'heroes.csv')).map(([id, n]) => [Number(id), n]));
 const patches = [...table(path.join(dir, 'patches.csv')).map(([patch, time]) => ({ patch, time: Number(time) })), { patch: 'next', time: Math.floor(Date.now() / 1000) }];
@@ -14,6 +15,7 @@ const rows = patches.map((_, k) => (k < 4 ? [] : rowsFor({ patches, days, change
 const total = {}, add = (key, right, n, luck) => { const t = total[key] = total[key] || { right: 0, n: 0, luck: 0 }; t.right += right; t.n += n; t.luck += luck; };
 console.log('patch,hero,guess,sure,real');
 for (let k = patches.findIndex((p) => p.patch === first); k <= patches.findIndex((p) => p.patch === last); k += 1) {
+  if (patches[k].time - patches[k - 1].time < WAIT) continue;
   const past = known.slice(0, k).flat(), strength = (r) => r.x[4];
   for (const kind of ['nerf', 'buff']) {
     const w = fit(past, kind), list = rows[k].map((r) => ({ ...r, sure: chance(w, r.x) })).sort((a, b) => b.sure - a.sure), mine = list.filter((r) => r.sure >= SURE);
