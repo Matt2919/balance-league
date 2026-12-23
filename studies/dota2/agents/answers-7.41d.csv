@@ -1,0 +1,42 @@
+hero,guess,sure,reason
+H065,nerf,0.80,Most contested hero with positive wins after nerfs
+H117,nerf,0.82,Contest doubled after buffs with 55% wins
+H094,nerf,0.74,Wins 68% with heavy bans despite a nerf
+H050,nerf,0.62,Still 60% contested but repeated nerfs lowered wins
+H087,nerf,0.68,Contest rising to half of matches with positive wins
+H059,nerf,0.74,Contest jumped to 40% with 55% wins
+H037,nerf,0.72,Wins 59% at 41% contest despite nerfs
+H123,nerf,0.62,Contested in half of matches after several buffs
+H115,nerf,0.66,Contest rose strongly after a buff
+H004,nerf,0.61,Contest rose despite the last nerfs
+H058,nerf,0.62,Contest rising with 52% wins after a buff
+H015,nerf,0.56,Still heavily banned with positive wins
+H041,nerf,0.61,Rising contest with 54.5% wins and no nerf
+H026,nerf,0.62,Contest tripled after buffs with 54% wins
+H025,nerf,0.56,Pick rate rising with 54% wins and no nerf
+H116,nerf,0.53,Still contested in 42% of matches after nerfs
+H125,nerf,0.51,Popular but wins under 50%
+H083,nerf,0.50,Wins 58% with a sizeable ban rate
+H070,nerf,0.50,Wins 61.5% and often banned
+H053,nerf,0.50,Rising contest with positive wins
+H097,buff,0.62,Wins 39% and is almost unbanned
+H010,buff,0.60,Rare and falling with 42% wins
+H052,buff,0.60,Rare with 41% wins despite buffs
+H011,buff,0.58,Low contest and 43% wins
+H086,buff,0.57,Wins 30% and hardly played
+H109,buff,0.59,Wins 39% and contest falling without recent help
+H085,buff,0.57,Low contest and 41% wins without recent help
+H031,buff,0.57,Hardly played and losing despite buffs
+H003,buff,0.55,Nearly unplayed and losing
+H063,buff,0.55,Nearly unplayed and losing
+H064,buff,0.56,Rare with 44% wins
+H051,buff,0.55,Low contest and 44% wins
+H023,buff,0.56,Contest halved with 43.5% wins
+H111,buff,0.54,Wins 41% although still picked
+H119,buff,0.54,Wins 39% and long unchanged
+H007,buff,0.50,Wins 45% despite a buff
+H046,buff,0.52,Wins 41% and long unchanged
+H017,buff,0.53,Low contest and 43% wins
+H032,buff,0.52,Contest fell and 43% wins
+H114,buff,0.52,Almost never banned and losing
+H101,buff,0.50,Rarely contested and long unchanged

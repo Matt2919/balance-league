@@ -1,0 +1,41 @@
+hero,guess,sure,reason
+H101,nerf,0.82,Two thirds contested with 54% wins and no recent nerf
+H102,nerf,0.76,Banned in half of matches with 57% wins
+H018,nerf,0.72,Second most contested hero and long untouched
+H054,nerf,0.74,Half of matches contested with 54% wins and no nerfs
+H002,nerf,0.67,Contested in over half of matches after tiny nerfs
+H069,nerf,0.62,Heavily banned although its wins are low
+H089,nerf,0.67,Contest rising to half of matches with positive wins
+H104,nerf,0.62,Contested in half of matches and recently buffed
+H017,nerf,0.60,Contest rising and never nerfed lately
+H079,nerf,0.68,Contest doubled with 57.5% wins after a buff
+H009,nerf,0.67,Contest almost doubled with 54% wins
+H046,nerf,0.61,Still popular and winning after a nerf
+H053,nerf,0.58,High ban rate remains after a small nerf
+H035,nerf,0.59,Highest pick rate and rising while untouched
+H113,nerf,0.56,High ban rate and rising with positive wins
+H099,nerf,0.52,Still contested in 46% of matches after nerfs
+H059,nerf,0.56,Wins 55% with high bans despite nerfs
+H028,nerf,0.53,Contest more than tripled without any change
+H050,nerf,0.50,Contest rose after buffs
+H122,buff,0.60,Very rare with 36% wins and steadily buffed
+H100,buff,0.60,Losing and rare despite repeated buffs
+H128,buff,0.62,Wins 38.5% and contest is falling
+H127,buff,0.60,Rare with 41.5% wins after an earlier nerf
+H006,buff,0.59,Almost unplayed and losing
+H063,buff,0.55,Almost unplayed with weak wins
+H001,buff,0.58,Rare and losing since an earlier nerf
+H022,buff,0.57,Nearly never banned and losing
+H071,buff,0.60,Rare with 43% wins and last change a nerf
+H095,buff,0.56,Rare and losing with little recent help
+H083,buff,0.54,Rare and below even wins
+H076,buff,0.54,Low contest and falling despite buffs
+H056,buff,0.54,Contest is low and wins under 48%
+H123,buff,0.54,Wins only 37% although sometimes banned
+H070,buff,0.58,Contest collapsed after nerfs with 43% wins
+H115,buff,0.53,Contest halved and wins 45%
+H037,buff,0.52,Contest falling and wins 45%
+H112,buff,0.52,Contest fell and wins under 48%
+H080,buff,0.51,Falling contest and 46% wins
+H114,buff,0.51,Low contest and losing
+H024,buff,0.50,Low contest and falling with weak wins
