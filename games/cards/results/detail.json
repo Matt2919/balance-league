@@ -1,0 +1,4663 @@
+{
+ "summary": {
+  "game": "cards",
+  "matches": 10000,
+  "seed": 50000000,
+  "tooRare": {
+   "pairs": 0,
+   "matchups": 0
+  }
+ },
+ "conditions": [
+  {
+   "condition": "side",
+   "value": "left",
+   "sides": 10000,
+   "winRate": 0.5105,
+   "draws": 0,
+   "averageLength": 31.2
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "sides": 10000,
+   "winRate": 0.4895,
+   "draws": 0,
+   "averageLength": 31.2
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "sides": 10000,
+   "winRate": 0.2944,
+   "draws": 0,
+   "averageLength": 31.2
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "sides": 10000,
+   "winRate": 0.7056,
+   "draws": 0,
+   "averageLength": 31.2
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "sides": 6550,
+   "winRate": 0.5,
+   "draws": 0,
+   "averageLength": 20.5
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "sides": 6762,
+   "winRate": 0.5,
+   "draws": 0,
+   "averageLength": 42.9
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "sides": 6688,
+   "winRate": 0.5,
+   "draws": 0,
+   "averageLength": 29.9
+  }
+ ],
+ "pieces": [
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "raider",
+   "games": 2559,
+   "winRate": 0.6452,
+   "expected": 0.5156,
+   "change": 0.1296,
+   "z": 10.31,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "wall",
+   "games": 1309,
+   "winRate": 0.6539,
+   "expected": 0.5074,
+   "change": 0.1465,
+   "z": 9.51,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "wall",
+   "games": 3220,
+   "winRate": 0.4882,
+   "expected": 0.5806,
+   "change": -0.0924,
+   "z": -7.65,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "scout",
+   "games": 1738,
+   "winRate": 0.6093,
+   "expected": 0.5066,
+   "change": 0.1027,
+   "z": 7.36,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "drake",
+   "games": 1997,
+   "winRate": 0.5163,
+   "expected": 0.4208,
+   "change": 0.0955,
+   "z": 7.24,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "scout",
+   "games": 2668,
+   "winRate": 0.4835,
+   "expected": 0.5672,
+   "change": -0.0837,
+   "z": -6.75,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "ogre",
+   "games": 2013,
+   "winRate": 0.5286,
+   "expected": 0.4423,
+   "change": 0.0862,
+   "z": 6.51,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "raider",
+   "games": 1969,
+   "winRate": 0.5053,
+   "expected": 0.5901,
+   "change": -0.0848,
+   "z": -6.42,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "drake",
+   "games": 2269,
+   "winRate": 0.4072,
+   "expected": 0.4709,
+   "change": -0.0637,
+   "z": -4.94,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "champion",
+   "games": 2450,
+   "winRate": 0.4763,
+   "expected": 0.5386,
+   "change": -0.0623,
+   "z": -4.92,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "warden",
+   "games": 3126,
+   "winRate": 0.5547,
+   "expected": 0.6112,
+   "change": -0.0565,
+   "z": -4.75,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "storm",
+   "games": 2225,
+   "winRate": 0.5133,
+   "expected": 0.4521,
+   "change": 0.0612,
+   "z": 4.72,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "ogre",
+   "games": 2395,
+   "winRate": 0.4301,
+   "expected": 0.4898,
+   "change": -0.0598,
+   "z": -4.68,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "raider",
+   "games": 2162,
+   "winRate": 0.525,
+   "expected": 0.5843,
+   "change": -0.0593,
+   "z": -4.61,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "knight",
+   "games": 2335,
+   "winRate": 0.436,
+   "expected": 0.492,
+   "change": -0.056,
+   "z": -4.38,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "giant",
+   "games": 2144,
+   "winRate": 0.472,
+   "expected": 0.4166,
+   "change": 0.0554,
+   "z": 4.28,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "champion",
+   "games": 1744,
+   "winRate": 0.5556,
+   "expected": 0.5016,
+   "change": 0.054,
+   "z": 3.88,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "knight",
+   "games": 2148,
+   "winRate": 0.5061,
+   "expected": 0.4568,
+   "change": 0.0492,
+   "z": 3.78,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "storm",
+   "games": 2143,
+   "winRate": 0.44,
+   "expected": 0.4885,
+   "change": -0.0485,
+   "z": -3.69,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "fireball",
+   "games": 1444,
+   "winRate": 0.4952,
+   "expected": 0.5491,
+   "change": -0.0539,
+   "z": -3.65,
+   "sure": true
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "insight",
+   "games": 2262,
+   "winRate": 0.408,
+   "expected": 0.4507,
+   "change": -0.0427,
+   "z": -3.31,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "paladin",
+   "games": 2091,
+   "winRate": 0.6059,
+   "expected": 0.5638,
+   "change": 0.0421,
+   "z": 3.22,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "warden",
+   "games": 1308,
+   "winRate": 0.6239,
+   "expected": 0.5757,
+   "change": 0.0482,
+   "z": 3.17,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "wolf",
+   "games": 1970,
+   "winRate": 0.4975,
+   "expected": 0.5366,
+   "change": -0.0392,
+   "z": -2.93,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "bolt",
+   "games": 2127,
+   "winRate": 0.4659,
+   "expected": 0.502,
+   "change": -0.0361,
+   "z": -2.75,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "paladin",
+   "games": 1694,
+   "winRate": 0.549,
+   "expected": 0.5864,
+   "change": -0.0374,
+   "z": -2.7,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "giant",
+   "games": 2302,
+   "winRate": 0.4118,
+   "expected": 0.4464,
+   "change": -0.0346,
+   "z": -2.7,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "bolt",
+   "games": 3330,
+   "winRate": 0.6826,
+   "expected": 0.7121,
+   "change": -0.0295,
+   "z": -2.67,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "wolf",
+   "games": 3395,
+   "winRate": 0.3084,
+   "expected": 0.3391,
+   "change": -0.0307,
+   "z": -2.66,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "bolt",
+   "games": 3373,
+   "winRate": 0.3009,
+   "expected": 0.2724,
+   "change": 0.0286,
+   "z": 2.63,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "wolf",
+   "games": 3321,
+   "winRate": 0.7468,
+   "expected": 0.7192,
+   "change": 0.0275,
+   "z": 2.51,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "paladin",
+   "games": 3364,
+   "winRate": 0.3653,
+   "expected": 0.3944,
+   "change": -0.0291,
+   "z": -2.44,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "insight",
+   "games": 2149,
+   "winRate": 0.4574,
+   "expected": 0.4258,
+   "change": 0.0316,
+   "z": 2.43,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "wolf",
+   "games": 2493,
+   "winRate": 0.5435,
+   "expected": 0.5143,
+   "change": 0.0292,
+   "z": 2.31,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "warden",
+   "games": 2304,
+   "winRate": 0.6042,
+   "expected": 0.5751,
+   "change": 0.0291,
+   "z": 2.29,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "mend",
+   "games": 2151,
+   "winRate": 0.4193,
+   "expected": 0.4482,
+   "change": -0.0289,
+   "z": -2.21,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "paladin",
+   "games": 3354,
+   "winRate": 0.7892,
+   "expected": 0.7678,
+   "change": 0.0214,
+   "z": 2.08,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "bolt",
+   "games": 2405,
+   "winRate": 0.5073,
+   "expected": 0.4812,
+   "change": 0.0261,
+   "z": 2.05,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "scout",
+   "games": 3307,
+   "winRate": 0.3393,
+   "expected": 0.3165,
+   "change": 0.0228,
+   "z": 1.99,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "ogre",
+   "games": 3330,
+   "winRate": 0.6838,
+   "expected": 0.6609,
+   "change": 0.0228,
+   "z": 1.97,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "drake",
+   "games": 2418,
+   "winRate": 0.4334,
+   "expected": 0.4583,
+   "change": -0.0249,
+   "z": -1.96,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "squire",
+   "games": 2163,
+   "winRate": 0.5155,
+   "expected": 0.4901,
+   "change": 0.0254,
+   "z": 1.94,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "fireball",
+   "games": 3014,
+   "winRate": 0.5504,
+   "expected": 0.5271,
+   "change": 0.0233,
+   "z": 1.91,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "mend",
+   "games": 2320,
+   "winRate": 0.4547,
+   "expected": 0.4304,
+   "change": 0.0244,
+   "z": 1.91,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "scout",
+   "games": 3324,
+   "winRate": 0.7268,
+   "expected": 0.7468,
+   "change": -0.02,
+   "z": -1.87,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "ogre",
+   "games": 3336,
+   "winRate": 0.2533,
+   "expected": 0.2735,
+   "change": -0.0202,
+   "z": -1.85,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "fireball",
+   "games": 3376,
+   "winRate": 0.343,
+   "expected": 0.3232,
+   "change": 0.0198,
+   "z": 1.74,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "archer",
+   "games": 3227,
+   "winRate": 0.6743,
+   "expected": 0.6539,
+   "change": 0.0204,
+   "z": 1.73,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "knight",
+   "games": 3369,
+   "winRate": 0.686,
+   "expected": 0.6665,
+   "change": 0.0194,
+   "z": 1.69,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "fireball",
+   "games": 3362,
+   "winRate": 0.7329,
+   "expected": 0.7499,
+   "change": -0.017,
+   "z": -1.62,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "knight",
+   "games": 3352,
+   "winRate": 0.2581,
+   "expected": 0.2755,
+   "change": -0.0174,
+   "z": -1.6,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "archer",
+   "games": 3266,
+   "winRate": 0.2474,
+   "expected": 0.2649,
+   "change": -0.0175,
+   "z": -1.6,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "ogre",
+   "games": 2258,
+   "winRate": 0.4553,
+   "expected": 0.4751,
+   "change": -0.0198,
+   "z": -1.53,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "drake",
+   "games": 3334,
+   "winRate": 0.4688,
+   "expected": 0.4506,
+   "change": 0.0182,
+   "z": 1.5,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "giant",
+   "games": 2218,
+   "winRate": 0.4216,
+   "expected": 0.4409,
+   "change": -0.0193,
+   "z": -1.5,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "drake",
+   "games": 3350,
+   "winRate": 0.4299,
+   "expected": 0.448,
+   "change": -0.0181,
+   "z": -1.49,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "drake",
+   "games": 3329,
+   "winRate": 0.6609,
+   "expected": 0.6439,
+   "change": 0.0169,
+   "z": 1.45,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "raider",
+   "games": 3285,
+   "winRate": 0.3671,
+   "expected": 0.3506,
+   "change": 0.0165,
+   "z": 1.42,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "champion",
+   "games": 2478,
+   "winRate": 0.5266,
+   "expected": 0.5093,
+   "change": 0.0173,
+   "z": 1.37,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "drake",
+   "games": 3355,
+   "winRate": 0.2393,
+   "expected": 0.2533,
+   "change": -0.0139,
+   "z": -1.31,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "squire",
+   "games": 2229,
+   "winRate": 0.4872,
+   "expected": 0.504,
+   "change": -0.0168,
+   "z": -1.29,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "giant",
+   "games": 3338,
+   "winRate": 0.4317,
+   "expected": 0.4167,
+   "change": 0.015,
+   "z": 1.25,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "giant",
+   "games": 3326,
+   "winRate": 0.4372,
+   "expected": 0.4525,
+   "change": -0.0153,
+   "z": -1.25,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "raider",
+   "games": 3405,
+   "winRate": 0.7562,
+   "expected": 0.7692,
+   "change": -0.0129,
+   "z": -1.25,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "fireball",
+   "games": 2280,
+   "winRate": 0.5474,
+   "expected": 0.5325,
+   "change": 0.0149,
+   "z": 1.16,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "giant",
+   "games": 3316,
+   "winRate": 0.6423,
+   "expected": 0.6299,
+   "change": 0.0124,
+   "z": 1.05,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "storm",
+   "games": 2219,
+   "winRate": 0.4637,
+   "expected": 0.4773,
+   "change": -0.0136,
+   "z": -1.05,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "giant",
+   "games": 3348,
+   "winRate": 0.2285,
+   "expected": 0.2382,
+   "change": -0.0097,
+   "z": -0.93,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "insight",
+   "games": 2191,
+   "winRate": 0.4441,
+   "expected": 0.4321,
+   "change": 0.012,
+   "z": 0.92,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "champion",
+   "games": 3343,
+   "winRate": 0.4999,
+   "expected": 0.5107,
+   "change": -0.0109,
+   "z": -0.89,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "champion",
+   "games": 3329,
+   "winRate": 0.5317,
+   "expected": 0.5208,
+   "change": 0.0109,
+   "z": 0.89,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "squire",
+   "games": 3288,
+   "winRate": 0.7108,
+   "expected": 0.7008,
+   "change": 0.01,
+   "z": 0.89,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "squire",
+   "games": 3346,
+   "winRate": 0.2896,
+   "expected": 0.2996,
+   "change": -0.01,
+   "z": -0.89,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "insight",
+   "games": 3350,
+   "winRate": 0.6388,
+   "expected": 0.6283,
+   "change": 0.0105,
+   "z": 0.88,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "warden",
+   "games": 3347,
+   "winRate": 0.5799,
+   "expected": 0.5696,
+   "change": 0.0103,
+   "z": 0.86,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "warden",
+   "games": 3391,
+   "winRate": 0.5901,
+   "expected": 0.6002,
+   "change": -0.0101,
+   "z": -0.85,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "warden",
+   "games": 3316,
+   "winRate": 0.3788,
+   "expected": 0.3884,
+   "change": -0.0096,
+   "z": -0.81,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "mend",
+   "games": 3305,
+   "winRate": 0.4445,
+   "expected": 0.4541,
+   "change": -0.0096,
+   "z": -0.79,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "mend",
+   "games": 3351,
+   "winRate": 0.4333,
+   "expected": 0.4239,
+   "change": 0.0094,
+   "z": 0.78,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "insight",
+   "games": 3252,
+   "winRate": 0.2272,
+   "expected": 0.2354,
+   "change": -0.0082,
+   "z": -0.78,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "archer",
+   "games": 2020,
+   "winRate": 0.4663,
+   "expected": 0.4565,
+   "change": 0.0098,
+   "z": 0.73,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "warden",
+   "games": 3422,
+   "winRate": 0.7849,
+   "expected": 0.7779,
+   "change": 0.007,
+   "z": 0.7,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "knight",
+   "games": 2238,
+   "winRate": 0.4786,
+   "expected": 0.4696,
+   "change": 0.009,
+   "z": 0.7,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "mend",
+   "games": 3326,
+   "winRate": 0.6374,
+   "expected": 0.6454,
+   "change": -0.008,
+   "z": -0.68,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "paladin",
+   "games": 2933,
+   "winRate": 0.5725,
+   "expected": 0.5804,
+   "change": -0.008,
+   "z": -0.66,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "long",
+   "id": "squire",
+   "games": 2242,
+   "winRate": 0.4929,
+   "expected": 0.5011,
+   "change": -0.0083,
+   "z": -0.64,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "bolt",
+   "games": 2171,
+   "winRate": 0.4961,
+   "expected": 0.4879,
+   "change": 0.0082,
+   "z": 0.63,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "mend",
+   "games": 3330,
+   "winRate": 0.2405,
+   "expected": 0.2343,
+   "change": 0.0062,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "ogre",
+   "games": 3287,
+   "winRate": 0.4755,
+   "expected": 0.4823,
+   "change": -0.0068,
+   "z": -0.56,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "ogre",
+   "games": 3379,
+   "winRate": 0.4614,
+   "expected": 0.4546,
+   "change": 0.0067,
+   "z": 0.55,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "short",
+   "id": "archer",
+   "games": 2381,
+   "winRate": 0.4553,
+   "expected": 0.4621,
+   "change": -0.0068,
+   "z": -0.53,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "champion",
+   "games": 3343,
+   "winRate": 0.3081,
+   "expected": 0.3137,
+   "change": -0.0056,
+   "z": -0.49,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "champion",
+   "games": 3329,
+   "winRate": 0.7242,
+   "expected": 0.719,
+   "change": 0.0053,
+   "z": 0.48,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "wolf",
+   "games": 2253,
+   "winRate": 0.5291,
+   "expected": 0.5232,
+   "change": 0.0059,
+   "z": 0.46,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "storm",
+   "games": 3324,
+   "winRate": 0.6733,
+   "expected": 0.6783,
+   "change": -0.005,
+   "z": -0.44,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "bolt",
+   "games": 3350,
+   "winRate": 0.5036,
+   "expected": 0.4985,
+   "change": 0.0051,
+   "z": 0.42,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "scout",
+   "games": 3301,
+   "winRate": 0.5204,
+   "expected": 0.5256,
+   "change": -0.0052,
+   "z": -0.42,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "bolt",
+   "games": 3353,
+   "winRate": 0.4775,
+   "expected": 0.4826,
+   "change": -0.0051,
+   "z": -0.42,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "scout",
+   "games": 3330,
+   "winRate": 0.5465,
+   "expected": 0.5414,
+   "change": 0.0052,
+   "z": 0.42,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "storm",
+   "games": 3263,
+   "winRate": 0.2685,
+   "expected": 0.264,
+   "change": 0.0045,
+   "z": 0.41,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves second",
+   "id": "wall",
+   "games": 3393,
+   "winRate": 0.333,
+   "expected": 0.3374,
+   "change": -0.0044,
+   "z": -0.38,
+   "sure": false
+  },
+  {
+   "condition": "start",
+   "value": "moves first",
+   "id": "wall",
+   "games": 3294,
+   "winRate": 0.7453,
+   "expected": 0.7415,
+   "change": 0.0038,
+   "z": 0.35,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "wall",
+   "games": 3339,
+   "winRate": 0.5487,
+   "expected": 0.5445,
+   "change": 0.0042,
+   "z": 0.34,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "wall",
+   "games": 3348,
+   "winRate": 0.5236,
+   "expected": 0.5278,
+   "change": -0.0042,
+   "z": -0.34,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "insight",
+   "games": 3289,
+   "winRate": 0.4445,
+   "expected": 0.4484,
+   "change": -0.0039,
+   "z": -0.32,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "insight",
+   "games": 3313,
+   "winRate": 0.4277,
+   "expected": 0.4239,
+   "change": 0.0038,
+   "z": 0.31,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "mend",
+   "games": 2185,
+   "winRate": 0.4412,
+   "expected": 0.4377,
+   "change": 0.0035,
+   "z": 0.27,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "fireball",
+   "games": 3338,
+   "winRate": 0.5494,
+   "expected": 0.5468,
+   "change": 0.0027,
+   "z": 0.22,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "fireball",
+   "games": 3400,
+   "winRate": 0.5259,
+   "expected": 0.5285,
+   "change": -0.0027,
+   "z": -0.22,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "knight",
+   "games": 3333,
+   "winRate": 0.4818,
+   "expected": 0.4844,
+   "change": -0.0025,
+   "z": -0.21,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "knight",
+   "games": 3388,
+   "winRate": 0.4634,
+   "expected": 0.4609,
+   "change": 0.0025,
+   "z": 0.2,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "raider",
+   "games": 3314,
+   "winRate": 0.5766,
+   "expected": 0.5745,
+   "change": 0.0021,
+   "z": 0.18,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "squire",
+   "games": 3365,
+   "winRate": 0.5076,
+   "expected": 0.5098,
+   "change": -0.0023,
+   "z": -0.18,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "squire",
+   "games": 3269,
+   "winRate": 0.4888,
+   "expected": 0.4866,
+   "change": 0.0023,
+   "z": 0.18,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "archer",
+   "games": 2092,
+   "winRate": 0.4579,
+   "expected": 0.4604,
+   "change": -0.0024,
+   "z": -0.18,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "raider",
+   "games": 3376,
+   "winRate": 0.5539,
+   "expected": 0.556,
+   "change": -0.0021,
+   "z": -0.17,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "wolf",
+   "games": 3321,
+   "winRate": 0.5152,
+   "expected": 0.5139,
+   "change": 0.0013,
+   "z": 0.1,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "wolf",
+   "games": 3395,
+   "winRate": 0.5349,
+   "expected": 0.5361,
+   "change": -0.0012,
+   "z": -0.1,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "scout",
+   "games": 2225,
+   "winRate": 0.5344,
+   "expected": 0.5331,
+   "change": 0.0013,
+   "z": 0.1,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "paladin",
+   "games": 3297,
+   "winRate": 0.566,
+   "expected": 0.567,
+   "change": -0.001,
+   "z": -0.09,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "paladin",
+   "games": 3421,
+   "winRate": 0.5875,
+   "expected": 0.5864,
+   "change": 0.0011,
+   "z": 0.09,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "archer",
+   "games": 3232,
+   "winRate": 0.4486,
+   "expected": 0.4496,
+   "change": -0.0009,
+   "z": -0.08,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "archer",
+   "games": 3261,
+   "winRate": 0.4704,
+   "expected": 0.4695,
+   "change": 0.0009,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "left",
+   "id": "storm",
+   "games": 3293,
+   "winRate": 0.4828,
+   "expected": 0.4836,
+   "change": -0.0008,
+   "z": -0.06,
+   "sure": false
+  },
+  {
+   "condition": "side",
+   "value": "right",
+   "id": "storm",
+   "games": 3294,
+   "winRate": 0.4627,
+   "expected": 0.4619,
+   "change": 0.0007,
+   "z": 0.06,
+   "sure": false
+  },
+  {
+   "condition": "length",
+   "value": "middle",
+   "id": "wall",
+   "games": 2158,
+   "winRate": 0.5361,
+   "expected": 0.5361,
+   "change": 0.0001,
+   "z": 0,
+   "sure": false
+  }
+ ],
+ "pairs": [
+  {
+   "a": "champion",
+   "b": "fireball",
+   "games": 1979,
+   "winRate": 0.5063,
+   "expected": 0.5531,
+   "change": -0.0468,
+   "z": -4.19,
+   "sure": true
+  },
+  {
+   "a": "fireball",
+   "b": "raider",
+   "games": 2035,
+   "winRate": 0.6462,
+   "expected": 0.6017,
+   "change": 0.0445,
+   "z": 4.1,
+   "sure": true
+  },
+  {
+   "a": "bolt",
+   "b": "fireball",
+   "games": 2006,
+   "winRate": 0.5693,
+   "expected": 0.5281,
+   "change": 0.0412,
+   "z": 3.7,
+   "sure": true
+  },
+  {
+   "a": "ogre",
+   "b": "warden",
+   "games": 1986,
+   "winRate": 0.5947,
+   "expected": 0.554,
+   "change": 0.0407,
+   "z": 3.65,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "wall",
+   "games": 1939,
+   "winRate": 0.4956,
+   "expected": 0.5345,
+   "change": -0.0388,
+   "z": -3.43,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "scout",
+   "games": 1988,
+   "winRate": 0.6046,
+   "expected": 0.5707,
+   "change": 0.0339,
+   "z": 3.05,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "knight",
+   "games": 1925,
+   "winRate": 0.399,
+   "expected": 0.4324,
+   "change": -0.0335,
+   "z": -2.97,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "storm",
+   "games": 1941,
+   "winRate": 0.3766,
+   "expected": 0.4095,
+   "change": -0.0329,
+   "z": -2.95,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "paladin",
+   "games": 1960,
+   "winRate": 0.5128,
+   "expected": 0.5457,
+   "change": -0.033,
+   "z": -2.93,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "storm",
+   "games": 1938,
+   "winRate": 0.4778,
+   "expected": 0.5103,
+   "change": -0.0325,
+   "z": -2.86,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "squire",
+   "games": 1985,
+   "winRate": 0.5325,
+   "expected": 0.5635,
+   "change": -0.031,
+   "z": -2.79,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "paladin",
+   "games": 1977,
+   "winRate": 0.5797,
+   "expected": 0.5499,
+   "change": 0.0298,
+   "z": 2.66,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "insight",
+   "games": 1959,
+   "winRate": 0.5033,
+   "expected": 0.4734,
+   "change": 0.0299,
+   "z": 2.65,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "wall",
+   "games": 2018,
+   "winRate": 0.5783,
+   "expected": 0.5517,
+   "change": 0.0266,
+   "z": 2.4,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "mend",
+   "games": 1932,
+   "winRate": 0.3514,
+   "expected": 0.3769,
+   "change": -0.0254,
+   "z": -2.31,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "squire",
+   "games": 1901,
+   "winRate": 0.4082,
+   "expected": 0.4345,
+   "change": -0.0263,
+   "z": -2.31,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "warden",
+   "games": 2005,
+   "winRate": 0.5596,
+   "expected": 0.5349,
+   "change": 0.0247,
+   "z": 2.22,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "squire",
+   "games": 1932,
+   "winRate": 0.4959,
+   "expected": 0.4709,
+   "change": 0.025,
+   "z": 2.2,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "mend",
+   "games": 1958,
+   "winRate": 0.3519,
+   "expected": 0.3753,
+   "change": -0.0234,
+   "z": -2.14,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "wolf",
+   "games": 1958,
+   "winRate": 0.5817,
+   "expected": 0.5585,
+   "change": 0.0232,
+   "z": 2.07,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "warden",
+   "games": 2069,
+   "winRate": 0.5355,
+   "expected": 0.5581,
+   "change": -0.0226,
+   "z": -2.07,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "giant",
+   "games": 1961,
+   "winRate": 0.3626,
+   "expected": 0.3853,
+   "change": -0.0227,
+   "z": -2.07,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "insight",
+   "games": 1884,
+   "winRate": 0.4751,
+   "expected": 0.4516,
+   "change": 0.0234,
+   "z": 2.04,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "warden",
+   "games": 1906,
+   "winRate": 0.6228,
+   "expected": 0.6002,
+   "change": 0.0226,
+   "z": 2.01,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "wolf",
+   "games": 1979,
+   "winRate": 0.4755,
+   "expected": 0.4977,
+   "change": -0.0222,
+   "z": -1.98,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "wolf",
+   "games": 1933,
+   "winRate": 0.5453,
+   "expected": 0.5235,
+   "change": 0.0218,
+   "z": 1.92,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "wolf",
+   "games": 1941,
+   "winRate": 0.611,
+   "expected": 0.5897,
+   "change": 0.0213,
+   "z": 1.91,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "wall",
+   "games": 1961,
+   "winRate": 0.5798,
+   "expected": 0.6003,
+   "change": -0.0205,
+   "z": -1.85,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "ogre",
+   "games": 1946,
+   "winRate": 0.4861,
+   "expected": 0.5059,
+   "change": -0.0198,
+   "z": -1.75,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "raider",
+   "games": 1926,
+   "winRate": 0.5576,
+   "expected": 0.538,
+   "change": 0.0197,
+   "z": 1.73,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "wall",
+   "games": 2006,
+   "winRate": 0.6306,
+   "expected": 0.6118,
+   "change": 0.0188,
+   "z": 1.73,
+   "sure": false
+  },
+  {
+   "a": "warden",
+   "b": "wolf",
+   "games": 1995,
+   "winRate": 0.5905,
+   "expected": 0.6092,
+   "change": -0.0188,
+   "z": -1.72,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "ogre",
+   "games": 1904,
+   "winRate": 0.386,
+   "expected": 0.4052,
+   "change": -0.0192,
+   "z": -1.71,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "fireball",
+   "games": 1961,
+   "winRate": 0.4676,
+   "expected": 0.4867,
+   "change": -0.0191,
+   "z": -1.69,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "wolf",
+   "games": 1941,
+   "winRate": 0.4802,
+   "expected": 0.461,
+   "change": 0.0192,
+   "z": 1.69,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "giant",
+   "games": 1966,
+   "winRate": 0.4064,
+   "expected": 0.4252,
+   "change": -0.0187,
+   "z": -1.68,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "squire",
+   "games": 1988,
+   "winRate": 0.5327,
+   "expected": 0.5141,
+   "change": 0.0186,
+   "z": 1.66,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "wall",
+   "games": 1957,
+   "winRate": 0.5508,
+   "expected": 0.5693,
+   "change": -0.0185,
+   "z": -1.65,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "scout",
+   "games": 1949,
+   "winRate": 0.5054,
+   "expected": 0.5241,
+   "change": -0.0187,
+   "z": -1.65,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "scout",
+   "games": 2004,
+   "winRate": 0.6272,
+   "expected": 0.6094,
+   "change": 0.0179,
+   "z": 1.64,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "wall",
+   "games": 1924,
+   "winRate": 0.5904,
+   "expected": 0.5732,
+   "change": 0.0172,
+   "z": 1.52,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "knight",
+   "games": 1950,
+   "winRate": 0.3908,
+   "expected": 0.4077,
+   "change": -0.0169,
+   "z": -1.52,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "wall",
+   "games": 2003,
+   "winRate": 0.5012,
+   "expected": 0.4853,
+   "change": 0.016,
+   "z": 1.43,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "wolf",
+   "games": 1951,
+   "winRate": 0.4685,
+   "expected": 0.4847,
+   "change": -0.0162,
+   "z": -1.43,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "bolt",
+   "games": 1899,
+   "winRate": 0.4344,
+   "expected": 0.4502,
+   "change": -0.0158,
+   "z": -1.38,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "scout",
+   "games": 1935,
+   "winRate": 0.5638,
+   "expected": 0.5492,
+   "change": 0.0147,
+   "z": 1.3,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "wall",
+   "games": 1943,
+   "winRate": 0.5188,
+   "expected": 0.5045,
+   "change": 0.0143,
+   "z": 1.26,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "storm",
+   "games": 1932,
+   "winRate": 0.4493,
+   "expected": 0.4633,
+   "change": -0.014,
+   "z": -1.24,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "storm",
+   "games": 1929,
+   "winRate": 0.4743,
+   "expected": 0.4885,
+   "change": -0.0141,
+   "z": -1.24,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "warden",
+   "games": 1914,
+   "winRate": 0.5313,
+   "expected": 0.5452,
+   "change": -0.0139,
+   "z": -1.22,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "warden",
+   "games": 1965,
+   "winRate": 0.5969,
+   "expected": 0.5834,
+   "change": 0.0135,
+   "z": 1.22,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "ogre",
+   "games": 1976,
+   "winRate": 0.4049,
+   "expected": 0.4182,
+   "change": -0.0133,
+   "z": -1.2,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "squire",
+   "games": 1977,
+   "winRate": 0.48,
+   "expected": 0.4667,
+   "change": 0.0133,
+   "z": 1.19,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "paladin",
+   "games": 1964,
+   "winRate": 0.5504,
+   "expected": 0.537,
+   "change": 0.0134,
+   "z": 1.19,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "warden",
+   "games": 1999,
+   "winRate": 0.6703,
+   "expected": 0.6578,
+   "change": 0.0125,
+   "z": 1.18,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "mend",
+   "games": 2022,
+   "winRate": 0.3773,
+   "expected": 0.3895,
+   "change": -0.0122,
+   "z": -1.12,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "mend",
+   "games": 1849,
+   "winRate": 0.3867,
+   "expected": 0.3994,
+   "change": -0.0128,
+   "z": -1.12,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "squire",
+   "games": 1920,
+   "winRate": 0.4703,
+   "expected": 0.4579,
+   "change": 0.0124,
+   "z": 1.09,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "ogre",
+   "games": 1975,
+   "winRate": 0.4719,
+   "expected": 0.4841,
+   "change": -0.0122,
+   "z": -1.08,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "wolf",
+   "games": 1947,
+   "winRate": 0.4622,
+   "expected": 0.4743,
+   "change": -0.0121,
+   "z": -1.07,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "mend",
+   "games": 1964,
+   "winRate": 0.4664,
+   "expected": 0.4544,
+   "change": 0.012,
+   "z": 1.07,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "raider",
+   "games": 1929,
+   "winRate": 0.5371,
+   "expected": 0.525,
+   "change": 0.0121,
+   "z": 1.06,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "wall",
+   "games": 1950,
+   "winRate": 0.52,
+   "expected": 0.5089,
+   "change": 0.0111,
+   "z": 0.98,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "storm",
+   "games": 1923,
+   "winRate": 0.4821,
+   "expected": 0.4711,
+   "change": 0.011,
+   "z": 0.96,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "drake",
+   "games": 1999,
+   "winRate": 0.4542,
+   "expected": 0.4649,
+   "change": -0.0107,
+   "z": -0.96,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "raider",
+   "games": 2003,
+   "winRate": 0.5102,
+   "expected": 0.4996,
+   "change": 0.0106,
+   "z": 0.95,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "storm",
+   "games": 1888,
+   "winRate": 0.4184,
+   "expected": 0.4079,
+   "change": 0.0106,
+   "z": 0.93,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "paladin",
+   "games": 1895,
+   "winRate": 0.5266,
+   "expected": 0.5161,
+   "change": 0.0105,
+   "z": 0.92,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "paladin",
+   "games": 1964,
+   "winRate": 0.5779,
+   "expected": 0.5677,
+   "change": 0.0102,
+   "z": 0.92,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "paladin",
+   "games": 1958,
+   "winRate": 0.5368,
+   "expected": 0.5266,
+   "change": 0.0101,
+   "z": 0.9,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "ogre",
+   "games": 1941,
+   "winRate": 0.3936,
+   "expected": 0.4036,
+   "change": -0.01,
+   "z": -0.9,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "wolf",
+   "games": 1963,
+   "winRate": 0.5079,
+   "expected": 0.4979,
+   "change": 0.01,
+   "z": 0.89,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "insight",
+   "games": 1983,
+   "winRate": 0.4367,
+   "expected": 0.4268,
+   "change": 0.0099,
+   "z": 0.89,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "knight",
+   "games": 2042,
+   "winRate": 0.4319,
+   "expected": 0.4223,
+   "change": 0.0096,
+   "z": 0.88,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "ogre",
+   "games": 1992,
+   "winRate": 0.4177,
+   "expected": 0.4079,
+   "change": 0.0097,
+   "z": 0.88,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "warden",
+   "games": 1930,
+   "winRate": 0.6565,
+   "expected": 0.6469,
+   "change": 0.0096,
+   "z": 0.88,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "warden",
+   "games": 1963,
+   "winRate": 0.568,
+   "expected": 0.5583,
+   "change": 0.0097,
+   "z": 0.87,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "storm",
+   "games": 1887,
+   "winRate": 0.4128,
+   "expected": 0.4225,
+   "change": -0.0097,
+   "z": -0.85,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "wolf",
+   "games": 1982,
+   "winRate": 0.5252,
+   "expected": 0.5157,
+   "change": 0.0095,
+   "z": 0.85,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "scout",
+   "games": 1963,
+   "winRate": 0.4626,
+   "expected": 0.4722,
+   "change": -0.0096,
+   "z": -0.85,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "squire",
+   "games": 1949,
+   "winRate": 0.4233,
+   "expected": 0.4328,
+   "change": -0.0095,
+   "z": -0.85,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "wall",
+   "games": 1922,
+   "winRate": 0.4797,
+   "expected": 0.4703,
+   "change": 0.0094,
+   "z": 0.83,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "insight",
+   "games": 1971,
+   "winRate": 0.3638,
+   "expected": 0.3727,
+   "change": -0.0089,
+   "z": -0.82,
+   "sure": false
+  },
+  {
+   "a": "wall",
+   "b": "warden",
+   "games": 2000,
+   "winRate": 0.6285,
+   "expected": 0.6196,
+   "change": 0.0089,
+   "z": 0.82,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "storm",
+   "games": 1947,
+   "winRate": 0.4032,
+   "expected": 0.4122,
+   "change": -0.009,
+   "z": -0.81,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "knight",
+   "games": 2000,
+   "winRate": 0.4005,
+   "expected": 0.4093,
+   "change": -0.0088,
+   "z": -0.8,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "warden",
+   "games": 1972,
+   "winRate": 0.5289,
+   "expected": 0.5199,
+   "change": 0.009,
+   "z": 0.8,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "knight",
+   "games": 2028,
+   "winRate": 0.5015,
+   "expected": 0.5101,
+   "change": -0.0087,
+   "z": -0.78,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "insight",
+   "games": 1885,
+   "winRate": 0.3782,
+   "expected": 0.3869,
+   "change": -0.0086,
+   "z": -0.77,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "wall",
+   "games": 1923,
+   "winRate": 0.4633,
+   "expected": 0.4719,
+   "change": -0.0086,
+   "z": -0.76,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "wolf",
+   "games": 2008,
+   "winRate": 0.5324,
+   "expected": 0.5408,
+   "change": -0.0085,
+   "z": -0.76,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "raider",
+   "games": 1989,
+   "winRate": 0.5254,
+   "expected": 0.5338,
+   "change": -0.0084,
+   "z": -0.75,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "ogre",
+   "games": 1882,
+   "winRate": 0.4368,
+   "expected": 0.4283,
+   "change": 0.0085,
+   "z": 0.74,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "wolf",
+   "games": 1996,
+   "winRate": 0.4855,
+   "expected": 0.4935,
+   "change": -0.008,
+   "z": -0.72,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "fireball",
+   "games": 1941,
+   "winRate": 0.4889,
+   "expected": 0.4971,
+   "change": -0.0082,
+   "z": -0.72,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "scout",
+   "games": 1970,
+   "winRate": 0.4614,
+   "expected": 0.4694,
+   "change": -0.008,
+   "z": -0.71,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "storm",
+   "games": 1941,
+   "winRate": 0.4534,
+   "expected": 0.4455,
+   "change": 0.0079,
+   "z": 0.7,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "champion",
+   "games": 1950,
+   "winRate": 0.4985,
+   "expected": 0.5063,
+   "change": -0.0078,
+   "z": -0.69,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "scout",
+   "games": 1935,
+   "winRate": 0.4599,
+   "expected": 0.4677,
+   "change": -0.0078,
+   "z": -0.68,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "giant",
+   "games": 1930,
+   "winRate": 0.3876,
+   "expected": 0.3951,
+   "change": -0.0076,
+   "z": -0.68,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "raider",
+   "games": 2038,
+   "winRate": 0.5878,
+   "expected": 0.5806,
+   "change": 0.0073,
+   "z": 0.67,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "ogre",
+   "games": 1984,
+   "winRate": 0.4662,
+   "expected": 0.4589,
+   "change": 0.0073,
+   "z": 0.65,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "paladin",
+   "games": 2027,
+   "winRate": 0.6201,
+   "expected": 0.6132,
+   "change": 0.007,
+   "z": 0.64,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "storm",
+   "games": 1968,
+   "winRate": 0.5452,
+   "expected": 0.5382,
+   "change": 0.007,
+   "z": 0.63,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "scout",
+   "games": 1873,
+   "winRate": 0.5003,
+   "expected": 0.4931,
+   "change": 0.0072,
+   "z": 0.62,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "drake",
+   "games": 1965,
+   "winRate": 0.4331,
+   "expected": 0.4399,
+   "change": -0.0069,
+   "z": -0.61,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "paladin",
+   "games": 2002,
+   "winRate": 0.5065,
+   "expected": 0.5133,
+   "change": -0.0068,
+   "z": -0.61,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "wolf",
+   "games": 1992,
+   "winRate": 0.6079,
+   "expected": 0.6013,
+   "change": 0.0066,
+   "z": 0.6,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "storm",
+   "games": 1908,
+   "winRate": 0.4392,
+   "expected": 0.4326,
+   "change": 0.0066,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "scout",
+   "games": 1909,
+   "winRate": 0.4955,
+   "expected": 0.5019,
+   "change": -0.0064,
+   "z": -0.56,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "ogre",
+   "games": 1975,
+   "winRate": 0.4349,
+   "expected": 0.4411,
+   "change": -0.0062,
+   "z": -0.55,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "paladin",
+   "games": 2013,
+   "winRate": 0.5176,
+   "expected": 0.5116,
+   "change": 0.006,
+   "z": 0.54,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "storm",
+   "games": 1995,
+   "winRate": 0.4471,
+   "expected": 0.4413,
+   "change": 0.0058,
+   "z": 0.52,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "paladin",
+   "games": 1983,
+   "winRate": 0.5865,
+   "expected": 0.5922,
+   "change": -0.0057,
+   "z": -0.52,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "raider",
+   "games": 1966,
+   "winRate": 0.6338,
+   "expected": 0.6393,
+   "change": -0.0055,
+   "z": -0.51,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "squire",
+   "games": 1951,
+   "winRate": 0.5264,
+   "expected": 0.5319,
+   "change": -0.0055,
+   "z": -0.49,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "mend",
+   "games": 2001,
+   "winRate": 0.4243,
+   "expected": 0.4296,
+   "change": -0.0053,
+   "z": -0.48,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "warden",
+   "games": 1954,
+   "winRate": 0.5164,
+   "expected": 0.5216,
+   "change": -0.0052,
+   "z": -0.46,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "wolf",
+   "games": 2005,
+   "winRate": 0.4643,
+   "expected": 0.4593,
+   "change": 0.005,
+   "z": 0.45,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "scout",
+   "games": 1913,
+   "winRate": 0.6027,
+   "expected": 0.5978,
+   "change": 0.0049,
+   "z": 0.44,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "scout",
+   "games": 1921,
+   "winRate": 0.4779,
+   "expected": 0.4827,
+   "change": -0.0048,
+   "z": -0.43,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "mend",
+   "games": 1991,
+   "winRate": 0.4073,
+   "expected": 0.412,
+   "change": -0.0047,
+   "z": -0.42,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "giant",
+   "games": 1940,
+   "winRate": 0.4454,
+   "expected": 0.45,
+   "change": -0.0046,
+   "z": -0.41,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "warden",
+   "games": 2008,
+   "winRate": 0.5289,
+   "expected": 0.5244,
+   "change": 0.0045,
+   "z": 0.4,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "raider",
+   "games": 2003,
+   "winRate": 0.5602,
+   "expected": 0.5558,
+   "change": 0.0043,
+   "z": 0.39,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "scout",
+   "games": 1967,
+   "winRate": 0.5104,
+   "expected": 0.5061,
+   "change": 0.0043,
+   "z": 0.38,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "wolf",
+   "games": 1981,
+   "winRate": 0.5583,
+   "expected": 0.5625,
+   "change": -0.0042,
+   "z": -0.37,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "knight",
+   "games": 1967,
+   "winRate": 0.4591,
+   "expected": 0.4631,
+   "change": -0.004,
+   "z": -0.36,
+   "sure": false
+  },
+  {
+   "a": "wall",
+   "b": "wolf",
+   "games": 2016,
+   "winRate": 0.565,
+   "expected": 0.561,
+   "change": 0.0039,
+   "z": 0.36,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "storm",
+   "games": 1941,
+   "winRate": 0.5461,
+   "expected": 0.5501,
+   "change": -0.004,
+   "z": -0.35,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "storm",
+   "games": 1921,
+   "winRate": 0.5102,
+   "expected": 0.5063,
+   "change": 0.0038,
+   "z": 0.34,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "squire",
+   "games": 1939,
+   "winRate": 0.5719,
+   "expected": 0.5753,
+   "change": -0.0034,
+   "z": -0.3,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "wall",
+   "games": 1907,
+   "winRate": 0.4924,
+   "expected": 0.4957,
+   "change": -0.0033,
+   "z": -0.29,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "warden",
+   "games": 2041,
+   "winRate": 0.6203,
+   "expected": 0.6172,
+   "change": 0.0031,
+   "z": 0.28,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "raider",
+   "games": 1980,
+   "winRate": 0.5177,
+   "expected": 0.5146,
+   "change": 0.003,
+   "z": 0.27,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "champion",
+   "games": 1916,
+   "winRate": 0.4781,
+   "expected": 0.4753,
+   "change": 0.0028,
+   "z": 0.25,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "squire",
+   "games": 1975,
+   "winRate": 0.5387,
+   "expected": 0.5359,
+   "change": 0.0028,
+   "z": 0.25,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "giant",
+   "games": 2016,
+   "winRate": 0.4742,
+   "expected": 0.4717,
+   "change": 0.0025,
+   "z": 0.23,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "squire",
+   "games": 1904,
+   "winRate": 0.4349,
+   "expected": 0.4372,
+   "change": -0.0024,
+   "z": -0.21,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "wolf",
+   "games": 1992,
+   "winRate": 0.4659,
+   "expected": 0.4638,
+   "change": 0.0021,
+   "z": 0.18,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "wall",
+   "games": 1988,
+   "winRate": 0.5106,
+   "expected": 0.5087,
+   "change": 0.0019,
+   "z": 0.17,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "wall",
+   "games": 1997,
+   "winRate": 0.5248,
+   "expected": 0.5267,
+   "change": -0.0019,
+   "z": -0.17,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "raider",
+   "games": 1886,
+   "winRate": 0.5021,
+   "expected": 0.5041,
+   "change": -0.002,
+   "z": -0.17,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "wall",
+   "games": 1981,
+   "winRate": 0.4765,
+   "expected": 0.4748,
+   "change": 0.0018,
+   "z": 0.16,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "squire",
+   "games": 2014,
+   "winRate": 0.4459,
+   "expected": 0.4477,
+   "change": -0.0018,
+   "z": -0.16,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "squire",
+   "games": 1975,
+   "winRate": 0.4871,
+   "expected": 0.4889,
+   "change": -0.0018,
+   "z": -0.16,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "drake",
+   "games": 1894,
+   "winRate": 0.4081,
+   "expected": 0.4096,
+   "change": -0.0015,
+   "z": -0.13,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "warden",
+   "games": 1991,
+   "winRate": 0.6218,
+   "expected": 0.621,
+   "change": 0.0008,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "raider",
+   "games": 1997,
+   "winRate": 0.5018,
+   "expected": 0.5013,
+   "change": 0.0005,
+   "z": 0.04,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "mend",
+   "games": 1995,
+   "winRate": 0.4767,
+   "expected": 0.4762,
+   "change": 0.0005,
+   "z": 0.04,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "insight",
+   "games": 1863,
+   "winRate": 0.3967,
+   "expected": 0.3968,
+   "change": -0.0001,
+   "z": -0.01,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "knight",
+   "games": 1948,
+   "winRate": 0.4882,
+   "expected": 0.4883,
+   "change": -0.0001,
+   "z": -0.01,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "warden",
+   "games": 1992,
+   "winRate": 0.5758,
+   "expected": 0.5758,
+   "change": 0,
+   "z": 0,
+   "sure": false
+  }
+ ],
+ "matchups": [
+  {
+   "a": "raider",
+   "b": "scout",
+   "games": 2247,
+   "winRate": 0.4935,
+   "expected": 0.5319,
+   "change": -0.0383,
+   "z": -3.64,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "scout",
+   "games": 2231,
+   "winRate": 0.4729,
+   "expected": 0.504,
+   "change": -0.0311,
+   "z": -2.94,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "paladin",
+   "games": 2216,
+   "winRate": 0.4847,
+   "expected": 0.4601,
+   "change": 0.0245,
+   "z": 2.32,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "storm",
+   "games": 2138,
+   "winRate": 0.4991,
+   "expected": 0.4764,
+   "change": 0.0227,
+   "z": 2.1,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "scout",
+   "games": 2208,
+   "winRate": 0.5657,
+   "expected": 0.5438,
+   "change": 0.0218,
+   "z": 2.06,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "wolf",
+   "games": 2206,
+   "winRate": 0.4034,
+   "expected": 0.4245,
+   "change": -0.0211,
+   "z": -2,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "warden",
+   "games": 2279,
+   "winRate": 0.3861,
+   "expected": 0.4058,
+   "change": -0.0197,
+   "z": -1.91,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "scout",
+   "games": 2201,
+   "winRate": 0.4771,
+   "expected": 0.457,
+   "change": 0.02,
+   "z": 1.89,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "wall",
+   "games": 2287,
+   "winRate": 0.4819,
+   "expected": 0.5014,
+   "change": -0.0196,
+   "z": -1.87,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "fireball",
+   "games": 2259,
+   "winRate": 0.3935,
+   "expected": 0.4124,
+   "change": -0.0189,
+   "z": -1.82,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "warden",
+   "games": 2259,
+   "winRate": 0.471,
+   "expected": 0.4519,
+   "change": 0.0191,
+   "z": 1.82,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "paladin",
+   "games": 2254,
+   "winRate": 0.3926,
+   "expected": 0.3743,
+   "change": 0.0183,
+   "z": 1.8,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "warden",
+   "games": 2226,
+   "winRate": 0.5108,
+   "expected": 0.4917,
+   "change": 0.0191,
+   "z": 1.8,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "wolf",
+   "games": 2248,
+   "winRate": 0.4288,
+   "expected": 0.4475,
+   "change": -0.0187,
+   "z": -1.78,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "paladin",
+   "games": 2207,
+   "winRate": 0.3439,
+   "expected": 0.3619,
+   "change": -0.018,
+   "z": -1.76,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "warden",
+   "games": 2191,
+   "winRate": 0.3583,
+   "expected": 0.3763,
+   "change": -0.018,
+   "z": -1.74,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "wall",
+   "games": 2245,
+   "winRate": 0.5595,
+   "expected": 0.5413,
+   "change": 0.0182,
+   "z": 1.73,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "warden",
+   "games": 2213,
+   "winRate": 0.4302,
+   "expected": 0.4479,
+   "change": -0.0178,
+   "z": -1.68,
+   "sure": false
+  },
+  {
+   "a": "wall",
+   "b": "wolf",
+   "games": 2230,
+   "winRate": 0.5287,
+   "expected": 0.511,
+   "change": 0.0177,
+   "z": 1.67,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "paladin",
+   "games": 2259,
+   "winRate": 0.4117,
+   "expected": 0.3965,
+   "change": 0.0152,
+   "z": 1.48,
+   "sure": false
+  },
+  {
+   "a": "wall",
+   "b": "warden",
+   "games": 2317,
+   "winRate": 0.4355,
+   "expected": 0.4505,
+   "change": -0.015,
+   "z": -1.45,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "warden",
+   "games": 2180,
+   "winRate": 0.3982,
+   "expected": 0.4134,
+   "change": -0.0152,
+   "z": -1.44,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "squire",
+   "games": 2274,
+   "winRate": 0.4213,
+   "expected": 0.4361,
+   "change": -0.0148,
+   "z": -1.42,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "mend",
+   "games": 2241,
+   "winRate": 0.5837,
+   "expected": 0.5978,
+   "change": -0.0141,
+   "z": -1.36,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "scout",
+   "games": 2228,
+   "winRate": 0.43,
+   "expected": 0.4163,
+   "change": 0.0137,
+   "z": 1.31,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "warden",
+   "games": 2251,
+   "winRate": 0.4438,
+   "expected": 0.4303,
+   "change": 0.0135,
+   "z": 1.29,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "warden",
+   "games": 2273,
+   "winRate": 0.3792,
+   "expected": 0.3666,
+   "change": 0.0127,
+   "z": 1.25,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "raider",
+   "games": 2200,
+   "winRate": 0.3909,
+   "expected": 0.404,
+   "change": -0.0131,
+   "z": -1.25,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "squire",
+   "games": 2238,
+   "winRate": 0.4383,
+   "expected": 0.4509,
+   "change": -0.0126,
+   "z": -1.2,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "wolf",
+   "games": 2194,
+   "winRate": 0.4781,
+   "expected": 0.4906,
+   "change": -0.0124,
+   "z": -1.17,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "wolf",
+   "games": 2170,
+   "winRate": 0.4235,
+   "expected": 0.4115,
+   "change": 0.012,
+   "z": 1.14,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "mend",
+   "games": 2201,
+   "winRate": 0.4852,
+   "expected": 0.4972,
+   "change": -0.012,
+   "z": -1.12,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "warden",
+   "games": 2309,
+   "winRate": 0.4682,
+   "expected": 0.4797,
+   "change": -0.0115,
+   "z": -1.11,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "storm",
+   "games": 2083,
+   "winRate": 0.4748,
+   "expected": 0.4868,
+   "change": -0.012,
+   "z": -1.09,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "giant",
+   "games": 2192,
+   "winRate": 0.537,
+   "expected": 0.5254,
+   "change": 0.0115,
+   "z": 1.08,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "warden",
+   "games": 2208,
+   "winRate": 0.3433,
+   "expected": 0.3543,
+   "change": -0.011,
+   "z": -1.08,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "scout",
+   "games": 2181,
+   "winRate": 0.4131,
+   "expected": 0.4018,
+   "change": 0.0114,
+   "z": 1.08,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "paladin",
+   "games": 2237,
+   "winRate": 0.3536,
+   "expected": 0.3645,
+   "change": -0.0109,
+   "z": -1.07,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "fireball",
+   "games": 2181,
+   "winRate": 0.4113,
+   "expected": 0.4225,
+   "change": -0.0112,
+   "z": -1.06,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "wolf",
+   "games": 2291,
+   "winRate": 0.5626,
+   "expected": 0.5522,
+   "change": 0.0105,
+   "z": 1.01,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "paladin",
+   "games": 2317,
+   "winRate": 0.4489,
+   "expected": 0.4385,
+   "change": 0.0104,
+   "z": 1,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "storm",
+   "games": 2242,
+   "winRate": 0.5932,
+   "expected": 0.6033,
+   "change": -0.0101,
+   "z": -0.98,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "storm",
+   "games": 2187,
+   "winRate": 0.5748,
+   "expected": 0.5645,
+   "change": 0.0102,
+   "z": 0.97,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "wall",
+   "games": 2193,
+   "winRate": 0.3908,
+   "expected": 0.4009,
+   "change": -0.0101,
+   "z": -0.97,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "mend",
+   "games": 2187,
+   "winRate": 0.5313,
+   "expected": 0.5209,
+   "change": 0.0104,
+   "z": 0.97,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "storm",
+   "games": 2188,
+   "winRate": 0.553,
+   "expected": 0.5429,
+   "change": 0.0101,
+   "z": 0.95,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "insight",
+   "games": 2292,
+   "winRate": 0.5912,
+   "expected": 0.6005,
+   "change": -0.0093,
+   "z": -0.91,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "squire",
+   "games": 2129,
+   "winRate": 0.4711,
+   "expected": 0.4612,
+   "change": 0.0099,
+   "z": 0.91,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "scout",
+   "games": 2177,
+   "winRate": 0.4171,
+   "expected": 0.4264,
+   "change": -0.0094,
+   "z": -0.88,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "ogre",
+   "games": 2239,
+   "winRate": 0.4716,
+   "expected": 0.4808,
+   "change": -0.0092,
+   "z": -0.87,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "storm",
+   "games": 2131,
+   "winRate": 0.4538,
+   "expected": 0.4631,
+   "change": -0.0093,
+   "z": -0.86,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "raider",
+   "games": 2211,
+   "winRate": 0.3668,
+   "expected": 0.3757,
+   "change": -0.0089,
+   "z": -0.86,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "warden",
+   "games": 2186,
+   "winRate": 0.3971,
+   "expected": 0.3886,
+   "change": 0.0085,
+   "z": 0.81,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "ogre",
+   "games": 2100,
+   "winRate": 0.5,
+   "expected": 0.4912,
+   "change": 0.0088,
+   "z": 0.81,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "raider",
+   "games": 2193,
+   "winRate": 0.3871,
+   "expected": 0.3955,
+   "change": -0.0084,
+   "z": -0.8,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "mend",
+   "games": 2213,
+   "winRate": 0.5423,
+   "expected": 0.5339,
+   "change": 0.0083,
+   "z": 0.79,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "wolf",
+   "games": 2233,
+   "winRate": 0.4353,
+   "expected": 0.4434,
+   "change": -0.0081,
+   "z": -0.77,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "insight",
+   "games": 2156,
+   "winRate": 0.5714,
+   "expected": 0.5793,
+   "change": -0.0079,
+   "z": -0.74,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "squire",
+   "games": 2161,
+   "winRate": 0.4456,
+   "expected": 0.4377,
+   "change": 0.0079,
+   "z": 0.74,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "squire",
+   "games": 2214,
+   "winRate": 0.5709,
+   "expected": 0.5786,
+   "change": -0.0076,
+   "z": -0.73,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "scout",
+   "games": 2279,
+   "winRate": 0.4318,
+   "expected": 0.4392,
+   "change": -0.0075,
+   "z": -0.72,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "storm",
+   "games": 2224,
+   "winRate": 0.518,
+   "expected": 0.5256,
+   "change": -0.0076,
+   "z": -0.72,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "giant",
+   "games": 2229,
+   "winRate": 0.5949,
+   "expected": 0.6021,
+   "change": -0.0072,
+   "z": -0.69,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "wall",
+   "games": 2209,
+   "winRate": 0.522,
+   "expected": 0.5293,
+   "change": -0.0074,
+   "z": -0.69,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "wolf",
+   "games": 2265,
+   "winRate": 0.4804,
+   "expected": 0.4732,
+   "change": 0.0072,
+   "z": 0.68,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "giant",
+   "games": 2214,
+   "winRate": 0.5632,
+   "expected": 0.5562,
+   "change": 0.007,
+   "z": 0.66,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "mend",
+   "games": 2231,
+   "winRate": 0.5025,
+   "expected": 0.4955,
+   "change": 0.007,
+   "z": 0.66,
+   "sure": false
+  },
+  {
+   "a": "warden",
+   "b": "wolf",
+   "games": 2294,
+   "winRate": 0.5536,
+   "expected": 0.5604,
+   "change": -0.0068,
+   "z": -0.65,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "raider",
+   "games": 2264,
+   "winRate": 0.4015,
+   "expected": 0.4081,
+   "change": -0.0066,
+   "z": -0.64,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "warden",
+   "games": 2211,
+   "winRate": 0.3591,
+   "expected": 0.3527,
+   "change": 0.0064,
+   "z": 0.63,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "ogre",
+   "games": 2249,
+   "winRate": 0.4638,
+   "expected": 0.4703,
+   "change": -0.0065,
+   "z": -0.62,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "mend",
+   "games": 2194,
+   "winRate": 0.5583,
+   "expected": 0.5518,
+   "change": 0.0066,
+   "z": 0.62,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "warden",
+   "games": 2265,
+   "winRate": 0.3951,
+   "expected": 0.3888,
+   "change": 0.0064,
+   "z": 0.62,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "raider",
+   "games": 2264,
+   "winRate": 0.3794,
+   "expected": 0.3857,
+   "change": -0.0062,
+   "z": -0.61,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "mend",
+   "games": 2218,
+   "winRate": 0.5041,
+   "expected": 0.5106,
+   "change": -0.0065,
+   "z": -0.61,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "knight",
+   "games": 2206,
+   "winRate": 0.4932,
+   "expected": 0.487,
+   "change": 0.0062,
+   "z": 0.59,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "insight",
+   "games": 2256,
+   "winRate": 0.5195,
+   "expected": 0.5134,
+   "change": 0.0061,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "wolf",
+   "games": 2209,
+   "winRate": 0.5464,
+   "expected": 0.5403,
+   "change": 0.0061,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "squire",
+   "games": 2230,
+   "winRate": 0.4466,
+   "expected": 0.4405,
+   "change": 0.0061,
+   "z": 0.58,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "wolf",
+   "games": 2247,
+   "winRate": 0.4713,
+   "expected": 0.4654,
+   "change": 0.0059,
+   "z": 0.56,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "wall",
+   "games": 2249,
+   "winRate": 0.4486,
+   "expected": 0.4545,
+   "change": -0.0058,
+   "z": -0.56,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "ogre",
+   "games": 2186,
+   "winRate": 0.4735,
+   "expected": 0.4675,
+   "change": 0.006,
+   "z": 0.56,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "raider",
+   "games": 2239,
+   "winRate": 0.4663,
+   "expected": 0.4721,
+   "change": -0.0058,
+   "z": -0.55,
+   "sure": false
+  },
+  {
+   "a": "squire",
+   "b": "wall",
+   "games": 2160,
+   "winRate": 0.4565,
+   "expected": 0.4622,
+   "change": -0.0058,
+   "z": -0.54,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "wall",
+   "games": 2210,
+   "winRate": 0.5032,
+   "expected": 0.4974,
+   "change": 0.0057,
+   "z": 0.54,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "raider",
+   "games": 2238,
+   "winRate": 0.42,
+   "expected": 0.4256,
+   "change": -0.0055,
+   "z": -0.53,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "wolf",
+   "games": 2230,
+   "winRate": 0.4045,
+   "expected": 0.4099,
+   "change": -0.0054,
+   "z": -0.52,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "fireball",
+   "games": 2248,
+   "winRate": 0.4835,
+   "expected": 0.4781,
+   "change": 0.0054,
+   "z": 0.51,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "ogre",
+   "games": 2198,
+   "winRate": 0.5419,
+   "expected": 0.5473,
+   "change": -0.0054,
+   "z": -0.51,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "mend",
+   "games": 2243,
+   "winRate": 0.5716,
+   "expected": 0.5766,
+   "change": -0.005,
+   "z": -0.48,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "paladin",
+   "games": 2150,
+   "winRate": 0.3791,
+   "expected": 0.3841,
+   "change": -0.005,
+   "z": -0.48,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "bolt",
+   "games": 2156,
+   "winRate": 0.474,
+   "expected": 0.469,
+   "change": 0.005,
+   "z": 0.47,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "champion",
+   "games": 2243,
+   "winRate": 0.4797,
+   "expected": 0.4748,
+   "change": 0.0049,
+   "z": 0.46,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "wolf",
+   "games": 2262,
+   "winRate": 0.4187,
+   "expected": 0.4142,
+   "change": 0.0044,
+   "z": 0.43,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "insight",
+   "games": 2240,
+   "winRate": 0.4938,
+   "expected": 0.4983,
+   "change": -0.0046,
+   "z": -0.43,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "squire",
+   "games": 2237,
+   "winRate": 0.5713,
+   "expected": 0.5668,
+   "change": 0.0045,
+   "z": 0.43,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "paladin",
+   "games": 2261,
+   "winRate": 0.3967,
+   "expected": 0.3925,
+   "change": 0.0043,
+   "z": 0.41,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "wall",
+   "games": 2267,
+   "winRate": 0.4367,
+   "expected": 0.4326,
+   "change": 0.0041,
+   "z": 0.4,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "insight",
+   "games": 2240,
+   "winRate": 0.5504,
+   "expected": 0.5546,
+   "change": -0.0041,
+   "z": -0.39,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "knight",
+   "games": 2277,
+   "winRate": 0.5687,
+   "expected": 0.5647,
+   "change": 0.004,
+   "z": 0.39,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "warden",
+   "games": 2205,
+   "winRate": 0.3528,
+   "expected": 0.3568,
+   "change": -0.004,
+   "z": -0.39,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "wolf",
+   "games": 2231,
+   "winRate": 0.5043,
+   "expected": 0.5084,
+   "change": -0.0042,
+   "z": -0.39,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "squire",
+   "games": 2212,
+   "winRate": 0.4702,
+   "expected": 0.4742,
+   "change": -0.004,
+   "z": -0.38,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "raider",
+   "games": 2207,
+   "winRate": 0.4463,
+   "expected": 0.4504,
+   "change": -0.0041,
+   "z": -0.38,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "giant",
+   "games": 2185,
+   "winRate": 0.5849,
+   "expected": 0.581,
+   "change": 0.0039,
+   "z": 0.37,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "storm",
+   "games": 2210,
+   "winRate": 0.5643,
+   "expected": 0.5606,
+   "change": 0.0037,
+   "z": 0.35,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "warden",
+   "games": 2311,
+   "winRate": 0.3881,
+   "expected": 0.3846,
+   "change": 0.0036,
+   "z": 0.35,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "squire",
+   "games": 2249,
+   "winRate": 0.5211,
+   "expected": 0.5174,
+   "change": 0.0037,
+   "z": 0.35,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "champion",
+   "games": 2144,
+   "winRate": 0.4478,
+   "expected": 0.444,
+   "change": 0.0038,
+   "z": 0.35,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "knight",
+   "games": 2249,
+   "winRate": 0.4598,
+   "expected": 0.4633,
+   "change": -0.0035,
+   "z": -0.34,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "squire",
+   "games": 2267,
+   "winRate": 0.4888,
+   "expected": 0.4922,
+   "change": -0.0034,
+   "z": -0.33,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "wall",
+   "games": 2214,
+   "winRate": 0.4404,
+   "expected": 0.4369,
+   "change": 0.0035,
+   "z": 0.33,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "knight",
+   "games": 2274,
+   "winRate": 0.4732,
+   "expected": 0.4766,
+   "change": -0.0034,
+   "z": -0.33,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "wolf",
+   "games": 2280,
+   "winRate": 0.5158,
+   "expected": 0.5124,
+   "change": 0.0034,
+   "z": 0.32,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "scout",
+   "games": 2198,
+   "winRate": 0.4318,
+   "expected": 0.4351,
+   "change": -0.0033,
+   "z": -0.32,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "squire",
+   "games": 2188,
+   "winRate": 0.4666,
+   "expected": 0.47,
+   "change": -0.0034,
+   "z": -0.32,
+   "sure": false
+  },
+  {
+   "a": "scout",
+   "b": "squire",
+   "games": 2198,
+   "winRate": 0.5318,
+   "expected": 0.5352,
+   "change": -0.0033,
+   "z": -0.31,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "storm",
+   "games": 2187,
+   "winRate": 0.4582,
+   "expected": 0.4614,
+   "change": -0.0032,
+   "z": -0.3,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "scout",
+   "games": 2172,
+   "winRate": 0.4065,
+   "expected": 0.4034,
+   "change": 0.0032,
+   "z": 0.3,
+   "sure": false
+  },
+  {
+   "a": "ogre",
+   "b": "storm",
+   "games": 2226,
+   "winRate": 0.4987,
+   "expected": 0.4956,
+   "change": 0.0031,
+   "z": 0.29,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "drake",
+   "games": 2236,
+   "winRate": 0.5443,
+   "expected": 0.5413,
+   "change": 0.003,
+   "z": 0.28,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "wall",
+   "games": 2209,
+   "winRate": 0.4269,
+   "expected": 0.4239,
+   "change": 0.003,
+   "z": 0.28,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "ogre",
+   "games": 2249,
+   "winRate": 0.5193,
+   "expected": 0.5222,
+   "change": -0.0029,
+   "z": -0.27,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "storm",
+   "games": 2238,
+   "winRate": 0.5206,
+   "expected": 0.5178,
+   "change": 0.0028,
+   "z": 0.26,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "wall",
+   "games": 2196,
+   "winRate": 0.4394,
+   "expected": 0.4367,
+   "change": 0.0027,
+   "z": 0.26,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "wall",
+   "games": 2277,
+   "winRate": 0.4822,
+   "expected": 0.4796,
+   "change": 0.0026,
+   "z": 0.25,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "squire",
+   "games": 2188,
+   "winRate": 0.5416,
+   "expected": 0.5392,
+   "change": 0.0024,
+   "z": 0.23,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "fireball",
+   "games": 2265,
+   "winRate": 0.4508,
+   "expected": 0.4531,
+   "change": -0.0023,
+   "z": -0.22,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "storm",
+   "games": 2207,
+   "winRate": 0.4975,
+   "expected": 0.4998,
+   "change": -0.0023,
+   "z": -0.22,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "wall",
+   "games": 2225,
+   "winRate": 0.4157,
+   "expected": 0.4138,
+   "change": 0.0019,
+   "z": 0.18,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "wall",
+   "games": 2191,
+   "winRate": 0.3975,
+   "expected": 0.3993,
+   "change": -0.0018,
+   "z": -0.17,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "drake",
+   "games": 2192,
+   "winRate": 0.568,
+   "expected": 0.5662,
+   "change": 0.0018,
+   "z": 0.17,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "paladin",
+   "games": 2267,
+   "winRate": 0.4155,
+   "expected": 0.4138,
+   "change": 0.0017,
+   "z": 0.16,
+   "sure": false
+  },
+  {
+   "a": "bolt",
+   "b": "knight",
+   "games": 2243,
+   "winRate": 0.5163,
+   "expected": 0.518,
+   "change": -0.0017,
+   "z": -0.16,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "knight",
+   "games": 2301,
+   "winRate": 0.5415,
+   "expected": 0.5431,
+   "change": -0.0016,
+   "z": -0.15,
+   "sure": false
+  },
+  {
+   "a": "knight",
+   "b": "ogre",
+   "games": 2218,
+   "winRate": 0.5027,
+   "expected": 0.5042,
+   "change": -0.0015,
+   "z": -0.14,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "paladin",
+   "games": 2261,
+   "winRate": 0.3618,
+   "expected": 0.3603,
+   "change": 0.0015,
+   "z": 0.14,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "knight",
+   "games": 2240,
+   "winRate": 0.4629,
+   "expected": 0.4616,
+   "change": 0.0013,
+   "z": 0.13,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "drake",
+   "games": 2139,
+   "winRate": 0.5091,
+   "expected": 0.5104,
+   "change": -0.0013,
+   "z": -0.12,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "insight",
+   "games": 2147,
+   "winRate": 0.5226,
+   "expected": 0.5237,
+   "change": -0.0011,
+   "z": -0.11,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "storm",
+   "games": 2212,
+   "winRate": 0.467,
+   "expected": 0.4659,
+   "change": 0.0011,
+   "z": 0.1,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "wall",
+   "games": 2207,
+   "winRate": 0.4046,
+   "expected": 0.4036,
+   "change": 0.001,
+   "z": 0.1,
+   "sure": false
+  },
+  {
+   "a": "raider",
+   "b": "storm",
+   "games": 2244,
+   "winRate": 0.5909,
+   "expected": 0.5917,
+   "change": -0.0008,
+   "z": -0.08,
+   "sure": false
+  },
+  {
+   "a": "drake",
+   "b": "giant",
+   "games": 2203,
+   "winRate": 0.5143,
+   "expected": 0.5151,
+   "change": -0.0008,
+   "z": -0.07,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "raider",
+   "games": 2219,
+   "winRate": 0.3722,
+   "expected": 0.3715,
+   "change": 0.0008,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "a": "champion",
+   "b": "scout",
+   "games": 2251,
+   "winRate": 0.4829,
+   "expected": 0.4822,
+   "change": 0.0007,
+   "z": 0.07,
+   "sure": false
+  },
+  {
+   "a": "insight",
+   "b": "raider",
+   "games": 2229,
+   "winRate": 0.3737,
+   "expected": 0.3731,
+   "change": 0.0006,
+   "z": 0.06,
+   "sure": false
+  },
+  {
+   "a": "mend",
+   "b": "scout",
+   "games": 2197,
+   "winRate": 0.4056,
+   "expected": 0.4061,
+   "change": -0.0005,
+   "z": -0.05,
+   "sure": false
+  },
+  {
+   "a": "storm",
+   "b": "wolf",
+   "games": 2182,
+   "winRate": 0.4482,
+   "expected": 0.4477,
+   "change": 0.0005,
+   "z": 0.04,
+   "sure": false
+  },
+  {
+   "a": "fireball",
+   "b": "ogre",
+   "games": 2285,
+   "winRate": 0.5689,
+   "expected": 0.5689,
+   "change": 0.0001,
+   "z": 0.01,
+   "sure": false
+  },
+  {
+   "a": "archer",
+   "b": "wolf",
+   "games": 2170,
+   "winRate": 0.4346,
+   "expected": 0.4347,
+   "change": -0.0001,
+   "z": -0.01,
+   "sure": false
+  },
+  {
+   "a": "paladin",
+   "b": "raider",
+   "games": 2201,
+   "winRate": 0.512,
+   "expected": 0.512,
+   "change": 0,
+   "z": 0,
+   "sure": false
+  },
+  {
+   "a": "giant",
+   "b": "ogre",
+   "games": 2220,
+   "winRate": 0.4658,
+   "expected": 0.4658,
+   "change": 0,
+   "z": 0,
+   "sure": false
+  }
+ ],
+ "moves": [
+  {
+   "action": "unit champion",
+   "possible": 7482,
+   "used": 5963,
+   "share": 0.797,
+   "winRateWhenUsed": 0.6322
+  },
+  {
+   "action": "unit paladin",
+   "possible": 11185,
+   "used": 8846,
+   "share": 0.7909,
+   "winRateWhenUsed": 0.5923
+  },
+  {
+   "action": "unit wolf",
+   "possible": 14255,
+   "used": 8647,
+   "share": 0.6066,
+   "winRateWhenUsed": 0.5481
+  },
+  {
+   "action": "unit warden",
+   "possible": 14896,
+   "used": 8918,
+   "share": 0.5987,
+   "winRateWhenUsed": 0.5825
+  },
+  {
+   "action": "hit",
+   "possible": 172572,
+   "used": 99269,
+   "share": 0.5752,
+   "winRateWhenUsed": 0.5205
+  },
+  {
+   "action": "unit raider",
+   "possible": 15758,
+   "used": 8882,
+   "share": 0.5637,
+   "winRateWhenUsed": 0.5883
+  },
+  {
+   "action": "cast fireball",
+   "possible": 18255,
+   "used": 8530,
+   "share": 0.4673,
+   "winRateWhenUsed": 0.5714
+  },
+  {
+   "action": "unit wall",
+   "possible": 18933,
+   "used": 8672,
+   "share": 0.458,
+   "winRateWhenUsed": 0.5177
+  },
+  {
+   "action": "unit scout",
+   "possible": 23091,
+   "used": 8333,
+   "share": 0.3609,
+   "winRateWhenUsed": 0.5367
+  },
+  {
+   "action": "cast storm",
+   "possible": 15665,
+   "used": 4710,
+   "share": 0.3007,
+   "winRateWhenUsed": 0.4131
+  },
+  {
+   "action": "cast bolt",
+   "possible": 34621,
+   "used": 8754,
+   "share": 0.2529,
+   "winRateWhenUsed": 0.5186
+  },
+  {
+   "action": "unit ogre",
+   "possible": 14831,
+   "used": 3724,
+   "share": 0.2511,
+   "winRateWhenUsed": 0.5189
+  },
+  {
+   "action": "unit giant",
+   "possible": 5494,
+   "used": 1354,
+   "share": 0.2465,
+   "winRateWhenUsed": 0.4818
+  },
+  {
+   "action": "unit drake",
+   "possible": 9616,
+   "used": 2365,
+   "share": 0.2459,
+   "winRateWhenUsed": 0.5223
+  },
+  {
+   "action": "unit archer",
+   "possible": 19128,
+   "used": 4687,
+   "share": 0.245,
+   "winRateWhenUsed": 0.4375
+  },
+  {
+   "action": "unit squire",
+   "possible": 24425,
+   "used": 5698,
+   "share": 0.2333,
+   "winRateWhenUsed": 0.4805
+  },
+  {
+   "action": "unit knight",
+   "possible": 21831,
+   "used": 3780,
+   "share": 0.1731,
+   "winRateWhenUsed": 0.4883
+  },
+  {
+   "action": "cast mend",
+   "possible": 32034,
+   "used": 5124,
+   "share": 0.16,
+   "winRateWhenUsed": 0.352
+  },
+  {
+   "action": "cast insight",
+   "possible": 36191,
+   "used": 3985,
+   "share": 0.1101,
+   "winRateWhenUsed": 0.3485
+  },
+  {
+   "action": "end",
+   "possible": 221544,
+   "used": 11303,
+   "share": 0.051,
+   "winRateWhenUsed": 0.4294
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 // The parallel work. Every job gets { part, of, args } and returns plain data; args.game names the game,
 // args.patch is a patch file to apply first, args.boost raises one number of some pieces, and args.brain a learned player to use (else games without autoplay are random).
+// args.skill, from 0 to 1, is how well both sides play. args.drafts replaces random loadouts by these.
 const { load, play } = require('./game');
 const Patch = require('./patch');
 const Learn = require('./learn');
@@ -8,8 +9,10 @@ function setup(args) {
   const game = load(args.game);
   if (args.patch) Patch.apply(game, Patch.read(args.patch));
   if (args.boost) Patch.boost(game, args.boost);
-  const player = args.brain && Learn.player(game, Learn.readBrain(args.brain));
-  return { game, match: (cfg) => play(game, player ? { ...cfg, players: [player, player] } : cfg) };
+  if (args.drafts) game.draft = (rng) => structuredClone(args.drafts[Math.floor(rng() * args.drafts.length)]);
+  const player = args.brain && Learn.player(game, Learn.readBrain(args.brain), undefined, args.skill);
+  const more = { ...(player && { players: [player, player] }), ...(args.skill !== undefined && { skill: [args.skill, args.skill] }) };
+  return { game, match: (cfg) => play(game, { ...cfg, ...more }) };
 }
 const points = (r, side) => (r.winner == null ? 0.5 : r.winner === side ? 1 : 0);
 
@@ -80,4 +83,43 @@ function duel({ part, of, args }) {
   const rival = args.rival ? Learn.player(game, Learn.readBrain(args.rival)) : undefined;
   return Learn.duel(game, me, rival, { from: part, step: of, matches: args.matches, seed: 9000000 });
 }
-module.exports = { measure, fairness, league, probe, duel };
+
+// Every match on its own, for analyse.js. Also counts what the players could do and what they did.
+function records({ part, of, args }) {
+  const { game, match } = setup(args), out = [];
+  const word = (state, a, who) => {
+    const v = typeof a === 'number' ? game.describe(state, a, who) : a;
+    if (typeof v === 'string') return v.replace(/\d+/g, '#');
+    if (!v || typeof v !== 'object' || Array.isArray(v)) return null;
+    return [v.type ?? v.action ?? v.name].concat(Object.values(v).filter((x) => typeof x === 'string' && Object.hasOwn(game.data, x))).filter(Boolean).join(' ') || null;
+  };
+  for (let n = part; n < args.matches; n += of) {
+    const seed = args.seed + n, rng = game.rng(seed), loadouts = [game.draft(rng), game.draft(rng)], moves = [{}, {}];
+    let first;
+    const watch = (state, actions, pick, who) => {
+      if (first === undefined) first = who;
+      if (actions.length < 2) return;
+      const words = actions.map((a) => word(state, a, who));
+      for (const w of new Set(words)) if (w) (moves[who][w] = moves[who][w] || [0, 0])[0] += 1;
+      if (words[pick]) moves[who][words[pick]][1] += 1;
+    };
+    const r = match({ loadouts, scene: n, seed, watch });
+    out.push({ n, loadouts: loadouts.map((l) => game.ids(l)), winner: r.winner, length: r.length || 0, reason: r.reason, scene: game.scenes ? game.scenes[n % game.scenes.length] : undefined, first: r.first ?? first, tags: r.tags, moves: game.play ? undefined : moves });
+  }
+  return out;
+}
+
+// The same player at two levels, sides alternating. -> [matches, points of the better one]
+function ladder({ part, of, args }) {
+  const { game } = setup({ ...args, skill: undefined }), net = args.brain && Learn.readBrain(args.brain), out = [0, 0];
+  const at = Object.fromEntries(args.levels.map((s) => [s, net && Learn.player(game, net, undefined, s)]));
+  for (let n = part; n < args.matches; n += of) {
+    const pair = n >> 1, side = n & 1, seed = args.seed + pair, rng = game.rng(seed), loadouts = [game.draft(rng), game.draft(rng)];
+    const skill = side ? [args.levels[1], args.levels[0]] : args.levels;
+    const r = play(game, { loadouts, scene: pair, seed, skill, ...(net && { players: skill.map((s) => at[s]) }) });
+    out[0] += 1;
+    out[1] += points(r, side);
+  }
+  return out;
+}
+module.exports = { measure, fairness, league, probe, duel, records, ladder };

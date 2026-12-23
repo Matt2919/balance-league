@@ -31,6 +31,7 @@ const usual = (own, size = own.size || 1) => ({
   ids: (loadout) => loadout,
   editable: /./,
   describe: (state, action) => action,
+  hard: (state, action) => (action && action.hard) || 0,
   put: (loadout, id, k) => { loadout[k % loadout.length] = id; },
   // a drafted team from a file -> a loadout, or an error if it breaks the rules
   loadout: ({ picks }) => {
@@ -54,8 +55,9 @@ const randomPlayer = (state, actions, who, rng) => Math.floor(rng() * actions.le
 
 // -> { winner: 0 | 1 | null, reason, length, pieces? }
 // A game that plays itself has play(). Any other game is played decision by decision by players[0] and players[1].
-function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, randomPlayer], watch }) {
-  if (game.play) return game.play({ loadouts, seed, scene, rng: mulberry(seed) });
+// skill: two numbers from 0 to 1, how well each side plays. An action that is hard to do then fails more often.
+function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, randomPlayer], skill, watch }) {
+  if (game.play) return game.play({ loadouts, seed, scene, rng: mulberry(seed), ...(skill && { skill }) });
   const state = game.start({ loadouts, rng: mulberry(seed ^ 0x2545f491), scene });
   // the draft, the game and the players each get their own luck, or who starts would depend on who was drafted
   const rng = mulberry(seed ^ 0x5bd1e995);
@@ -63,7 +65,11 @@ function play(game, { loadouts, seed, scene = 0, players = [randomPlayer, random
   while (!(result = game.result(state))) {
     if (++length > (game.maxDecisions || 2000)) return { winner: null, reason: 'too long', length };
     const who = game.turn(state), actions = game.actions(state);
-    const pick = actions.length > 1 ? players[who](state, actions, who, rng) : 0;
+    let pick = actions.length > 1 ? players[who](state, actions, who, rng) : 0;
+    if (skill && skill[who] < 1 && actions.length > 1) {
+      const hard = game.hard(state, actions[pick], who);
+      if (hard && rng() < hard * (1 - skill[who])) pick = (pick + 1 + Math.floor(rng() * (actions.length - 1))) % actions.length; // something else comes out
+    }
     if (watch) watch(state, actions, pick, who);
     game.act(state, actions[pick]);
   }

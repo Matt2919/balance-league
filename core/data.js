@@ -3,9 +3,14 @@
 const fs = require('fs');
 const path = require('path');
 
-function csv(text) {
+// -> [headings, ...rows]
+function table(text) {
   const cells = (line) => [...line.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].slice(0, line.endsWith(',') ? undefined : -1).map((m) => m[1].trim().replace(/^"([\s\S]*)"$/, '$1').replace(/""/g, '"'));
-  const [head, ...rows] = text.replace(/^\uFEFF/, '').split(/\r?\n/).filter((l) => l.trim()).map(cells), out = {};
+  return text.replace(/^\uFEFF/, '').split(/\r?\n/).filter((l) => l.trim()).map(cells);
+}
+const rows = (text) => { const [head, ...list] = table(text); return list.map((r) => Object.fromEntries(head.map((h, i) => [h.toLowerCase(), r[i]]).filter(([, v]) => v !== undefined && v !== ''))); };
+function csv(text) {
+  const [head, ...rows] = table(text), out = {};
   for (const row of rows) {
     const piece = (out[row[0]] = {});
     head.forEach((h, i) => {
@@ -34,4 +39,4 @@ function numberPaths(data) {
   for (const id in data) go(data[id], '');
   return [...count].sort((a, b) => b[1] - a[1]).map(([p]) => p);
 }
-module.exports = { readData, numberPaths };
+module.exports = { readData, numberPaths, rows };

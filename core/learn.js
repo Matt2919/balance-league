@@ -59,8 +59,10 @@ function fromJSON(j) { const n = new Net(j.inputs, j.hidden, () => 0.5); n.w = F
 const readBrain = (file) => fromJSON(JSON.parse(fs.readFileSync(file, 'utf8')).net);
 
 // heat 0 always plays the best action; higher heat tries others more often. Games of bluff set their own.
-function player(game, net, heat = game.heat || 0) {
+// skill 1 plays as well as the net can. Below that the player makes mistakes, small ones more often than big ones; 0 is random.
+function player(game, net, heat = game.heat || 0, skill = 1) {
   const read = reader(game, net.plan);
+  if (skill < 1) heat += 1 / Math.max(skill, 0.001) - 1;
   return (state, actions, who, rng) => {
     const s = read(state, actions, who).map((x) => net.score(x));
     const top = Math.max(...s);

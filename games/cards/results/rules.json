@@ -1,0 +1,115 @@
+[
+ {
+  "rule": "as it is",
+  "from": null,
+  "to": null,
+  "spread": 0.0474,
+  "draws": 0,
+  "averageLength": 31.4,
+  "leftWinRate": 0.504
+ },
+ {
+  "rule": "hero",
+  "from": 100,
+  "to": 80,
+  "spread": 0.0501,
+  "draws": 0,
+  "averageLength": 27.6,
+  "leftWinRate": 0.4973,
+  "mostChanged": {
+   "id": "fireball",
+   "change": 0.0782
+  }
+ },
+ {
+  "rule": "hero",
+  "from": 100,
+  "to": 120,
+  "spread": 0.0519,
+  "draws": 0,
+  "averageLength": 34.8,
+  "leftWinRate": 0.4993,
+  "mostChanged": {
+   "id": "champion",
+   "change": 0.0285
+  }
+ },
+ {
+  "rule": "board",
+  "from": 4,
+  "to": 3,
+  "spread": 0.049,
+  "draws": 0,
+  "averageLength": 31.7,
+  "leftWinRate": 0.5013,
+  "mostChanged": {
+   "id": "scout",
+   "change": -0.0167
+  }
+ },
+ {
+  "rule": "board",
+  "from": 4,
+  "to": 5,
+  "spread": 0.0481,
+  "draws": 0,
+  "averageLength": 31.3,
+  "leftWinRate": 0.5053,
+  "mostChanged": {
+   "id": "giant",
+   "change": -0.0093
+  }
+ },
+ {
+  "rule": "hand",
+  "from": 8,
+  "to": 6,
+  "spread": 0.0489,
+  "draws": 0,
+  "averageLength": 31,
+  "leftWinRate": 0.5007,
+  "mostChanged": {
+   "id": "giant",
+   "change": -0.0165
+  }
+ },
+ {
+  "rule": "hand",
+  "from": 8,
+  "to": 10,
+  "spread": 0.0474,
+  "draws": 0,
+  "averageLength": 31.5,
+  "leftWinRate": 0.502,
+  "mostChanged": {
+   "id": "champion",
+   "change": 0.0092
+  }
+ },
+ {
+  "rule": "mana",
+  "from": 6,
+  "to": 4,
+  "spread": 0.0572,
+  "draws": 0,
+  "averageLength": 32.7,
+  "leftWinRate": 0.496,
+  "mostChanged": {
+   "id": "champion",
+   "change": -0.0935
+  }
+ },
+ {
+  "rule": "mana",
+  "from": 6,
+  "to": 8,
+  "spread": 0.049,
+  "draws": 0,
+  "averageLength": 31.5,
+  "leftWinRate": 0.5033,
+  "mostChanged": {
+   "id": "insight",
+   "change": -0.0179
+  }
+ }
+]

@@ -21,10 +21,10 @@ The folder may be anywhere and its name is the game's name. Nothing in `core/` o
 
 | | Your game | What to write |
 |---|---|---|
-| **A** | can play itself, for example with its own AI | `play({ loadouts, seed, rng, scene })`, which returns `{ winner: 0, 1 or null }` |
+| **A** | can play itself, for example with its own AI | `play({ loadouts, seed, rng, scene, skill })`, which returns `{ winner: 0, 1 or null }` |
 | **B** | needs players | the rules below; the league teaches itself to play |
 
-`loadouts` holds the ids each side brings. Take all luck from `rng()` or `seed`. `scene` counts up; use it to rotate maps. `play` may also return `reason`, `length` and `pieces` (two lists of numbers per piece, to average).
+`loadouts` holds the ids each side brings. Take all luck from `rng()` or `seed`. `scene` counts up; use it to rotate maps. `play` may also return `reason`, `length` and `pieces` (two lists of numbers per piece, to average), `first` (0 or 1, who started) and `tags` (`{ weather: 'rain' }`, anything `detail` should compare).
 
 For B, one decision at a time:
 
@@ -82,6 +82,20 @@ If a side is more than a plain list of ids, for example two kinds of characters 
 | `ids(loadout)` | The ids in it, always in the same order. `pieces` from `play` uses that order too |
 | `put(loadout, id, k)` | Puts a piece into the loadout, in a slot chosen by `k` |
 | `loadout(team)` | A team from `teams/*.json` as a loadout. Throws an error if it breaks the rules |
+
+## Account for more of the game
+
+`coverage` lists what the league takes into account for your game and what it doesn't. These fields close the gaps:
+
+| Field | Meaning |
+|---|---|
+| An action's `hard`, or `hard(state, action, who)` | How hard it is to carry out, 0 to 1. A player with skill 0.25 fails a 0.6 action 45% of the time, and does something else instead. The best player never fails |
+| `skill: true` | For way A: `play` uses `skill`, two numbers from 0 to 1, one per side. At 1 it must play exactly as without it. Make weak play look like weak people: late, badly aimed, wasteful |
+| `scenes` | The names of the maps, in the order in which `scene` counts through them |
+| `rules` | `{ time: 60, energy: 4 }`: numbers of the game itself. Read them from this object every time, then `rules` can test them |
+| `missing` | A list of what the adapter leaves out. Be honest: it appears in every report |
+
+A program in another language gets `"skill": [1, 0.25]` with a match when it isn't 1, and `"rules"` when they change. It may answer with `"hard"` inside an action. The names `skill`, `scenes`, `rules` and `missing` go into `game.json`.
 
 ## Is it right?
 
