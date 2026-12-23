@@ -21,7 +21,27 @@ Version 2 does not guess a patch that comes within 10 days of the last one. Thos
 
 `next.csv` holds the guesses for the patch after 7.42a, made on 23 December 2026. That one is blind.
 
-## What it learned
+## Agents instead of a rule
+
+Five agents judged the same 16 patches as version 2 from the same kind of numbers, without a formula ([task](agents/TASK.md), answers in `agents/`, committed in c074738 before scoring). Hero names were hidden, because agents may remember old patches; that also hid what they know about the heroes.
+
+| | Agents | Learned rule |
+|---|---|---|
+| Every name the agents gave, and as many from the rule | 322 of 594 (54%) | 347 of 594 (58%) |
+| **As few names as the rule gives (the surest)** | **114 of 168 (68%)** | **124 of 168 (74%)** |
+| nerfs | 98 of 133 (74%) | 101 of 133 (76%) |
+| buffs | 16.5 of 35 (47%) | 23 of 35 (66%) |
+
+By chance: 25%. Where agents were equally sure about several heroes, the average counts.
+
+- **The rule is a little better.** On nerfs they are nearly even; on buffs the agents fall behind.
+- **The agents know when they are sure.** They were right in 87% of the names they gave 80% or more, 69% at 70 to 79%, 60% at 60 to 69%, and 45% below that. At 70% sure or more: 71 of 93 (76%), a limit chosen after the test.
+- Names that both gave were right 109 of 146 times (75%), no better than the rule alone.
+- The run took 550,000 tokens for 8 agents; most of that is the cost of starting an agent. The rule takes seconds.
+
+`next-agents.csv` holds what at least two of three agents say about the patch after 7.42a, with real hero names. That one is blind, and the first fair test of what agents know about the heroes.
+
+## What the rule learned
 
 - Nerfs follow bans and rising popularity. A hero that was just nerfed is more likely to be nerfed again.
 - It is right often because it guesses little: it finds about 1 in 5 of the nerfs and 1 in 25 of the buffs.
@@ -39,4 +59,9 @@ node studies/dota2/run.js <folder> 7.38 7.42a        # version 2
 node studies/dota2/run.js <folder> next              # the coming patch
 ```
 
-After a new patch: `node studies/dota2/fetch.js notes <folder> <patch> <patch>`, add the lines to `changes.csv`, and compare with `next.csv`.
+```
+node studies/dota2/agents.js brief <folder> <out> 7.42      # what an agent may see; score compares its answers
+node studies/dota2/compare.js <folder> 7.38 7.38b ...       # agents against the rule
+```
+
+After a new patch: `node studies/dota2/fetch.js notes <folder> <patch> <patch>`, add the lines to `changes.csv`, and compare with `next.csv` and `next-agents.csv`.

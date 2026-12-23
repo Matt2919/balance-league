@@ -109,7 +109,7 @@ Both sides play at the same level. Level 0.1 is close to random, 1 is the best p
 
 ## Guessing a real patch
 
-**Learning from many past patches works far better than a fixed rule.** In [Dota 2](studies/dota2/README.md) a rule learned from 89 patches was right in 131 of 199 guesses (66%, by chance 22%) on 20 newer patches it had never seen: 70% for nerfs, 52% for buffs. Skipping quick repair patches gives 74%, but that was decided after the test. It names only the heroes it is sure about, about 1 in 5 of the nerfs.
+**Learning from many past patches works far better than a fixed rule.** In [Dota 2](studies/dota2/README.md) a rule learned from 89 patches was right in 131 of 199 guesses (66%, by chance 22%) on 20 newer patches it had never seen: 70% for nerfs, 52% for buffs. Skipping quick repair patches gives 74%, but that was decided after the test. It names only the heroes it is sure about, about 1 in 5 of the nerfs. Agents who judged the same 16 patches without a formula did slightly worse: 68% against 74% with as many names, nearly even on nerfs and behind on buffs.
 
 Before that, fixed rules guessed what the developers of three real games would change next. The guesses were committed before the patch notes were opened.
 

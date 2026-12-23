@@ -4,14 +4,13 @@
 // Without "names" heroes get codes, new for each patch, and the patch and date are left out: agents may remember old patches.
 // A brief shows the last 4 patches, so one agent may only get patches that are at least 5 apart.
 const fs = require('fs'), path = require('path');
-const { mulberry } = require('../../core/game');
+const codes = require('./codes');
 const [, , what, dir, out, ...rest] = process.argv, DAY = 86400, open = rest.includes('names');
 const table = (f) => fs.readFileSync(f, 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
 const name = new Map(table(path.join(dir, 'heroes.csv')).map(([id, n]) => [Number(id), n]));
 const patches = [...table(path.join(dir, 'patches.csv')).map(([patch, t]) => ({ patch, time: Number(t) })), { patch: 'next', time: Math.floor(Date.now() / 1000) }];
 const changes = new Map(table(path.join(__dirname, 'changes.csv')).map(([patch, id, buffs, nerfs, , change]) => [patch + ' ' + id, { buffs, nerfs, change }]));
-const codes = (patch, ids) => { const r = mulberry([...patch].reduce((s, c) => (s * 31 + c.charCodeAt(0)) >>> 0, 7)), l = [...ids]; for (let i = l.length - 1; i > 0; i -= 1) { const j = Math.floor(r() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return new Map(l.map((id, i) => [id, 'H' + String(i + 1).padStart(3, '0')])); };
-const label = (patch) => (open ? name : codes(patch, [...name.keys()].sort((a, b) => a - b)));
+const label = (patch) => (open ? name : codes(patch, name.keys()));
 
 if (what === 'brief') {
   const patch = rest[0], k = patches.findIndex((p) => p.patch === patch), before = Math.floor(patches[k].time / DAY), prev = Math.ceil(patches[k - 1].time / DAY);
