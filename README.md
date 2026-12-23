@@ -35,6 +35,20 @@ node cli.js measure cards 20000 30000000 ref-rule --patch rule
 node cli.js referee cards ref-before ref-rule
 ```
 
+A win rate over all matches hides a lot. These commands look closer:
+
+```
+node cli.js skill fighters       who is good for beginners, and who only in strong hands?
+node cli.js detail cards         maps, sides, who starts, match length, partners, opponents, actions
+node cli.js rules cards          what the numbers of the game itself do, such as starting health
+node cli.js coverage cards       what is taken into account for this game, and what is not
+node cli.js watch my-game match.mp4    read gameplay videos into a match log
+node cli.js real my-game         win and pick rates of real matches next to the simulated ones
+node cli.js export cards         everything as CSV, JSON and a report for the browser
+```
+
+`--skill 0.25` measures or tunes with weaker players, `--meta` uses the teams people really bring, and `--real` tunes toward what real matches show. Videos and match logs are explained in [WATCHING.md](WATCHING.md).
+
 For a game the league learned, check the result with a second player before you trust it. In the fighting game the two disagreed about the same patch:
 
 ```
@@ -48,7 +62,7 @@ A game in another project is named by the path of its adapter folder:
 node cli.js check ../my-game/league/my-game
 ```
 
-Everything about a game is in its adapter folder: `patches/`, `teams/`, `results/` and `brain.json` (the learned player). The same arguments always give the same results.
+Everything about a game is in its adapter folder: `patches/`, `teams/`, `results/`, `brain.json` (the learned player), `observations/` (real matches) and `export/`. The same arguments always give the same results.
 
 ## How it works
 
@@ -56,13 +70,16 @@ Everything about a game is in its adapter folder: `patches/`, `teams/`, `results
 2. **Measure.** Random loadouts fight. Each piece (a character, card or fighter) gets a win rate with a 95% interval. "Spread" is how far win rates lie from 50% on average, with sampling noise removed. Lower is better balanced.
 3. **Patch.** A person, an agent or the `tune` rule writes a list of small changes. The limits are strict: by default 16 pieces, 4 values each, 20% per value. Patches change the data in memory only, never the game's files.
 4. **Referee.** Before and after are played on the same unseen matches. A change is kept only if the piece moves toward 50% by more than the sampling error. The patch passes if the spread falls, nothing patched got worse and nothing else broke.
+5. **Look closer.** Players of five skill levels play the same game. A weaker player chooses worse, and fails more often at actions that are hard to carry out. Every other split (map, partner, opponent) is compared with what the win rates alone promise, and only differences too large for luck are reported.
+6. **Compare with reality.** Real matches, from videos or a log, correct the simulated win rates. The more matches, the more they count.
 
 ## Seeds
 
-Each job has its own range, so nobody can tune to the referee's matches: baseline 1,000,000; league 5,000,000; check 7,000,000; probe 8,000,000; exam 9,000,000; tune 11,000,000 and up; levers 20,000,000; referee 30,000,000; learning 95,000,000 and up (what the game looks like: 97,000,000).
+Each job has its own range, so nobody can tune to the referee's matches: baseline 1,000,000; league 5,000,000; check 7,000,000; probe 8,000,000; exam 9,000,000; tune 11,000,000 and up; levers 20,000,000; referee 30,000,000; skill 40,000,000 and 45,000,000; detail 50,000,000; rules 60,000,000; learning 95,000,000 and up (what the game looks like: 97,000,000).
 
 ## More
 
 - [ADAPTERS.md](ADAPTERS.md): add your own game.
+- [WATCHING.md](WATCHING.md): use gameplay videos and match logs.
 - [AGENT_ROUND.md](AGENT_ROUND.md): run a round with AI agents.
 - [AGENTS.md](AGENTS.md): checks and rules for agents that work on this repository.

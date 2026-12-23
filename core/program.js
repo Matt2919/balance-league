@@ -52,12 +52,12 @@ const closeAll = () => running.forEach(stop);
 function connect(own, dir) {
   let ask, sent, busy = false;
   const show = (m) => JSON.stringify(m).slice(0, 200);
-  const begin = ({ loadouts, seed, scene }) => {
+  const begin = ({ loadouts, seed, scene, skill }) => {
     if (busy) { ask.close(); ask = sent = undefined; } // the last match was left unfinished, so start the program again
     ask = ask || open(own.run, dir, own.wait);
-    const now = JSON.stringify(own.data), changed = now !== sent;
+    const now = JSON.stringify([own.data, own.rules]), changed = now !== sent;
     sent = now;
-    return ask({ loadouts, seed, scene, ...(changed && { data: own.data }) }); // first match, or after a patch
+    return ask({ loadouts, seed, scene, ...(skill && { skill }), ...(changed && { data: own.data, rules: own.rules }) }); // first match, or after a patch
   };
   if (!own.learns) return {
     play(match) {
@@ -80,6 +80,7 @@ function connect(own, dir) {
     result: (state) => (state.now.winner === undefined ? null : state.now),
     observe: (state) => state.now.see,
     describe: (state, i) => state.now.actions[i],
+    hard: (state, i) => state.now.actions[i].hard || 0,
   };
 }
 module.exports = { connect, closeAll };

@@ -84,6 +84,29 @@ The gain holds for a second player and after learning the new numbers. The refer
 - Weakening her numbers by 20% does not solve that. Reach was not in the list of values a patch may change. It needs a design change, which is a decision for a person.
 - The 10.4% can't be credited to the patch. Players differ too much from one training run to the next in this game, and this one was only as good as its own first round (51.0%).
 
+## Skill changes who is strong
+
+Both sides play at the same level. Level 0.1 is close to random, 1 is the best player the league has.
+
+| Game | Matches per level | Pieces that depend on skill | Better when played well | Better for beginners |
+|---|---|---|---|---|
+| Fighting game | 6,000 | 6 of 10 | Finn 20% to 42%, Elke 73% to 95%, Cleo 26% to 43% | Dirk 83% to 57%, Gara 65% to 42%, Ash 66% to 57% |
+| Card duel | 4,000 | 5 of 18 | Insight 27% to 43%, Warden 53% to 59% | Ogre 51% to 45%, Giant 49% to 43%, Drake 50% to 45% |
+| Halcyon Tactics | 6,000 | 2 of 275 | Wilhelmina (Dress) 51% to 69%, Nova (Armed) 45% to 62% | none |
+
+- Dirk is the clearest case: the strongest fighter among weak players, only slightly above average among strong ones. One win rate for everybody would hide that.
+- In Halcyon Tactics the students act by themselves and skill only decides when and where EX skills are used. Its top level is the game's own auto play, not an expert, and from 0.25 up the levels are close (each beats the one below 51% to 54%). A student who shines only in expert hands would not show up here.
+
+## Other things a single win rate hides
+
+- **Who starts.** In the card duel the first player wins 70.6%. That is a bigger problem than any card.
+- **Counters.** In the fighting game 18 of 45 pairings differ clearly from what the win rates promise. Iris beats Jett 97.4% instead of 58.3%.
+- **Rules.** In the fighting game a starting distance of 4 instead of 6 raises the spread from 16.6% to 21.1%, one of 8 lowers it to 14.7%. The player was not taught again for this.
+
+## Watching videos
+
+`test/watch.js` films six matches of the fighting game with plain letters and lets the league watch them. It read all six right, winners included, and found the one number that was changed on purpose. That shows the way works, not that it reads every game: no video of a commercial game or of human players has been tried.
+
 ## Limits
 
 - Win rates hold for the player that was used, not for people. The better the player, the more they mean.

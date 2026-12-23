@@ -1,0 +1,249 @@
+{
+ "summary": {
+  "game": "fighters",
+  "matches": 6000,
+  "seed": 40000000,
+  "levels": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "spreads": [
+   0.1995,
+   0.2133,
+   0.2253,
+   0.209,
+   0.1718
+  ],
+  "ladder": [
+   {
+    "better": 0.25,
+    "worse": 0.1,
+    "winRate": 0.5777,
+    "real": true
+   },
+   {
+    "better": 0.5,
+    "worse": 0.25,
+    "winRate": 0.6308,
+    "real": true
+   },
+   {
+    "better": 0.75,
+    "worse": 0.5,
+    "winRate": 0.6132,
+    "real": true
+   },
+   {
+    "better": 1,
+    "worse": 0.75,
+    "winRate": 0.5965,
+    "real": true
+   }
+  ]
+ },
+ "pieces": [
+  {
+   "id": "finn",
+   "name": "Finn",
+   "games": [
+    1177,
+    1177,
+    1177,
+    1177,
+    1177
+   ],
+   "winRates": [
+    0.2009,
+    0.2073,
+    0.2192,
+    0.2774,
+    0.4218
+   ],
+   "change": 0.2209,
+   "kind": "better when played well"
+  },
+  {
+   "id": "elke",
+   "name": "Elke",
+   "games": [
+    1144,
+    1144,
+    1144,
+    1144,
+    1144
+   ],
+   "winRates": [
+    0.7343,
+    0.8221,
+    0.9047,
+    0.9441,
+    0.9502
+   ],
+   "change": 0.2159,
+   "kind": "better when played well"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "games": [
+    1241,
+    1241,
+    1241,
+    1241,
+    1241
+   ],
+   "winRates": [
+    0.2603,
+    0.274,
+    0.2969,
+    0.3211,
+    0.4339
+   ],
+   "change": 0.1736,
+   "kind": "better when played well"
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "games": [
+    1225,
+    1225,
+    1225,
+    1225,
+    1225
+   ],
+   "winRates": [
+    0.5041,
+    0.5094,
+    0.5286,
+    0.4865,
+    0.5506
+   ],
+   "change": 0.0465,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "jett",
+   "name": "Jett",
+   "games": [
+    1233,
+    1233,
+    1233,
+    1233,
+    1233
+   ],
+   "winRates": [
+    0.4566,
+    0.4408,
+    0.4607,
+    0.5154,
+    0.4526
+   ],
+   "change": -0.004,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "games": [
+    1231,
+    1231,
+    1231,
+    1231,
+    1231
+   ],
+   "winRates": [
+    0.3911,
+    0.3737,
+    0.3058,
+    0.3099,
+    0.3631
+   ],
+   "change": -0.028,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "games": [
+    1206,
+    1206,
+    1206,
+    1206,
+    1206
+   ],
+   "winRates": [
+    0.3371,
+    0.2877,
+    0.2691,
+    0.2794,
+    0.2898
+   ],
+   "change": -0.0473,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "games": [
+    1196,
+    1196,
+    1196,
+    1196,
+    1196
+   ],
+   "winRates": [
+    0.6643,
+    0.666,
+    0.6622,
+    0.6463,
+    0.5698
+   ],
+   "change": -0.0945,
+   "kind": "better for beginners"
+  },
+  {
+   "id": "gara",
+   "name": "Gara",
+   "games": [
+    1144,
+    1144,
+    1144,
+    1144,
+    1144
+   ],
+   "winRates": [
+    0.6451,
+    0.6136,
+    0.5638,
+    0.5197,
+    0.4205
+   ],
+   "change": -0.2246,
+   "kind": "strong for beginners, weak when played well"
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "games": [
+    1203,
+    1203,
+    1203,
+    1203,
+    1203
+   ],
+   "winRates": [
+    0.8308,
+    0.8333,
+    0.8188,
+    0.7294,
+    0.5707
+   ],
+   "change": -0.2601,
+   "kind": "better for beginners"
+  }
+ ]
+}

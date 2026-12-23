@@ -1,0 +1,427 @@
+{
+ "summary": {
+  "game": "cards",
+  "matches": 4000,
+  "seed": 40000000,
+  "levels": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "spreads": [
+   0.0573,
+   0.051,
+   0.0404,
+   0.0475,
+   0.0484
+  ],
+  "ladder": [
+   {
+    "better": 0.25,
+    "worse": 0.1,
+    "winRate": 0.6372,
+    "real": true
+   },
+   {
+    "better": 0.5,
+    "worse": 0.25,
+    "winRate": 0.8017,
+    "real": true
+   },
+   {
+    "better": 0.75,
+    "worse": 0.5,
+    "winRate": 0.715,
+    "real": true
+   },
+   {
+    "better": 1,
+    "worse": 0.75,
+    "winRate": 0.5302,
+    "real": true
+   }
+  ]
+ },
+ "pieces": [
+  {
+   "id": "insight",
+   "name": "Insight",
+   "group": "spells",
+   "games": [
+    2654,
+    2654,
+    2654,
+    2654,
+    2654
+   ],
+   "winRates": [
+    0.2717,
+    0.2992,
+    0.3873,
+    0.4254,
+    0.4246
+   ],
+   "change": 0.1529,
+   "kind": "better when played well"
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "group": "units",
+   "games": [
+    2710,
+    2710,
+    2710,
+    2710,
+    2710
+   ],
+   "winRates": [
+    0.5328,
+    0.5321,
+    0.5587,
+    0.5782,
+    0.5897
+   ],
+   "change": 0.0569,
+   "kind": "better when played well"
+  },
+  {
+   "id": "raider",
+   "name": "Raider",
+   "group": "units",
+   "games": [
+    2680,
+    2680,
+    2680,
+    2680,
+    2680
+   ],
+   "winRates": [
+    0.5243,
+    0.5347,
+    0.5354,
+    0.5534,
+    0.5575
+   ],
+   "change": 0.0332,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "group": "units",
+   "games": [
+    2648,
+    2648,
+    2648,
+    2648,
+    2648
+   ],
+   "winRates": [
+    0.5404,
+    0.5283,
+    0.5559,
+    0.5657,
+    0.5714
+   ],
+   "change": 0.031,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "group": "spells",
+   "games": [
+    2676,
+    2676,
+    2676,
+    2676,
+    2676
+   ],
+   "winRates": [
+    0.5239,
+    0.5116,
+    0.5045,
+    0.525,
+    0.5381
+   ],
+   "change": 0.0142,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "wall",
+   "name": "Wall",
+   "group": "units",
+   "games": [
+    2705,
+    2705,
+    2705,
+    2705,
+    2705
+   ],
+   "winRates": [
+    0.5338,
+    0.5268,
+    0.5316,
+    0.5638,
+    0.5464
+   ],
+   "change": 0.0126,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "scout",
+   "name": "Scout",
+   "group": "units",
+   "games": [
+    2694,
+    2694,
+    2694,
+    2694,
+    2694
+   ],
+   "winRates": [
+    0.5208,
+    0.5163,
+    0.5397,
+    0.5371,
+    0.5301
+   ],
+   "change": 0.0093,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "wolf",
+   "name": "Wolf",
+   "group": "units",
+   "games": [
+    2617,
+    2617,
+    2617,
+    2617,
+    2617
+   ],
+   "winRates": [
+    0.5353,
+    0.5323,
+    0.5315,
+    0.5357,
+    0.5369
+   ],
+   "change": 0.0016,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "storm",
+   "name": "Storm",
+   "group": "spells",
+   "games": [
+    2695,
+    2695,
+    2695,
+    2695,
+    2695
+   ],
+   "winRates": [
+    0.4831,
+    0.4872,
+    0.4735,
+    0.4839,
+    0.4783
+   ],
+   "change": -0.0048,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "champion",
+   "name": "Champion",
+   "group": "units",
+   "games": [
+    2616,
+    2616,
+    2616,
+    2616,
+    2616
+   ],
+   "winRates": [
+    0.5298,
+    0.5256,
+    0.531,
+    0.5245,
+    0.5248
+   ],
+   "change": -0.005,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "squire",
+   "name": "Squire",
+   "group": "units",
+   "games": [
+    2731,
+    2731,
+    2731,
+    2731,
+    2731
+   ],
+   "winRates": [
+    0.5097,
+    0.5273,
+    0.5141,
+    0.5013,
+    0.4998
+   ],
+   "change": -0.0099,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "group": "spells",
+   "games": [
+    2661,
+    2661,
+    2661,
+    2661,
+    2661
+   ],
+   "winRates": [
+    0.4998,
+    0.5036,
+    0.4837,
+    0.4848,
+    0.4844
+   ],
+   "change": -0.0154,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "archer",
+   "name": "Archer",
+   "group": "units",
+   "games": [
+    2706,
+    2706,
+    2706,
+    2706,
+    2706
+   ],
+   "winRates": [
+    0.4911,
+    0.4911,
+    0.4738,
+    0.4634,
+    0.4597
+   ],
+   "change": -0.0314,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "mend",
+   "name": "Mend",
+   "group": "spells",
+   "games": [
+    2687,
+    2687,
+    2687,
+    2687,
+    2687
+   ],
+   "winRates": [
+    0.4886,
+    0.4782,
+    0.4559,
+    0.4485,
+    0.4529
+   ],
+   "change": -0.0357,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "knight",
+   "name": "Knight",
+   "group": "units",
+   "games": [
+    2669,
+    2669,
+    2669,
+    2669,
+    2669
+   ],
+   "winRates": [
+    0.5144,
+    0.5107,
+    0.4833,
+    0.483,
+    0.4747
+   ],
+   "change": -0.0397,
+   "kind": "the same at every level"
+  },
+  {
+   "id": "drake",
+   "name": "Drake",
+   "group": "units",
+   "games": [
+    2633,
+    2633,
+    2633,
+    2633,
+    2633
+   ],
+   "winRates": [
+    0.4964,
+    0.5002,
+    0.4953,
+    0.4398,
+    0.4466
+   ],
+   "change": -0.0498,
+   "kind": "better for beginners"
+  },
+  {
+   "id": "giant",
+   "name": "Giant",
+   "group": "units",
+   "games": [
+    2604,
+    2604,
+    2604,
+    2604,
+    2604
+   ],
+   "winRates": [
+    0.49,
+    0.4773,
+    0.4597,
+    0.4313,
+    0.4336
+   ],
+   "change": -0.0564,
+   "kind": "better for beginners"
+  },
+  {
+   "id": "ogre",
+   "name": "Ogre",
+   "group": "units",
+   "games": [
+    2614,
+    2614,
+    2614,
+    2614,
+    2614
+   ],
+   "winRates": [
+    0.513,
+    0.5161,
+    0.4836,
+    0.4514,
+    0.4468
+   ],
+   "change": -0.0662,
+   "kind": "better for beginners"
+  }
+ ]
+}

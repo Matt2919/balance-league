@@ -1,0 +1,89 @@
+[
+ {
+  "rule": "as it is",
+  "from": null,
+  "to": null,
+  "spread": 0.1657,
+  "draws": 0.555,
+  "averageLength": 105.1,
+  "leftWinRate": 0.496
+ },
+ {
+  "rule": "far",
+  "from": 6,
+  "to": 4,
+  "spread": 0.2107,
+  "draws": 0.3365,
+  "averageLength": 78.6,
+  "leftWinRate": 0.4838,
+  "mostChanged": {
+   "id": "dirk",
+   "change": 0.3593
+  }
+ },
+ {
+  "rule": "far",
+  "from": 6,
+  "to": 8,
+  "spread": 0.1466,
+  "draws": 0.634,
+  "averageLength": 111.7,
+  "leftWinRate": 0.494,
+  "mostChanged": {
+   "id": "elke",
+   "change": -0.0894
+  }
+ },
+ {
+  "rule": "energy",
+  "from": 4,
+  "to": 3,
+  "spread": 0.176,
+  "draws": 0.5205,
+  "averageLength": 102.3,
+  "leftWinRate": 0.5032,
+  "mostChanged": {
+   "id": "hugo",
+   "change": -0.0453
+  }
+ },
+ {
+  "rule": "energy",
+  "from": 4,
+  "to": 5,
+  "spread": 0.1606,
+  "draws": 0.5825,
+  "averageLength": 107.3,
+  "leftWinRate": 0.4958,
+  "mostChanged": {
+   "id": "cleo",
+   "change": -0.0347
+  }
+ },
+ {
+  "rule": "ticks",
+  "from": 60,
+  "to": 48,
+  "spread": 0.1599,
+  "draws": 0.579,
+  "averageLength": 86.7,
+  "leftWinRate": 0.4945,
+  "mostChanged": {
+   "id": "hugo",
+   "change": 0.0277
+  }
+ },
+ {
+  "rule": "ticks",
+  "from": 60,
+  "to": 72,
+  "spread": 0.1735,
+  "draws": 0.524,
+  "averageLength": 123.4,
+  "leftWinRate": 0.4965,
+  "mostChanged": {
+   "id": "hugo",
+   "change": -0.0289
+  }
+ }
+]
