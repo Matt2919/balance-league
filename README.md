@@ -14,11 +14,34 @@ An adapter, a small file, explains the game to the league. If your rules can run
 | `cards` | Turn-based card duel with hidden hands | Players that taught themselves |
 | `fighters` | One-on-one fighting game with simultaneous choices | Players that taught themselves |
 
-Both are small examples in `games/`. The league was built for Halcyon Tactics, a real-time squad battle with 275 characters that plays itself; its adapter lives in that game's own private repository. What we found in all three is in [RESULTS.md](RESULTS.md).
+Both are small examples in `games/`. The league was built for Halcyon Tactics, a real-time squad battle with 275 characters that plays itself; its adapter lives in that game's own private repository.
+
+## This was an experiment
+
+The question was whether simulated matches and AI can balance a competitive game. It is not a finished product, and no real team has used it yet. What came out:
+
+| Worked | Did not work |
+|---|---|
+| Finding the strongest and weakest pieces, with a margin of error | Settling a whole roster of 275: after 20,000 matches most verdicts are still "unsure" |
+| Catching an update that breaks a target, in made-up updates | Fixing a deep design fault by changing numbers: one fighter stayed far too strong |
+| Learning two small games by self-play, without tips | AI agents as designers: no better than a rule of a few lines, and far more expensive |
+| Showing who is good for beginners and who only in strong hands | Guessing the patches of other studios with a fixed rule: little better than chance |
+
+With a long patch history the guessing went better: 66% right in Dota 2, 22% by chance. All numbers, including the failures, are in [RESULTS.md](RESULTS.md).
+
+## Use it for your own game
 
 It fits best when a side picks a few pieces from many and the game can play itself or be played one decision at a time. It is not made for single-player difficulty, level design or economies.
 
-## Connect your game
+Get it and try an example first. You need Node 20 or newer:
+
+```
+git clone https://github.com/Matt2919/balance-league.git
+cd balance-league
+node cli.js measure cards 2000 1000000 first-try
+```
+
+Then connect your game. The adapter can stay in your own project, next to this folder:
 
 ```
 node cli.js new ../my-game/league/my-game          makes a small game that works; add "python" for another language
@@ -26,9 +49,13 @@ node cli.js check ../my-game/league/my-game        says what is wrong and how to
 node cli.js auto ../my-game/league/my-game         learns, measures, patches and judges in one go
 ```
 
-Then say what balanced means for you in `targets.json`, and let `targets` watch over every update: [TARGETS.md](TARGETS.md).
-
 Give it your pieces (code, JSON or CSV) and either a function that plays a match or the rules one decision at a time. The league works out the rest: how to read the game, which numbers matter and how to play. The guide is [ADAPTERS.md](ADAPTERS.md).
+
+Next, say what balanced means for you in `targets.json`, and let `targets` watch over every update: [TARGETS.md](TARGETS.md).
+
+You can also hand the work to a coding agent: open this folder with it and ask it to connect your game. Its instructions are in [AGENTS.md](AGENTS.md).
+
+Take the results as advice. They hold for simulated players, so check them against real matches and your own judgement before you change the game.
 
 ## Commands
 

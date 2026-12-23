@@ -38,4 +38,4 @@ After a change to `core/`, `commands/` or `cli.js`:
 - A patch is a suggestion. The owner of the game decides whether it goes in.
 - Match the code style: small files, few comments, no dependencies.
 - Keep usage low. Let code play the matches; use agents only for decisions.
-- Keep this repository private unless the owner says otherwise.
+- This repository is public. Never commit anything from a private game: its data, code, adapter or player information.
