@@ -26,6 +26,25 @@ class Net {
     }
     return out;
   }
+  // The same for all actions of one decision. They share what the player sees, so that part is added up only once.
+  scores(rows) {
+    if (rows.length < 2) return rows.map((x) => this.score(x));
+    const { w, inputs, hidden } = this, a = rows[0], top = hidden * (inputs + 1);
+    let same = inputs;
+    for (let r = 1; r < rows.length; r++) { const b = rows[r]; let i = 0; while (i < same && a[i] === b[i]) i++; same = i; }
+    const out = new Float64Array(rows.length).fill(w[w.length - 1]);
+    for (let j = 0, k = 0; j < hidden; j++, k += inputs + 1) {
+      let base = w[k + inputs];
+      for (let i = 0; i < same; i++) base += w[k + i] * a[i];
+      for (let r = 0; r < rows.length; r++) {
+        const x = rows[r];
+        let s = base;
+        for (let i = same; i < inputs; i++) s += w[k + i] * x[i];
+        out[r] += Math.tanh(s) * w[top + j];
+      }
+    }
+    return Array.from(out);
+  }
   // Adam on the log loss.
   train(samples, rate, rng, batch = 64) {
     const { w, h, inputs, hidden } = this, n = w.length, top = hidden * (inputs + 1);
@@ -56,7 +75,10 @@ class Net {
   toJSON() { return { plan: this.plan, inputs: this.inputs, hidden: this.hidden, w: Array.from(this.w, (x) => +x.toFixed(5)) }; }
 }
 function fromJSON(j) { const n = new Net(j.inputs, j.hidden, () => 0.5); n.w = Float64Array.from(j.w); n.plan = j.plan; return n; }
-const readBrain = (file) => fromJSON(JSON.parse(fs.readFileSync(file, 'utf8')).net);
+// -> all the nets in a file. One player has its own style, so a file usually holds a few that were taught apart.
+const readBrain = (file) => { const j = JSON.parse(fs.readFileSync(file, 'utf8')); return (j.nets || [j.net]).map(fromJSON); };
+// Which of them sit left and right in the match with this seed. Drawn by lot, so no player always gets the same map.
+const seats = (team, seed) => { const rng = mulberry(seed ^ 0x1f83d9ab); return [0, 1].map(() => Math.floor(rng() * team.length)); };
 
 // heat 0 always plays the best action; higher heat tries others more often. Games of bluff set their own.
 // skill 1 plays as well as the net can. Below that the player makes mistakes, small ones more often than big ones; 0 is random.
@@ -64,7 +86,7 @@ function player(game, net, heat = game.heat || 0, skill = 1) {
   const read = reader(game, net.plan);
   if (skill < 1) heat += 1 / Math.max(skill, 0.001) - 1;
   return (state, actions, who, rng) => {
-    const s = read(state, actions, who).map((x) => net.score(x));
+    const s = net.scores(read(state, actions, who));
     const top = Math.max(...s);
     if (!heat) return s.indexOf(top);
     // measured against how much the choices differ, since one move may hardly matter in a long match
@@ -76,13 +98,14 @@ function player(game, net, heat = game.heat || 0, skill = 1) {
   };
 }
 
-// -> [matches, points of `me`]
+// me and rival are players or lists of players that take turns. -> [matches, points of `me`]
 function duel(game, me, rival = randomPlayer, { from = 0, step = 1, matches, seed }) {
   const out = [0, 0];
   for (let n = from; n < matches; n += step) {
     // both sides of a pair of matches use the same loadouts, so luck in the draft cancels out
     const pair = n >> 1, rng = game.rng(seed + pair), loadouts = [game.draft(rng), game.draft(rng)], side = n & 1;
-    const r = play(game, { loadouts, scene: pair, seed: seed + pair, players: side ? [rival, me] : [me, rival] });
+    const a = [me].flat(), b = [rival].flat(), mine = a[pair % a.length], other = b[Math.floor(pair / a.length) % b.length];
+    const r = play(game, { loadouts, scene: pair, seed: seed + pair, players: side ? [other, mine] : [mine, other] });
     out[0] += 1;
     out[1] += r.winner == null ? 0.5 : r.winner === side ? 1 : 0;
   }
@@ -146,4 +169,4 @@ function learn(game, { rounds = 40, matches = 400, hidden = 24, seed = 1, log = 
   const best = points.indexOf(Math.max(...points));
   return { net: past[best], first: past[0], best, played: n };
 }
-module.exports = { Net, fromJSON, readBrain, player, duel, learn, examples };
+module.exports = { Net, fromJSON, readBrain, seats, player, duel, learn, examples };

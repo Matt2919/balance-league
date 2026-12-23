@@ -6,7 +6,7 @@ const pool = require('../core/pool');
 const Targets = require('../core/targets');
 const { numberPaths } = require('../core/data');
 const Patch = require('../core/patch');
-const { round, pct } = require('../core/stats');
+const { round, pct, styles } = require('../core/stats');
 
 const SEED = 70000000;
 const numbers = (game) => {
@@ -39,9 +39,9 @@ module.exports = ({ open, options, total, json, stop, rowsOf, canVary }) => ({
       const parts = await pool.run('measure', { ...args, matches: n, seed: SEED, track: true, before: before && before.winners, ...(level && { skill: +level }) });
       const winners = Array.from({ length: n }, (_, i) => parts[i % parts.length].winners[Math.floor(i / parts.length)]).join('');
       const sum = total(parts.map(({ winners: _, ...p }) => p));
-      const found = Targets.results(goal, rowsOf(game, sum.pieces), { matches: n, left: (sum.left[0] + sum.left[2] / 2) / n, draws: sum.left[2] / n, length: sum.length / n, squares: sum.squares, started: sum.first[0], first: sum.first[1] });
+      const found = Targets.results(goal, rowsOf(game, sum.pieces), { matches: n, style: styles(sum.pieces), left: (sum.left[0] + sum.left[2] / 2) / n, draws: sum.left[2] / n, length: sum.length / n, squares: sum.squares, started: sum.first[0], first: sum.first[1] });
       // the very same matches can be compared one by one, which shows far smaller changes, as long as the draft is the same
-      const shifts = before && before.teams === sum.teams && before.winners.length === n ? sum.shifts : undefined;
+      const shifts = before && accepted.summary.player === summary.player && before.teams === sum.teams && before.winners.length === n ? sum.shifts : undefined;
       runs[level] = { winners, teams: sum.teams };
       rows.push(...(accepted ? Targets.compare(found, accepted.rows.filter((r) => (r.skill || '') === level), shifts) : found.map((r) => ({ ...r, broken: r.status === 'fail' }))).map((r) => ({ ...(level && { skill: level }), ...r })));
     }
@@ -49,7 +49,7 @@ module.exports = ({ open, options, total, json, stop, rowsOf, canVary }) => ({
     const show = (r, x) => (r.target === 'length' ? round(x, 1) : pct(x)), label = (r) => `${r.name}${r.skill ? ` at skill ${r.skill}` : ''}`;
     const say = (r) => `${label(r)}: ${r.was !== undefined && r.was !== r.value ? `${show(r, r.was)} -> ` : ''}${show(r, r.value)}, wanted ${show(r, r.range[0])} to ${show(r, r.range[1])}`;
     const far = (r) => Math.max(r.range[0] - r.value, r.value - r.range[1]), broken = rows.filter((r) => r.broken).sort((a, b) => far(b) - far(a));
-    const known = rows.filter((r) => r.status === 'fail' && !r.broken && r.wasStatus === 'fail'), near = rows.filter((r) => r.status === 'fail' && !r.broken && r.wasStatus !== 'fail'), moved = rows.filter((r) => r.moved && !r.broken).sort((a, b) => Math.abs(b.change) - Math.abs(a.change)), mended = rows.filter((r) => r.wasStatus === 'fail' && r.status !== 'fail');
+    const known = rows.filter((r) => r.status === 'fail' && !r.broken && r.wasStatus === 'fail'), near = rows.filter((r) => r.status === 'fail' && !r.broken && r.wasStatus !== 'fail'), moved = rows.filter((r) => r.moved && !r.broken).sort((a, b) => Math.abs(b.change) - Math.abs(a.change)), mended = rows.filter((r) => r.wasStatus === 'fail' && (r.status === 'pass' || (r.moved && r.status !== 'fail')));
     const changed = accepted ? edits(accepted.numbers, now) : [], more = Targets.enough(rows, n), md = [`# ${game.title}: targets`, '', `${count('pass')} met, ${count('fail')} missed, ${count('unsure')} unsure, over ${n} matches${summary.patch ? ` with the patch ${summary.patch}` : ''}.`];
     const list = (title, items, most) => { if (items.length) md.push('', `## ${title}`, '', ...some(items, most).map((x) => `- ${x}`)); };
     list('Numbers changed since the accepted state', changed);

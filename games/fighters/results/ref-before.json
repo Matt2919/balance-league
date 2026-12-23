@@ -4,143 +4,144 @@
   "matches": 10000,
   "seed": 30000000,
   "player": "learned",
-  "seconds": 11.3,
-  "matchesPerSecond": 888.3,
-  "averageLength": 105.5,
+  "seconds": 6.7,
+  "matchesPerSecond": 1485.9,
+  "averageLength": 108.8,
   "ends": {
-   "knockout": 2750,
-   "time": 7156,
-   "double knockout": 94
+   "time": 7870,
+   "knockout": 2052,
+   "double knockout": 78
   },
-  "leftWinRate": 0.5011,
+  "leftWinRate": 0.5006,
   "spread": {
    "all": {
     "pieces": 10,
-    "measured": 0.1684,
-    "corrected": 0.1681,
-    "outside45to55": 9
+    "measured": 0.1419,
+    "corrected": 0.1415,
+    "outside45to55": 8
    }
-  }
+  },
+  "playerNoise": 0.0182
  },
  "pieces": [
   {
    "id": "elke",
    "name": "Elke",
    "games": 2044,
-   "wins": 1836,
-   "draws": 147,
-   "winRate": 0.9342,
+   "wins": 1792,
+   "draws": 117,
+   "winRate": 0.9053,
    "ci95": [
-    0.9226,
-    0.9442
-   ]
-  },
-  {
-   "id": "iris",
-   "name": "Iris",
-   "games": 2051,
-   "wins": 640,
-   "draws": 1037,
-   "winRate": 0.5648,
-   "ci95": [
-    0.5433,
-    0.5862
-   ]
-  },
-  {
-   "id": "ash",
-   "name": "Ash",
-   "games": 1968,
-   "wins": 589,
-   "draws": 1024,
-   "winRate": 0.5595,
-   "ci95": [
-    0.5374,
-    0.5812
+    0.8919,
+    0.9173
    ]
   },
   {
    "id": "dirk",
    "name": "Dirk",
    "games": 1943,
-   "wins": 550,
-   "draws": 1070,
-   "winRate": 0.5584,
+   "wins": 464,
+   "draws": 1240,
+   "winRate": 0.5579,
    "ci95": [
-    0.5362,
-    0.5804
+    0.5357,
+    0.5798
    ]
   },
   {
-   "id": "jett",
-   "name": "Jett",
-   "games": 2068,
-   "wins": 315,
-   "draws": 1236,
-   "winRate": 0.4512,
+   "id": "iris",
+   "name": "Iris",
+   "games": 2051,
+   "wins": 363,
+   "draws": 1320,
+   "winRate": 0.4988,
    "ci95": [
-    0.4298,
-    0.4727
+    0.4772,
+    0.5204
+   ]
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "games": 1968,
+   "wins": 240,
+   "draws": 1368,
+   "winRate": 0.4695,
+   "ci95": [
+    0.4475,
+    0.4916
    ]
   },
   {
    "id": "gara",
    "name": "Gara",
    "games": 1978,
-   "wins": 194,
-   "draws": 1311,
-   "winRate": 0.4295,
+   "wins": 122,
+   "draws": 1515,
+   "winRate": 0.4446,
    "ci95": [
-    0.4078,
-    0.4514
-   ]
-  },
-  {
-   "id": "cleo",
-   "name": "Cleo",
-   "games": 1988,
-   "wins": 302,
-   "draws": 1097,
-   "winRate": 0.4278,
-   "ci95": [
-    0.4062,
-    0.4497
-   ]
-  },
-  {
-   "id": "finn",
-   "name": "Finn",
-   "games": 1960,
-   "wins": 74,
-   "draws": 1470,
-   "winRate": 0.4128,
-   "ci95": [
-    0.3912,
-    0.4347
+    0.4229,
+    0.4666
    ]
   },
   {
    "id": "bruno",
    "name": "Bruno",
    "games": 2059,
-   "wins": 9,
-   "draws": 1469,
-   "winRate": 0.3611,
+   "wins": 80,
+   "draws": 1631,
+   "winRate": 0.4349,
    "ci95": [
-    0.3406,
-    0.3821
+    0.4136,
+    0.4564
+   ]
+  },
+  {
+   "id": "finn",
+   "name": "Finn",
+   "games": 1960,
+   "wins": 40,
+   "draws": 1596,
+   "winRate": 0.4276,
+   "ci95": [
+    0.4058,
+    0.4496
+   ]
+  },
+  {
+   "id": "jett",
+   "name": "Jett",
+   "games": 2068,
+   "wins": 93,
+   "draws": 1553,
+   "winRate": 0.4205,
+   "ci95": [
+    0.3993,
+    0.4419
+   ]
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "games": 1988,
+   "wins": 113,
+   "draws": 1438,
+   "winRate": 0.4185,
+   "ci95": [
+    0.397,
+    0.4403
    ]
   },
   {
    "id": "hugo",
    "name": "Hugo",
    "games": 1941,
-   "wins": 9,
-   "draws": 1103,
-   "winRate": 0.2888,
+   "wins": 58,
+   "draws": 1492,
+   "winRate": 0.4142,
    "ci95": [
-    0.269,
-    0.3093
+    0.3925,
+    0.4363
    ]
   }
  ]

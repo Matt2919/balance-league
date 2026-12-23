@@ -1,0 +1,158 @@
+{
+ "seconds": 127.7,
+ "players": [
+  {
+   "seed": 5,
+   "played": 10000,
+   "kept": 15,
+   "curve": [
+    {
+     "round": 1,
+     "played": 400,
+     "againstRandom": 0.71375
+    },
+    {
+     "round": 5,
+     "played": 2000,
+     "againstRandom": 0.76875
+    },
+    {
+     "round": 10,
+     "played": 4000,
+     "againstRandom": 0.7575
+    },
+    {
+     "round": 15,
+     "played": 6000,
+     "againstRandom": 0.80375
+    },
+    {
+     "round": 20,
+     "played": 8000,
+     "againstRandom": 0.75625
+    },
+    {
+     "round": 25,
+     "played": 10000,
+     "againstRandom": 0.76
+    }
+   ]
+  },
+  {
+   "seed": 6,
+   "played": 10000,
+   "kept": 20,
+   "curve": [
+    {
+     "round": 1,
+     "played": 400,
+     "againstRandom": 0.8325
+    },
+    {
+     "round": 5,
+     "played": 2000,
+     "againstRandom": 0.67375
+    },
+    {
+     "round": 10,
+     "played": 4000,
+     "againstRandom": 0.7725
+    },
+    {
+     "round": 15,
+     "played": 6000,
+     "againstRandom": 0.75
+    },
+    {
+     "round": 20,
+     "played": 8000,
+     "againstRandom": 0.7475
+    },
+    {
+     "round": 25,
+     "played": 10000,
+     "againstRandom": 0.72875
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "played": 10000,
+   "kept": 15,
+   "curve": [
+    {
+     "round": 1,
+     "played": 400,
+     "againstRandom": 0.5825
+    },
+    {
+     "round": 5,
+     "played": 2000,
+     "againstRandom": 0.72875
+    },
+    {
+     "round": 10,
+     "played": 4000,
+     "againstRandom": 0.7575
+    },
+    {
+     "round": 15,
+     "played": 6000,
+     "againstRandom": 0.7875
+    },
+    {
+     "round": 20,
+     "played": 8000,
+     "againstRandom": 0.7675
+    },
+    {
+     "round": 25,
+     "played": 10000,
+     "againstRandom": 0.795
+    }
+   ]
+  },
+  {
+   "seed": 8,
+   "played": 10000,
+   "kept": 20,
+   "curve": [
+    {
+     "round": 1,
+     "played": 400,
+     "againstRandom": 0.71625
+    },
+    {
+     "round": 5,
+     "played": 2000,
+     "againstRandom": 0.7275
+    },
+    {
+     "round": 10,
+     "played": 4000,
+     "againstRandom": 0.7325
+    },
+    {
+     "round": 15,
+     "played": 6000,
+     "againstRandom": 0.76375
+    },
+    {
+     "round": 20,
+     "played": 8000,
+     "againstRandom": 0.7575
+    },
+    {
+     "round": 25,
+     "played": 10000,
+     "againstRandom": 0.7825
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "matches": 4000,
+  "againstRandom": 0.7702,
+  "againstRoundOne": 0.6224
+ }
+}

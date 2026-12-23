@@ -24,13 +24,14 @@ function problems(game, t, at = '') {
 }
 
 const judge = (row) => ({ ...row, value: round(row.value), low: round(row.low), high: round(row.high), status: row.low >= row.range[0] && row.high <= row.range[1] ? 'pass' : row.high < row.range[0] || row.low > row.range[1] ? 'fail' : 'unsure' });
-const rate = (p, n, z) => { const [low, high] = wilson(p, n, z); return { value: p, low, high }; };
+// style: how far the win rate may be off because of who plays
+const rate = (p, n, z, style = 0) => { const [low, high] = wilson(p, n, z), more = z * style; return { value: p, low: p - Math.hypot(p - low, more), high: p + Math.hypot(high - p, more) }; };
 
 // One line per target. rows: win rates per piece; m: sums over all matches.
 function results(t, rows, m) {
   const out = [], wanted = rows.map((r) => [r, (t.only || {})[r.id] || (t.groups || {})[r.group] || t.pieces]).filter(([, range]) => range);
   const z = Math.max(Z, bar(wanted.length)); // among many pieces some look bad by luck
-  for (const [r, range] of wanted) out.push(judge({ target: 'pieces', id: r.id, name: r.name, games: r.games, range, ...rate(r.winRate, r.games, z) }));
+  for (const [r, range] of wanted) out.push(judge({ target: 'pieces', id: r.id, name: r.name, games: r.games, range, ...rate(r.winRate, r.games, z, m.style) }));
   const whole = {
     left: () => rate(m.left, m.matches, Z),
     first: () => m.started && rate(m.first / m.started, m.started, Z),

@@ -1,0 +1,148 @@
+{
+ "summary": {
+  "game": "fighters",
+  "matches": 10000,
+  "seed": 30000000,
+  "player": "learned",
+  "seconds": 6.6,
+  "matchesPerSecond": 1514.7,
+  "averageLength": 108.4,
+  "ends": {
+   "time": 8192,
+   "knockout": 1777,
+   "double knockout": 31
+  },
+  "leftWinRate": 0.5003,
+  "spread": {
+   "all": {
+    "pieces": 10,
+    "measured": 0.1489,
+    "corrected": 0.1485,
+    "outside45to55": 5
+   }
+  },
+  "playerNoise": 0.015
+ },
+ "pieces": [
+  {
+   "id": "elke",
+   "name": "Elke",
+   "games": 2044,
+   "wins": 1881,
+   "draws": 67,
+   "winRate": 0.9366,
+   "ci95": [
+    0.9252,
+    0.9464
+   ]
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "games": 2051,
+   "wins": 377,
+   "draws": 1372,
+   "winRate": 0.5183,
+   "ci95": [
+    0.4966,
+    0.5399
+   ]
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "games": 1943,
+   "wins": 178,
+   "draws": 1462,
+   "winRate": 0.4678,
+   "ci95": [
+    0.4457,
+    0.4901
+   ]
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "games": 2059,
+   "wins": 182,
+   "draws": 1544,
+   "winRate": 0.4633,
+   "ci95": [
+    0.4419,
+    0.4849
+   ]
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "games": 1968,
+   "wins": 183,
+   "draws": 1451,
+   "winRate": 0.4616,
+   "ci95": [
+    0.4397,
+    0.4837
+   ]
+  },
+  {
+   "id": "gara",
+   "name": "Gara",
+   "games": 1978,
+   "wins": 172,
+   "draws": 1450,
+   "winRate": 0.4535,
+   "ci95": [
+    0.4317,
+    0.4755
+   ]
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "games": 1941,
+   "wins": 90,
+   "draws": 1492,
+   "winRate": 0.4307,
+   "ci95": [
+    0.4088,
+    0.4529
+   ]
+  },
+  {
+   "id": "finn",
+   "name": "Finn",
+   "games": 1960,
+   "wins": 88,
+   "draws": 1488,
+   "winRate": 0.4245,
+   "ci95": [
+    0.4028,
+    0.4465
+   ]
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "games": 1988,
+   "wins": 124,
+   "draws": 1427,
+   "winRate": 0.4213,
+   "ci95": [
+    0.3997,
+    0.4431
+   ]
+  },
+  {
+   "id": "jett",
+   "name": "Jett",
+   "games": 2068,
+   "wins": 83,
+   "draws": 1531,
+   "winRate": 0.4103,
+   "ci95": [
+    0.3893,
+    0.4316
+   ]
+  }
+ ]
+}

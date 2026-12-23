@@ -10,20 +10,20 @@ function setup(args) {
   if (args.patch) Patch.apply(game, Patch.read(args.patch));
   if (args.boost) Patch.boost(game, args.boost);
   if (args.drafts) game.draft = (rng) => structuredClone(args.drafts[Math.floor(rng() * args.drafts.length)]);
-  const player = args.brain && Learn.player(game, Learn.readBrain(args.brain), undefined, args.skill);
-  const more = { ...(player && { players: [player, player] }), ...(args.skill !== undefined && { skill: [args.skill, args.skill] }) };
-  return { game, match: (cfg) => play(game, { ...cfg, ...more }) };
+  const team = args.brain && Learn.readBrain(args.brain).map((net) => Learn.player(game, net, undefined, args.skill));
+  const more = args.skill !== undefined && { skill: [args.skill, args.skill] };
+  return { game, team, match: (cfg) => play(game, { ...cfg, ...more, ...(team && { players: Learn.seats(team, cfg.seed).map((i) => team[i]) }) }) };
 }
 const points = (r, side) => (r.winner == null ? 0.5 : r.winner === side ? 1 : 0);
 
 // Random loadouts: results per piece. args.track adds what targets need; args.before is who won these matches last time.
 function measure({ part, of, args }) {
-  const { game, match } = setup(args), pieces = {}, reasons = {}, left = [0, 0, 0];
+  const { game, team, match } = setup(args), pieces = {}, reasons = {}, left = [0, 0, 0];
   const more = { squares: 0, first: [0, 0], teams: 0, shifts: {}, winners: '' };
   let length = 0;
   for (let n = part; n < args.matches; n += of) {
     const seed = args.seed + n, rng = game.rng(seed), loadouts = [game.draft(rng), game.draft(rng)];
-    const r = match({ loadouts, scene: n, seed });
+    const r = match({ loadouts, scene: n, seed }), who = team && team.length > 1 && Learn.seats(team, seed);
     if (args.track) track(more, r, loadouts.map((l) => game.ids(l)), (args.before || '')[n]);
     reasons[r.reason] = (reasons[r.reason] || 0) + 1;
     left[r.winner == null ? 2 : r.winner] += 1;
@@ -33,6 +33,7 @@ function measure({ part, of, args }) {
       s.games += 1;
       if (r.winner === t) s.wins += 1;
       if (r.winner == null) s.draws += 1;
+      if (who) for (const [key, i] of [['with', who[t]], ['against', who[1 - t]]]) { const c = ((s[key] = s[key] || {})[i] = s[key][i] || [0, 0]); c[0] += 1; c[1] += points(r, t); }
       const extra = r.pieces ? r.pieces[t][i] : {};
       for (const k in extra) s.sums[k] = (s.sums[k] || 0) + extra[k];
     }));
@@ -89,10 +90,20 @@ function probe({ part, of, args }) {
   return out;
 }
 
+// Teaches one player per seed. Each worker takes its share of the seeds.
+function teach({ part, of, args }) {
+  const { game } = setup(args), mine = args.seeds.filter((_, i) => i % of === part);
+  return mine.map((seed) => {
+    const curve = [], log = (p) => { curve.push(p); console.log(`player ${args.seeds.indexOf(seed) + 1}, round ${p.round}: ${p.played} matches played, beats random play in ${(100 * p.againstRandom).toFixed(1)}%`); };
+    const { net, first, best, played } = Learn.learn(game, { rounds: args.rounds, matches: args.matches, seed, log });
+    return { seed, net: net.toJSON(), first: first.toJSON(), kept: curve[best].round, played, curve };
+  });
+}
+
 // Learned player against another one, sides alternating. args.rival: brain file or null for random play.
 function duel({ part, of, args }) {
-  const game = load(args.game), me = Learn.player(game, Learn.readBrain(args.brain));
-  const rival = args.rival ? Learn.player(game, Learn.readBrain(args.rival)) : undefined;
+  const game = load(args.game), team = (file) => Learn.readBrain(file).map((net) => Learn.player(game, net)), me = team(args.brain);
+  const rival = args.rival ? team(args.rival) : undefined;
   return Learn.duel(game, me, rival, { from: part, step: of, matches: args.matches, seed: 9000000 });
 }
 
@@ -121,15 +132,15 @@ function records({ part, of, args }) {
 
 // The same player at two levels, sides alternating. -> [matches, points of the better one]
 function ladder({ part, of, args }) {
-  const { game } = setup({ ...args, skill: undefined }), net = args.brain && Learn.readBrain(args.brain), out = [0, 0];
-  const at = Object.fromEntries(args.levels.map((s) => [s, net && Learn.player(game, net, undefined, s)]));
+  const { game } = setup({ ...args, skill: undefined }), nets = args.brain && Learn.readBrain(args.brain), out = [0, 0];
+  const at = Object.fromEntries(args.levels.map((s) => [s, nets && nets.map((net) => Learn.player(game, net, undefined, s))]));
   for (let n = part; n < args.matches; n += of) {
     const pair = n >> 1, side = n & 1, seed = args.seed + pair, rng = game.rng(seed), loadouts = [game.draft(rng), game.draft(rng)];
     const skill = side ? [args.levels[1], args.levels[0]] : args.levels;
-    const r = play(game, { loadouts, scene: pair, seed, skill, ...(net && { players: skill.map((s) => at[s]) }) });
+    const r = play(game, { loadouts, scene: pair, seed, skill, ...(nets && { players: Learn.seats(nets, seed).map((i, k) => at[skill[k]][i]) }) });
     out[0] += 1;
     out[1] += points(r, side);
   }
   return out;
 }
-module.exports = { measure, fairness, league, probe, duel, records, ladder };
+module.exports = { teach, measure, fairness, league, probe, duel, records, ladder };
