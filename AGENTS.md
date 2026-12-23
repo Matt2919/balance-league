@@ -9,7 +9,7 @@ Nothing to install: Node 20 or newer is enough. `node cli.js` prints the help.
 | Task | Do this |
 |---|---|
 | Balance a game | `measure`, then `tune` or an agent patch, then `referee`. See [README.md](README.md) |
-| Add a game | Follow [ADAPTERS.md](ADAPTERS.md). Only add an adapter folder, here in `games/` or in the game's own project |
+| Add a game | `new <folder>`, change it into the game, `check` after every step, then `auto`. Follow [ADAPTERS.md](ADAPTERS.md). Only add an adapter folder, here in `games/` or in the game's own project |
 | Run agents as designers | [AGENT_ROUND.md](AGENT_ROUND.md). Give the owner a token estimate first |
 
 ## Checks
@@ -18,6 +18,8 @@ After a change to `core/` or `cli.js`:
 
 1. `node cli.js check cards` and `node cli.js check fighters` must say `ok`.
 2. `node cli.js measure cards 20000 30000000 ref-before` and `node cli.js measure fighters 10000 30000000 ref-before` must leave `git diff` empty except for `seconds` and `matchesPerSecond`.
+
+3. `new <temporary folder>` and `new <temporary folder> python`, then `check` on both, must say `ok`. After a change to `core/program.js`, `core/reader.js` or `auto`, also run `auto` on both (up to 2 minutes with 1000 matches).
 
 ## Rules
 
