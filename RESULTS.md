@@ -120,11 +120,23 @@ The warning was tried on a copy of the card duel, 10,000 matches each:
 |---|---|---|
 | None | passes | Nothing moved |
 | Weak card made stronger (Drake) | passes | No target broken |
-| Card weakened too far (Ogre) | stops | Paladin made worse, 58.2% to 59.5% |
+| Card weakened too far (Ogre) | stops | Ogre 46.5% to 43.3%, Paladin made worse, 58.2% to 59.5% |
 | Card added | passes | The card is new |
 | Card removed | passes | The card is gone |
 
-Twelve runs that changed only the luck gave no false alarm. In the Ogre test the warning names Paladin, not the Ogre: at 43.3% the Ogre was still too close to the limit to be sure after 10,000 matches. These are made-up updates to a small game; no real team has used it yet.
+Twelve runs that changed only the luck gave no false alarm. In the first version the Ogre itself was missing: at 43.3% it was too close to the limit to be sure. Since then a changed piece gets extra games of its own.
+
+Halcyon Tactics is the harder test, because each of its 275 students plays only about 870 of 20,000 matches. Trial updates on a copy, with students drawn by lot; a student may have 40% to 60%:
+
+| Update | Build | Said |
+|---|---|---|
+| 2 students doubled, 2 halved, 2 raised by 5% | stops | Names the four: 53.6% to 70.7%, 48.8% to 68.5%, 42.6% to 37.3%, 50.6% to 38.0% |
+| 4 raised by 40%, 4 cut by 35%, 4 changed by 5% | passes | All stay within about 2 points of the range; 5 of the 12 met, 7 unsure |
+| 30 students with 1 health more | passes | Nobody moved |
+
+Without the extra games the first update would have named only the two doubled students. Before any update the league calls 6 students too strong and 169 of the 279 targets unsure: with this many pieces, 20,000 matches settle only the clear cases.
+
+These are made-up updates; no real team has used the warning yet.
 
 ## Watching videos
 

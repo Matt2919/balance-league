@@ -63,9 +63,31 @@ function compare(now, before, shifts) {
     return { ...r, was: b.value, wasStatus: b.status, change: round(change), moved, broken: r.status === 'fail' && moved && outside(r) > outside(r, b.value) };
   });
 }
+// A closer look at the pieces an update changed. extra: per piece [more games, their points].
+// These pieces were named beforehand, so only they count as tests.
+function closer(rows, extra, style) {
+  const z = Math.max(Z, bar(Object.keys(extra).length));
+  return rows.map((r) => {
+    const s = r.id && extra[r.id];
+    if (!s) return r;
+    const games = r.games + s[0], now = judge({ ...r, plain: r, games, ...rate((r.value * r.games + s[1]) / games, games, z, style) });
+    return r.was === undefined ? { ...now, broken: now.status === 'fail' } : settle(now, now.change, r.moved);
+  });
+}
+const settle = (r, change, moved) => { const was = round(r.value - change); return { ...r, was, change: round(change), moved, broken: r.status === 'fail' && moved && outside(r) > outside(r, was) }; };
+// Did the numbers do it? shifts: per piece [games, points with the old numbers, sum and sum of squares of what the new ones add].
+function blame(rows, shifts) {
+  const z = Math.max(3, bar(Object.keys(shifts).length));
+  return rows.map((r) => {
+    const s = r.id && shifts[r.id];
+    if (!s) return r;
+    const change = s[2] / s[0], noise = Math.sqrt(Math.max(0, s[3] / s[0] - change ** 2) / s[0]);
+    return settle(r, change, Math.abs(change) >= 0.01 && Math.abs(change) > z * noise);
+  });
+}
 // How many matches would settle half of the unsure targets?
 function enough(rows, matches) {
   const need = rows.filter((r) => r.status === 'unsure' && r.value !== undefined).map((r) => ((r.high - r.low) / 2 / Math.max(1e-9, Math.min(...r.range.map((x) => Math.abs(x - r.value))))) ** 2).sort((a, b) => a - b);
   return need.length ? Math.ceil((matches * need[Math.floor((need.length - 1) / 2)]) / 1000) * 1000 : 0;
 }
-module.exports = { problems, results, compare, enough };
+module.exports = { problems, results, compare, closer, blame, enough };
