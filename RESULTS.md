@@ -109,7 +109,22 @@ Both sides play at the same level. Level 0.1 is close to random, 1 is the best p
 
 ## Guessing a real patch
 
-An agent watched the final of the Rainbow Six Siege world championship of February 2018, wrote down all 43 rounds, and a fixed rule guessed the next balance changes. 2 of 13 guesses were right, 1.8 were expected by chance. So **one professional match does not predict what developers change.** The guesses were committed before the patch notes were opened, but the agent knew the game's history, so even this was not a blind test. Details: [studies/siege-2018](studies/siege-2018/README.md).
+Fixed rules guessed what the developers of three real games would change next. The guesses were committed before the patch notes were opened.
+
+| Game | Data | Right | By chance |
+|---|---|---|---|
+| [Rainbow Six Siege, 2018](studies/siege-2018/README.md) | 43 rounds of one final, watched | 2 of 13 | 1.8 |
+| [CS:GO, 2019](studies/csgo-2019/README.md) | 43 rounds of one final, watched | 5 of 22 | 3.6 |
+| [Street Fighter 6, 2026](studies/sf6-2026/README.md) | official usage and win rates, 3 patches | 26 of 46 | 22.3 |
+| Together | | 33 of 81 | 27.6 |
+
+**Usage and wins say a little about what developers change, far too little to rely on.** No game alone is clearly better than chance; together they are about two standard deviations above it, which was only added up afterwards. Of the 31 nerf guesses 6 were right (3.9 by chance).
+
+- Being used a lot is not a fault. Most popular things were left alone.
+- Developers also have aims that no win rate shows: variety, fun, something new.
+- Only the last Street Fighter 6 patch was a blind test. The agent knew parts of the history of the other two games.
+
+So the league answers "what is too strong?", not "what will the developers do?".
 
 ## Limits
 
