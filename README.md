@@ -120,3 +120,7 @@ Each job has its own range, so nobody can tune to the referee's matches: baselin
 - [studies](RESULTS.md#guessing-a-real-patch): guessing real patches of Dota 2, Rainbow Six Siege, CS:GO and Street Fighter 6.
 - [AGENT_ROUND.md](AGENT_ROUND.md): run a round with AI agents.
 - [AGENTS.md](AGENTS.md): checks and rules for agents that work on this repository.
+
+## Licence
+
+[MIT](LICENSE): use it, change it and sell what you make with it, as long as you keep the copyright notice. The commercial games in `studies/`, their names and their published figures belong to their owners.
